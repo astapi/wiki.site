@@ -17,7 +17,8 @@
     "none": "None",
     "unequipped": "Empty",
     "items": "items",
-    "ticket": "Ticket"
+    "ticket": "Ticket",
+    "all": "All"
   },
   "characterSelect": {
     "title": "LootDive",
@@ -28,7 +29,8 @@
     "slotLimitTitle": "Slot Limit",
     "slotLimitMessage": "Character slots are full ({{current}}/{{max}})",
     "deleteConfirmTitle": "Delete Character",
-    "deleteConfirmMessage": "Delete \"{{name}}\"?\nThis action cannot be undone."
+    "deleteConfirmMessage": "Delete \"{{name}}\"?\nThis action cannot be undone.",
+    "continueAs": "Continue as {{name}}"
   },
   "characterCreate": {
     "nameLabel": "Character Name",
@@ -39,17 +41,19 @@
       "elementalist": "Elementalist",
       "ranger": "Ranger",
       "frostmage": "Frost Mage",
-      "tamer": "Tamer"
+      "tamer": "Tamer",
+      "necromancer": "Necromancer"
     },
     "classAbility": "Class Ability",
     "ability": {
       "igniteChance": "Ignite Chance {{value}}%",
-      "criticalChance": "Critical Chance {{value}}%",
+      "criticalChance": "Crit Chance {{value}}%",
       "attackSpeedPct": "Attack Speed +{{value}}%",
       "poisonChance": "Poison Chance {{value}}%",
       "chillChance": "Chill Chance {{value}}%",
       "petDropRatePct": "Pet Drop Rate +{{value}}%",
-      "petEffectMultiplier": "Pet Effect ×{{value}}"
+      "petEffectMultiplier": "Pet Effect ×{{value}}",
+      "minionCount": "{{value}} Skeletons fight for you (you do not attack)"
     },
     "initialStats": "Initial Stats"
   },
@@ -63,9 +67,18 @@
       "encyclopedia": "Archive",
       "shop": "Shop",
       "uberTree": "Uber",
-      "pets": "Pets"
+      "pets": "Pets",
+      "craft": "Engrave",
+      "battleSkills": "Battle Skills",
+      "advancedClass": "Advanced Class",
+      "passive": "Passive",
+      "more": "More",
+      "battleSkillsCard": "Battle Skills"
     },
-    "renameCharacter": "Rename Character"
+    "renameCharacter": "Rename Character",
+    "changeCharacter": "Switch",
+    "adventureStart": "Start Adventure",
+    "pvpLeft": "{{count}} left"
   },
   "pets": {
     "pet_slime": {
@@ -108,7 +121,7 @@
     "maxHp": "Max HP +{{value}}",
     "freezeChanceCapPct": "Freeze Chance Cap +{{value}}%",
     "critChancePct": "Crit Chance +{{value}}%",
-    "lifestealPct": "Lifesteal +{{value}}%",
+    "lifestealPct": "Leech +{{value}}%",
     "separator": ", ",
     "multiplierSuffix": " (×{{value}})"
   },
@@ -142,7 +155,15 @@
     "selectStartFloor": "Select start floor",
     "startFloorLabel": "Start Floor {{floor}}",
     "startButton": "Start",
-    "cancelButton": "Cancel"
+    "cancelButton": "Cancel",
+    "lastCleared": "Last cleared",
+    "best": "Best {{floor}}F",
+    "tabNormal": "Normal",
+    "tabRush": "Rush",
+    "tabUber": "Bosses",
+    "tabCorridor": "Corridor",
+    "shortTitle": "Dungeons",
+    "lockedUber": "Unlocked by defeating a Dimensional Rush boss"
   },
   "encyclopedia": {
     "title": "Archive",
@@ -212,7 +233,10 @@
     "totalItems": "Total Items ({{count}})",
     "noItems": "No Items",
     "pets": "Pets Obtained",
-    "returnButton": "Return to Home"
+    "returnButton": "Return to Home",
+    "again": "Again",
+    "toHome": "Home",
+    "viewItems": "View Items"
   },
   "inventory": {
     "title": "Inventory",
@@ -265,6 +289,14 @@
       "spanish": "Español",
       "french": "Français",
       "german": "Deutsch",
+      "chineseTraditional": "繁體中文",
+      "portuguese": "Português (Brasil)",
+      "russian": "Русский",
+      "indonesian": "Bahasa Indonesia",
+      "thai": "ไทย",
+      "vietnamese": "Tiếng Việt",
+      "italian": "Italiano",
+      "turkish": "Türkçe",
       "current": "Current: {{language}}"
     },
     "sound": {
@@ -345,12 +377,12 @@
   "status": {
     "title": "Status",
     "tapForDetails": "Tap for details",
-    "critRate": "Crit Rate",
+    "critRate": "Crit Chance",
     "critDamage": "Crit DMG",
     "poisonChance": "Poison",
     "poisonDamage": "Poison Damage",
     "poisonDamageMore": "Poison More",
-    "poisonMaxStacks": "Poison Stacks",
+    "poisonDuration": "Poison Duration",
     "poisonDamageReduction": "Poison DR",
     "poisonLifesteal": "Poison Leech",
     "noDirectDamage": "No Direct Damage",
@@ -365,7 +397,7 @@
     "shieldOn10Attacks": "Shield/10 Hits",
     "shieldRecharge": "Shield Recharge",
     "shieldRechargeDelay": "Shield Delay",
-    "shieldOnEvadeStreakHit": "Evade Shield",
+    "shieldOnEvadeStreakHit": "Evasion Shield",
     "shieldBlocksDot": "Shield DoT",
     "hpToShield": "HP to Shield",
     "blockChance": "Block",
@@ -396,7 +428,11 @@
     "on": "ON",
     "off": "OFF",
     "max": "MAX",
-    "evasion": "Evasion"
+    "evasion": "Evasion",
+    "minionCount": "Summons",
+    "minionAtk": "Summon ATK",
+    "minionAttackSpeed": "Summon AS",
+    "petAtk": "Pet ATK"
   },
   "equipment": {
     "title": "Equipment",
@@ -426,26 +462,26 @@
     "hp_bonus": "HP",
     "hp_on_hit": "HP on Hit",
     "damage_defer_pct": "Defer",
-    "damage_reduction_pct": "Damage Red.",
-    "attack_speed_pct": "Speed",
-    "lifesteal": "Lifesteal",
+    "damage_reduction_pct": "Damage Reduction",
+    "attack_speed_pct": "Attack Speed",
+    "lifesteal": "Leech",
     "atk_more_pct": "ATK more",
     "def_more_pct": "DEF more",
     "hp_more_pct": "HP more",
-    "everyTurnHpRegen": "+{{value}} HP per turn",
-    "everyTurnHpRegenPct": "+{{value}}% HP per turn",
+    "everyTurnHpRegen": "+{{value}} HP per second",
+    "everyTurnHpRegenPct": "+{{value}}% HP per second",
     "ignite_chance": "Ignite",
     "ignite_duration_pct": "Ignite Dur",
-    "ignite_tick_speed_pct": "Ignite Spd",
+    "ignite_tick_speed_pct": "Ignite Speed",
     "ignite_damage_pct": "Ignite DMG",
     "hp_regen_to_atk_pct": "Regen Conv.",
     "time_atk_inc_pct": "ATK/5s",
     "time_def_inc_pct": "DEF/5s",
     "time_hp_regen": "Regen/5s",
-    "attack_speed_more_pct": "Speed more",
-    "poison_damage_pct": "Poison Dmg",
-    "poison_damage_more_pct": "Poison Dmg more",
-    "poison_damage_reduction": "Poison Def",
+    "attack_speed_more_pct": "AS more",
+    "poison_damage_pct": "Poison DMG",
+    "poison_damage_more_pct": "Poison DMG more",
+    "poison_damage_reduction": "Poison DR",
     "critical_follow_up_attack": "Crit Follow-up",
     "follow_up_attack_pct": "Twin Blade",
     "king_slam": "King's Slam",
@@ -458,35 +494,35 @@
     "chill_duration_pct": "Chill Dur",
     "freeze_chance": "Freeze",
     "freeze_duration_pct": "Freeze Dur",
-    "ignite_resist_pct": "Ignite Res",
+    "ignite_resist_pct": "Ignite Resist",
     "evasion_increased_pct": "Evasion",
     "evasion_more_pct": "Evasion more",
     "evasion": "EVA",
-    "hp_on_taken_hit": "HP when hit",
+    "hp_on_taken_hit": "HP when Hit",
     "ignite_lifesteal": "Ignite Leech",
-    "shield_on_evade_streak_hit_pct": "Evade Shield",
+    "shield_on_evade_streak_hit_pct": "Evasion Shield",
     "atk": "ATK",
     "def": "DEF",
     "hp": "HP",
     "auto_cleanse_interval_ms": "Auto Cleanse",
     "block_chance": "Block",
-    "chill_freeze_damage_mult": "Chill/Freeze Dmg",
-    "chill_resist_pct": "Chill Res",
+    "chill_freeze_damage_mult": "Chill/Freeze DMG",
+    "chill_resist_pct": "Chill Resist",
     "critical_lifesteal_pct": "Crit Leech",
-    "freeze_resist_pct": "Freeze Res",
+    "freeze_resist_pct": "Freeze Resist",
     "hp_to_shield": "HP to Shield",
     "ignite_damage_more_pct": "Ignite more",
     "ignite_damage_reduction": "Ignite DR",
     "ignite_spread": "Ignite Spread",
     "ignite_stacking_damage": "Stacking Ignite",
-    "lifestealPct": "Lifesteal",
+    "lifestealPct": "Leech",
     "low_hp_damage_reduction_pct": "Low HP DR",
-    "no_direct_damage": "No Direct Dmg",
+    "no_direct_damage": "No Direct DMG",
     "pet_drop_rate_pct": "Pet Drop",
     "pet_effect_pct": "Pet Effect",
     "poison_lifesteal": "Poison Leech",
-    "poison_max_stacks": "Poison Stacks",
-    "poison_resist_pct": "Poison Res",
+    "poison_duration": "Poison Dur",
+    "poison_resist_pct": "Poison Resist",
     "repeat_hit_damage_reduction_pct": "Repeat Hit DR",
     "retaliate_def_pct": "DEF Retaliate",
     "shield": "Shield",
@@ -495,7 +531,18 @@
     "shield_more_pct": "Shield more",
     "shield_on_10_attacks_pct": "Shield/10 hits",
     "shield_recharge_delay_ms": "Shield Delay",
-    "shield_recharge_pct": "Shield Recharge"
+    "shield_recharge_pct": "Shield Recharge",
+    "block_retaliate_pct": "Retribution",
+    "chill_stacking": "Permafrost",
+    "crit_overflow_to_crit_damage": "Execution",
+    "ignite_parallel": "Annihilation",
+    "overheal_to_shield": "World Tree's Blessing",
+    "crit_ailment_damage_pct": "Torment",
+    "fire_ice_inc_pct": "Duality",
+    "crit_skill_cooldown_pct": "Arcana",
+    "temp_minion_burst_pct": "Last Rites",
+    "keystone_compass": "Void",
+    "direct_damage_less_pct": "Direct DMG less"
   },
   "dungeon": {
     "floors": "{{count}} Floors",
@@ -639,6 +686,10 @@
     "uber_true_final_boss": {
       "name": "Uber True Final Boss",
       "description": "The being that brings true endings."
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber Demon Lord",
+      "description": "A demon lord beyond dimensions, manifesting only before those who have repelled every Uber and UberUber boss. Its monstrous regeneration shrugs off all but the mightiest onslaught."
     }
   },
   "items": {
@@ -1430,6 +1481,39 @@
     },
     "final_land_evasion_accessory": {
       "name": "End Charm"
+    },
+    "uber_uber_demon_sigil": {
+      "name": "UberUber Sigil of Hellfire"
+    },
+    "retaliation_bulwark": {
+      "name": "Bulwark of Retribution"
+    },
+    "frost_sigil": {
+      "name": "Frost Sigil"
+    },
+    "execution_blade": {
+      "name": "Executioner's Blade"
+    },
+    "annihilation_staff": {
+      "name": "Staff of Annihilation"
+    },
+    "world_tree_branch": {
+      "name": "World Tree Branch"
+    },
+    "torment_fang": {
+      "name": "Torment Fang"
+    },
+    "duality_gauntlet": {
+      "name": "Duality Gauntlet"
+    },
+    "arcane_step": {
+      "name": "Arcane Step"
+    },
+    "funeral_shroud": {
+      "name": "Funeral Shroud"
+    },
+    "void_compass": {
+      "name": "Void Compass"
     }
   },
   "monsters": {
@@ -1735,6 +1819,12 @@
     },
     "uber_true_final_boss": {
       "name": "Uber True Final Boss"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber Demon Lord"
+    },
+    "kelpy": {
+      "name": "Kelpie"
     }
   },
   "skills": {
@@ -1812,9 +1902,9 @@
       "abyssalEbb": "Abyssal Ebb",
       "abyssalEbbDesc": "-15% attack speed for 2 turns",
       "tentacleFlurry": "Tentacle Flurry",
-      "tentacleFlurryDesc": "Every 10th attack becomes a 10-hit flurry",
+      "tentacleFlurryDesc": "Every 10th attack adds 9 follow-up hits (10 in a row; each follow-up deals 1/3 of a normal attack)",
       "frostAura": "Abyssal Frost Aura",
-      "frostAuraDesc": "Chills and freezes the player on attack",
+      "frostAuraDesc": "On attack: 10% chance to Freeze and 20% chance to Chill the player",
       "freezeResist": "Abyssal Aegis",
       "freezeResistDesc": "70% chance to resist freeze attempts",
       "igniteResist": "Dampened Embers",
@@ -1827,7 +1917,9 @@
       "blackFlame": "Blackflame Mark",
       "blackFlameDesc": "+10% damage reduction permanently (triggers below 50% HP)",
       "crown": "Crown of Ruin",
-      "crownDesc": "Enables HP recovery on hit (triggers below 50% HP)"
+      "crownDesc": "Enables HP recovery on hit (triggers below 50% HP)",
+      "infernalWrath": "Hour of Ruin",
+      "infernalWrathDesc": "After a grace period, the Demon Lord's attacks escalate endlessly over time. Fail to bring it down quickly and even the mightiest will eventually be destroyed."
     },
     "true_final_boss": {
       "name": "End",
@@ -1842,7 +1934,7 @@
     "runStart": "=== Run {{count}} Start ===",
     "enemyAppeared": "{{enemy}} appeared!",
     "playerAttack": "Player attacks! {{enemy}} takes {{damage}} damage!",
-    "criticalHit": "Critical hit! {{enemy}} takes {{damage}} damage!",
+    "criticalHit": "Crit! {{enemy}} takes {{damage}} damage!",
     "enemyAttack": "{{enemy}} attacks! You take {{damage}} damage!",
     "blocked": "Blocked! You stopped {{enemy}}'s attack!",
     "enemyDefeated": "Defeated {{enemy}}! Gained {{exp}} EXP!",
@@ -1886,7 +1978,14 @@
     "kingSlamHit": "[King's Slam] triggered! {{damage}} damage to {{enemy}}!",
     "twinBladeHit": "[Twin Blade] follow-up! {{damage}} damage to {{enemy}}!",
     "royalRoar": "[Royal Roar] triggered! Cleansed poison and chill!",
-    "evaded": "Evaded {{enemy}}'s attack!"
+    "evaded": "Evaded {{enemy}}'s attack!",
+    "engraveDrop": "Obtained {{name}} Engrave!",
+    "minionAttack": "Skeleton {{label}} attacks! {{enemy}} takes {{damage}} damage!",
+    "minionCriticalHit": "Skeleton {{label}} crits! {{enemy}} takes {{damage}} damage!",
+    "skillCast": "[{{skill}}] activated!",
+    "skillHit": "[{{skill}}] {{enemy}} takes {{damage}} damage!",
+    "petAttack": "{{pet}} attacks! {{enemy}} takes {{damage}} damage!",
+    "petCriticalHit": "{{pet}} crits! {{enemy}} takes {{damage}} damage!"
   },
   "passiveTree": {
     "title": "Passive Tree",
@@ -1900,7 +1999,42 @@
     "respecButton": "Respec (Cost: {{count}})",
     "noRespecToken": "No respec items",
     "cannotRespec": "Other nodes depend on this",
-    "startHere": "START"
+    "startHere": "START",
+    "a11y": {
+      "sectionAvailable": "Available nodes",
+      "sectionUnlocked": "Unlocked nodes",
+      "sectionLocked": "Locked nodes",
+      "sectionCount": "{{count}} nodes",
+      "statusUnlocked": "Unlocked",
+      "statusAvailable": "Available",
+      "statusLocked": "Locked",
+      "requirement": "Requires: {{names}}",
+      "requirementOr": " or ",
+      "unlockHint": "Double tap to unlock",
+      "refundHint": "Double tap to refund",
+      "announceUnlocked": "Unlocked {{name}}. {{points}} points remaining",
+      "announceRefunded": "Refunded {{name}}. {{points}} points remaining",
+      "showLocked": "Show locked nodes ({{count}})",
+      "hideLocked": "Hide locked nodes",
+      "summary": "{{points}} SP. {{unlocked}} unlocked. {{available}} available",
+      "uberSummary": "{{points}} Uber points. {{unlocked}} unlocked. {{available}} available",
+      "uberPoints": "{{count}} Uber points",
+      "switchToList": "Switch to list view",
+      "switchToMap": "Switch to tree view",
+      "distance": "{{count}} nodes away",
+      "nodeNameWithArea": "{{name}} ({{area}})",
+      "areaWithIndex": "{{area}} {{index}}",
+      "compass": {
+        "n": "north",
+        "ne": "northeast",
+        "e": "east",
+        "se": "southeast",
+        "s": "south",
+        "sw": "southwest",
+        "w": "west",
+        "nw": "northwest"
+      }
+    }
   },
   "passiveNodes": {
     "start": {
@@ -1937,7 +2071,7 @@
     },
     "poison_key1": {
       "name": "Venom Wielder",
-      "description": "Poison Chance +10%, Poison Damage +20%, Poison Lifesteal +30%"
+      "description": "Poison Chance +10%, Poison Damage +20%, Poison Leech +30%"
     },
     "poison_8": {
       "name": "Poison Knowledge III",
@@ -1948,7 +2082,7 @@
       "description": "Poison Damage +15%"
     },
     "poison_10": {
-      "name": "Poison Resistance",
+      "name": "Poison Resist",
       "description": "DEF +5% increased, HP +15"
     },
     "poison_11": {
@@ -1961,7 +2095,7 @@
     },
     "poison_13": {
       "name": "Poison Stack Boost",
-      "description": "Poison can stack up to 2"
+      "description": "Poison duration +1 turn"
     },
     "poison_a1": {
       "name": "Abyssal Poison",
@@ -1969,7 +2103,7 @@
     },
     "poison_a2": {
       "name": "Poison Apex",
-      "description": "Poison Stacks +3 (up to 5 total)"
+      "description": "Poison duration +1 turn"
     },
     "poison_b1": {
       "name": "Poison Guard",
@@ -2005,11 +2139,11 @@
     },
     "crit_1": {
       "name": "Critical Basics",
-      "description": "ATK +15, HP +10, Critical Chance +3%"
+      "description": "ATK +15, HP +10, Crit Chance +3%"
     },
     "crit_2": {
       "name": "Critical Aim I",
-      "description": "ATK +10, HP +10, Critical Chance +3%"
+      "description": "ATK +10, HP +10, Crit Chance +3%"
     },
     "crit_3": {
       "name": "Attack Up",
@@ -2017,11 +2151,11 @@
     },
     "crit_4": {
       "name": "Deadly Blow I",
-      "description": "Critical Damage +30%"
+      "description": "Crit Damage +30%"
     },
     "crit_5": {
       "name": "Critical Aim II",
-      "description": "ATK +10, HP +10, Critical Chance +3%"
+      "description": "ATK +10, HP +10, Crit Chance +3%"
     },
     "crit_6": {
       "name": "Attack Up II",
@@ -2029,15 +2163,15 @@
     },
     "crit_7": {
       "name": "Deadly Blow II",
-      "description": "Critical Damage +50%"
+      "description": "Crit Damage +50%"
     },
     "crit_key1": {
       "name": "Lethal Blow",
-      "description": "Critical Damage +80%"
+      "description": "Crit Damage +80%"
     },
     "crit_8": {
       "name": "Critical Aim III",
-      "description": "Critical Chance +5%"
+      "description": "Crit Chance +5%"
     },
     "crit_9": {
       "name": "Attack Amplify",
@@ -2045,11 +2179,11 @@
     },
     "crit_10": {
       "name": "Deadly Blow III",
-      "description": "Critical Damage +60%"
+      "description": "Crit Damage +60%"
     },
     "crit_11": {
       "name": "Critical Aim IV",
-      "description": "Critical Chance +5%"
+      "description": "Crit Chance +5%"
     },
     "crit_12": {
       "name": "Attack Up III",
@@ -2057,27 +2191,27 @@
     },
     "crit_13": {
       "name": "Deadly Blow IV",
-      "description": "Critical Damage +80%"
+      "description": "Crit Damage +80%"
     },
     "crit_a1": {
       "name": "Precision Strike",
-      "description": "Critical Chance +8%"
+      "description": "Crit Chance +8%"
     },
     "crit_a2": {
       "name": "Sure Critical",
-      "description": "Critical Chance +10%"
+      "description": "Crit Chance +10%"
     },
     "crit_b1": {
       "name": "Devastating Blow",
-      "description": "Critical Damage +100%"
+      "description": "Crit Damage +100%"
     },
     "crit_b2": {
       "name": "Blade of Annihilation",
-      "description": "Critical Damage +120%"
+      "description": "Crit Damage +120%"
     },
     "crit_14": {
       "name": "Critical Aim V",
-      "description": "Critical Chance +5%"
+      "description": "Crit Chance +5%"
     },
     "crit_15": {
       "name": "Blood Blade",
@@ -2085,7 +2219,7 @@
     },
     "crit_16": {
       "name": "Deadly Blow V",
-      "description": "Critical Damage +130%"
+      "description": "Crit Damage +130%"
     },
     "crit_17": {
       "name": "Blood Thirst",
@@ -2093,19 +2227,19 @@
     },
     "crit_final1": {
       "name": "Lethal Blade",
-      "description": "Critical Chance +10%, Critical Damage +200%"
+      "description": "Crit Chance +10%, Crit Damage +200%"
     },
     "crit_final2": {
       "name": "Executioner",
-      "description": "HP on Crit +150, ATK 15% more, Damage Absorption on Crit +30%"
+      "description": "HP on Crit +150, ATK 15% more, Crit Leech +30%"
     },
     "guard_1": {
       "name": "Guard Basics",
-      "description": "DEF +5, Damage Reduction +1%"
+      "description": "DEF +5, Damage Defer +3%"
     },
     "guard_2": {
       "name": "Stalwart Guard I",
-      "description": "Damage Reduction +1%"
+      "description": "Damage Defer +3%"
     },
     "guard_3": {
       "name": "Defense Up",
@@ -2117,7 +2251,7 @@
     },
     "guard_5": {
       "name": "Stalwart Guard II",
-      "description": "Damage Reduction +1%"
+      "description": "Damage Defer +3%"
     },
     "guard_6": {
       "name": "Defense Up II",
@@ -2129,11 +2263,11 @@
     },
     "guard_key1": {
       "name": "Ironwall Shield",
-      "description": "Damage Reduction +3%"
+      "description": "Damage Defer +5%"
     },
     "guard_8": {
       "name": "Stalwart Guard III",
-      "description": "Damage Reduction +2%"
+      "description": "Damage Defer +4%"
     },
     "guard_iron_1": {
       "name": "Solid Stance",
@@ -2157,7 +2291,7 @@
     },
     "guard_iron_ks": {
       "name": "Ironwall Guardian",
-      "description": "Damage Reduction +5%, DEF 5% more"
+      "description": "Damage Defer +8%, DEF 5% more"
     },
     "guard_fort_1": {
       "name": "Sturdy Body",
@@ -2181,7 +2315,7 @@
     },
     "guard_fort_ks": {
       "name": "Indestructible Wall",
-      "description": "Damage Reduction +3%, HP 20% more"
+      "description": "Damage Defer +6%, HP 20% more"
     },
     "guard_regen_1": {
       "name": "Recovery Basics",
@@ -2205,7 +2339,7 @@
     },
     "guard_regen_ks": {
       "name": "Wellspring of Life",
-      "description": "Damage Reduction +2%, HP Regen +300/s, HP on Hit +100"
+      "description": "Damage Defer +5%, HP Regen +300/s, HP on Hit +100"
     },
     "guard_retal_1": {
       "name": "Defiant Stance",
@@ -2229,14 +2363,14 @@
     },
     "guard_retal_ks": {
       "name": "Steel Retaliation",
-      "description": "Damage Reduction +2%, Reflect 30% of DEF as damage when hit"
+      "description": "Damage Defer +5%, Retaliate for 30% of DEF when hit"
     },
     "vamp_1": {
-      "name": "Lifesteal Basics",
+      "name": "Leech Basics",
       "description": "ATK +5, HP on Hit +10"
     },
     "vamp_2": {
-      "name": "Lifesteal I",
+      "name": "Leech I",
       "description": "HP on Hit +10"
     },
     "vamp_3": {
@@ -2248,7 +2382,7 @@
       "description": "HP Regen per Turn +8"
     },
     "vamp_5": {
-      "name": "Lifesteal II",
+      "name": "Leech II",
       "description": "HP on Hit +10"
     },
     "vamp_6": {
@@ -2264,7 +2398,7 @@
       "description": "HP on Hit +20"
     },
     "vamp_8": {
-      "name": "Lifesteal III",
+      "name": "Leech III",
       "description": "HP on Hit +10"
     },
     "vamp_9": {
@@ -2276,7 +2410,7 @@
       "description": "HP Regen per Turn 1%"
     },
     "vamp_11": {
-      "name": "Lifesteal IV",
+      "name": "Leech IV",
       "description": "HP on Hit +10"
     },
     "vamp_12": {
@@ -2304,7 +2438,7 @@
       "description": "HP Regen per Turn +20"
     },
     "vamp_14": {
-      "name": "Lifesteal V",
+      "name": "Leech V",
       "description": "HP on Hit +10"
     },
     "vamp_15": {
@@ -2312,7 +2446,7 @@
       "description": "ATK +20% increased"
     },
     "vamp_16": {
-      "name": "Lifesteal VI",
+      "name": "Leech VI",
       "description": "HP on Hit +10"
     },
     "vamp_17": {
@@ -2517,7 +2651,7 @@
     },
     "ignite_key1": {
       "name": "Slow Flame",
-      "description": "[Keystone] Ignite Chance +6%, Damage Reduction +10% when AS < 0.8"
+      "description": "[Keystone] Ignite Chance +6%, Ignite Damage +10% inc every 5 Ignites (max +200%)"
     },
     "ignite_8": {
       "name": "Ignite Up III",
@@ -2997,7 +3131,7 @@
     },
     "cri_b1_n": {
       "name": "Warrior Technique",
-      "description": "ATK +18, Critical chance +3%, HP on hit taken +25recovery, Block chance +2%"
+      "description": "ATK +18, Crit chance +3%, HP when Hit +25, Block chance +2%"
     },
     "cri_b1_e": {
       "name": "Training",
@@ -3005,7 +3139,7 @@
     },
     "cri_b1_k": {
       "name": "Critical Mastery",
-      "description": "ATK +8% increased, Critical chance +8%, Critical damage +35%, Damage defer +3%, HP on hit taken +35recovery, Block chance +4%"
+      "description": "ATK +8% increased, Crit chance +8%, Crit damage +35%, Damage defer +3%, HP when Hit +35, Block chance +4%"
     },
     "cri_b2_c": {
       "name": "Training",
@@ -3013,7 +3147,7 @@
     },
     "cri_b2_n": {
       "name": "Sure Hit",
-      "description": "ATK +12, Critical chance +5%, Critical damage +25%, HP on hit +35recovery"
+      "description": "ATK +12, Crit chance +5%, Crit damage +25%, HP on Hit +35"
     },
     "cri_b2_e": {
       "name": "Training",
@@ -3021,7 +3155,7 @@
     },
     "cri_b2_k": {
       "name": "Asura",
-      "description": "ATK +25, Critical damage +60%, Damage defer +4%, HP on hit taken +45recovery, Block chance +5%, Attack speed 5% more"
+      "description": "ATK +25, Crit damage +60%, Damage defer +4%, HP when Hit +45, Block chance +5%, Attack speed 5% more"
     },
     "cri_b3_c": {
       "name": "Training",
@@ -3029,7 +3163,7 @@
     },
     "cri_b3_n": {
       "name": "Flash Cut",
-      "description": "ATK +24, Critical chance +5%, Critical damage +30%, HP on hit +45recovery"
+      "description": "ATK +24, Crit chance +5%, Crit damage +30%, HP on Hit +45"
     },
     "cri_b3_e": {
       "name": "Training",
@@ -3045,7 +3179,7 @@
     },
     "cri_b3_k": {
       "name": "Executioner",
-      "description": "ATK +15% increased, ATK 14% more, HP on crit +120recovery, Critical damage lifesteal +30%, Damage defer +5%, HP on hit taken +70recovery, HP on hit +70recovery, Block chance +8%, Repeated hit damage reduction +15%"
+      "description": "ATK +15% increased, ATK 14% more, HP on Crit +120, Crit leech +30%, Damage defer +5%, HP when Hit +70, HP on Hit +70, Block chance +8%, Repeat Hit DR +15%"
     },
     "def_b1_c": {
       "name": "Polish",
@@ -3109,7 +3243,7 @@
     },
     "def_b3_k": {
       "name": "Reactive Armor",
-      "description": "Damage defer +5%, DEF retaliation on hit +25%, Shield 20% more, shield recovery +18% every 10 attacks, repeated hit damage reduction +25%, low HP damage reduction +20%"
+      "description": "Damage defer +5%, DEF retaliation on hit +25%, Shield 20% more, shield recovery +18% every 10 attacks, Repeat Hit DR +25%, low HP damage reduction +20%"
     },
     "poi_b1_c": {
       "name": "Poison Training",
@@ -3125,7 +3259,7 @@
     },
     "poi_b1_k": {
       "name": "Deadly Venom Discipline",
-      "description": "Poison chance +10%, Poison damage +28%, Poison damage lifesteal +12%, EVA +45, EVA +20% increased"
+      "description": "Poison chance +10%, Poison damage +28%, Poison leech +12%, EVA +45, EVA +20% increased"
     },
     "poi_b2_c": {
       "name": "Poison Training",
@@ -3133,7 +3267,7 @@
     },
     "poi_b2_n": {
       "name": "Proliferation",
-      "description": "Poison chance +10%, Poison stacks +1, EVA +35, EVA +10% increased"
+      "description": "Poison chance +10%, Poison duration +1 turn, EVA +35, EVA +10% increased"
     },
     "poi_b2_e": {
       "name": "Poison Training",
@@ -3149,7 +3283,7 @@
     },
     "poi_b2_k": {
       "name": "Phantom Accumulation",
-      "description": "EVA +60, EVA +25% increased, EVA 12% more, Shield recovery on hit after evade streak +8%"
+      "description": "EVA +60, EVA +25% increased, EVA 12% more, Shield recovery on hit after evasion streak +8%"
     },
     "poi_b3_c": {
       "name": "Poison Training",
@@ -3157,7 +3291,7 @@
     },
     "poi_b3_n": {
       "name": "Venom-Sealed Barrier",
-      "description": "Poison chance +8%, Poison damage lifesteal +10%, EVA +40, EVA +15% increased, Shield +10% increased, Shield takes damage over time, Poison resist +20%"
+      "description": "Poison chance +8%, Poison leech +10%, EVA +40, EVA +15% increased, Shield +10% increased, Shield takes damage over time, Poison resist +20%"
     },
     "poi_b3_e": {
       "name": "Poison Training",
@@ -3172,8 +3306,8 @@
       "description": "ATK +12, Attack speed +2%"
     },
     "poi_b3_k": {
-      "name": "Pure Venom",
-      "description": "Poison damage 65% more, Poison damage lifesteal +25%, No direct damage"
+      "name": "Pure Poison",
+      "description": "Poison damage 65% more, Poison leech +25%, No direct damage"
     },
     "pet_b1_c": {
       "name": "Bond",
@@ -3197,7 +3331,7 @@
     },
     "pet_b2_n": {
       "name": "Healing Bond",
-      "description": "HP regen/sec +90recovery, HP on hit +60recovery, Pet effect +10%, Block chance +4%"
+      "description": "HP regen/sec +90, HP on Hit +60, Pet effect +10%, Block chance +4%"
     },
     "pet_b2_e": {
       "name": "Bond",
@@ -3205,7 +3339,7 @@
     },
     "pet_b2_k": {
       "name": "Unyielding Bond",
-      "description": "HP regen/sec +2%, Damage defer +5%, HP on hit +80recovery, Pet effect +25%, Block chance +10%"
+      "description": "HP regen/sec +2%, Damage defer +5%, HP on Hit +80, Pet effect +25%, Block chance +10%"
     },
     "pet_b3_c": {
       "name": "Bond",
@@ -3229,7 +3363,7 @@
     },
     "pet_b3_k": {
       "name": "Symbiosis",
-      "description": "HP 25% more, HP regen/sec +3%, Damage defer +6%, HP on hit +110recovery, Pet effect +40%, Pet drop rate +0.5%, Low HP damage reduction +20%"
+      "description": "HP 25% more, HP regen/sec +3%, Damage defer +6%, HP on Hit +110, Pet effect +40%, Pet drop rate +0.5%, Low HP damage reduction +20%"
     },
     "frz_b1_c": {
       "name": "Frost Training",
@@ -3269,7 +3403,7 @@
     },
     "frz_b3_n": {
       "name": "Permafrost",
-      "description": "Damage defer +7%, Freeze resist +15%, Repeated hit damage reduction +12%, 8000ms every cleanse status ailments, Chill effect +20%, Freeze chance +4%"
+      "description": "Damage defer +7%, Freeze resist +15%, Repeat Hit DR +12%, Cleanse status ailments every 8000ms, Chill effect +20%, Freeze chance +4%"
     },
     "frz_b3_e": {
       "name": "Frost Training",
@@ -3293,7 +3427,7 @@
     },
     "ign_b1_n": {
       "name": "Fire Discipline",
-      "description": "Ignite chance +8%, Ignite damage +18%, Ignite damage lifesteal +5%"
+      "description": "Ignite chance +8%, Ignite damage +18%, Ignite leech +5%"
     },
     "ign_b1_e": {
       "name": "Fire Training",
@@ -3301,7 +3435,7 @@
     },
     "ign_b1_k": {
       "name": "Hellfire Discipline",
-      "description": "Ignite chance +10%, Ignite damage +30%, Ignite damage lifesteal +15%, Damage taken from ignited enemies reduced +6%"
+      "description": "Ignite chance +10%, Ignite damage +30%, Ignite leech +15%, Damage reduction vs ignited enemies +6%"
     },
     "ign_b2_c": {
       "name": "Fire Training",
@@ -3309,7 +3443,7 @@
     },
     "ign_b2_n": {
       "name": "Hellfire",
-      "description": "Ignite chance +10%, Ignite damage +24%, Ignite duration +15%, Damage taken from ignited enemies reduced +5%"
+      "description": "Ignite chance +10%, Ignite damage +24%, Ignite duration +15%, Damage reduction vs ignited enemies +5%"
     },
     "ign_b2_e": {
       "name": "Fire Training",
@@ -3317,7 +3451,7 @@
     },
     "ign_b2_k": {
       "name": "Inferno",
-      "description": "Ignite damage +35%, Ignite damage 12% more, Ignite duration +25%, Ignite damage lifesteal +10%, Damage taken from ignited enemies reduced +8%"
+      "description": "Ignite damage +35%, Ignite damage 12% more, Ignite duration +25%, Ignite leech +10%, Damage reduction vs ignited enemies +8%"
     },
     "ign_b3_c": {
       "name": "Fire Training",
@@ -3325,7 +3459,7 @@
     },
     "ign_b3_n": {
       "name": "Hellfire Dominion",
-      "description": "Ignite chance +12%, Ignite damage +28%, Ignite damage lifesteal +16%, Damage taken from ignited enemies reduced +8%"
+      "description": "Ignite chance +12%, Ignite damage +28%, Ignite leech +16%, Damage reduction vs ignited enemies +8%"
     },
     "ign_b3_e": {
       "name": "Fire Training",
@@ -3341,7 +3475,7 @@
     },
     "ign_b3_k": {
       "name": "Heavenly Blaze",
-      "description": "Ignite damage 40% more, Ignite damage lifesteal +15%, Damage taken from ignited enemies reduced +10%, Damage defer +5%"
+      "description": "Ignite damage 40% more, Ignite leech +15%, Damage reduction vs ignited enemies +10%, Damage defer +5%"
     },
     "stat_def_inc_flat1": {
       "name": "Heavy Armor",
@@ -3393,15 +3527,15 @@
     },
     "sustain_0_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +30recovery"
+      "description": "HP on Hit +30"
     },
     "sustain_0_leech1": {
-      "name": "Critical Leech",
-      "description": "Critical damage lifesteal +10%"
+      "name": "Crit Leech",
+      "description": "Crit leech +10%"
     },
     "sustain_0_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_0_defer1": {
       "name": "Deflection",
@@ -3409,15 +3543,15 @@
     },
     "sustain_1_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_1_leech1": {
       "name": "Guard Leech",
-      "description": "Lifesteal +2%, Block chance +2%"
+      "description": "Leech +2%, Block chance +2%"
     },
     "sustain_1_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +40recovery"
+      "description": "HP on Hit +40"
     },
     "sustain_1_defer1": {
       "name": "Deflection",
@@ -3425,15 +3559,15 @@
     },
     "sustain_2_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +30recovery"
+      "description": "HP on Hit +30"
     },
     "sustain_2_leech1": {
       "name": "Toxic Blood Leech",
-      "description": "Poison damage lifesteal +8%"
+      "description": "Poison leech +8%"
     },
     "sustain_2_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_2_defer1": {
       "name": "Deflection",
@@ -3441,15 +3575,15 @@
     },
     "sustain_3_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_3_leech1": {
-      "name": "Lifesteal",
-      "description": "Lifesteal +2%"
+      "name": "Leech",
+      "description": "Leech +2%"
     },
     "sustain_3_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +45recovery"
+      "description": "HP on Hit +45"
     },
     "sustain_3_defer1": {
       "name": "Deflection",
@@ -3457,15 +3591,15 @@
     },
     "sustain_4_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +30recovery"
+      "description": "HP on Hit +30"
     },
     "sustain_4_leech1": {
       "name": "Frostbite Leech",
-      "description": "Lifesteal +2%, Freeze resist +5%"
+      "description": "Leech +2%, Freeze resist +5%"
     },
     "sustain_4_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_4_defer1": {
       "name": "Deflection",
@@ -3473,19 +3607,313 @@
     },
     "sustain_5_hit1": {
       "name": "Life Tap",
-      "description": "HP on hit +30recovery"
+      "description": "HP on Hit +30"
     },
     "sustain_5_leech1": {
       "name": "Flame Leech",
-      "description": "Ignite damage lifesteal +8%"
+      "description": "Ignite leech +8%"
     },
     "sustain_5_hit2": {
       "name": "Life Tap",
-      "description": "HP on hit +35recovery"
+      "description": "HP on Hit +35"
     },
     "sustain_5_defer1": {
       "name": "Deflection",
       "description": "Damage defer +3%"
+    },
+    "ice_1": {
+      "name": "Ice Basics",
+      "description": "HP +15, Chill chance +3%"
+    },
+    "ice_2": {
+      "name": "Frost Knowledge I",
+      "description": "Chill chance +3%"
+    },
+    "ice_3": {
+      "name": "Ice Barrier",
+      "description": "DEF +5, Chill effect +10%"
+    },
+    "ice_4": {
+      "name": "Lasting Frost",
+      "description": "Chill duration +20%"
+    },
+    "ice_5": {
+      "name": "Frost Knowledge II",
+      "description": "Chill chance +5%"
+    },
+    "ice_6": {
+      "name": "Sign of Freezing",
+      "description": "Freeze chance +2%"
+    },
+    "ice_7": {
+      "name": "HP Up",
+      "description": "HP +20, DEF +3"
+    },
+    "ice_key1": {
+      "name": "Freezing Dominion",
+      "description": "[Keystone] Chill chance +8%, Chill effect +20%, Freeze chance +2%"
+    },
+    "ice_8": {
+      "name": "Abyssal Chill",
+      "description": "Chill chance +5%, Chill effect +15%"
+    },
+    "ice_9": {
+      "name": "Permafrost",
+      "description": "Freeze chance +2%, Freeze duration +30%"
+    },
+    "ice_10": {
+      "name": "Ice Armor",
+      "description": "DEF +10, Damage defer +5%, Chill duration +25%"
+    },
+    "ice_final1": {
+      "name": "Absolute Zero",
+      "description": "Chill chance +5%, Freeze chance +2%, Chill effect +25%"
+    },
+    "ice_final2": {
+      "name": "Glacial End",
+      "description": "Freeze chance +2%, Freeze duration +50%, HP +15% increased"
+    },
+    "necromancer_start": {
+      "name": "Necromantic Aptitude",
+      "description": "HP +55, ATK +8, DEF +6"
+    },
+    "min_j0": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_j1": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_j2": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_j3": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_si": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_s0": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "min_s1": {
+      "name": "Vitality",
+      "description": "HP +55, Block chance +1%"
+    },
+    "min_s2": {
+      "name": "Stalwart",
+      "description": "DEF +14"
+    },
+    "ring0_6_1": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "ring0_6_2": {
+      "name": "Vitality",
+      "description": "HP +55, Block chance +1%"
+    },
+    "ring0_6_3": {
+      "name": "Stalwart",
+      "description": "DEF +14"
+    },
+    "ring0_6_4": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "ring1_6_1": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "ring1_6_2": {
+      "name": "Vitality",
+      "description": "HP +55, Block chance +1%"
+    },
+    "ring1_6_3": {
+      "name": "Stalwart",
+      "description": "DEF +14"
+    },
+    "ring2_6_1": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "ring2_6_2": {
+      "name": "Vitality",
+      "description": "HP +55, Block chance +1%"
+    },
+    "ring3_6_1": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "min_b1_c": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b1_n": {
+      "name": "Bone Brigade",
+      "description": "Skeleton damage +15% increased, Skeleton attack speed +8%"
+    },
+    "min_b1_e": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b1_k": {
+      "name": "March of the Dead",
+      "description": "Skeleton damage +10% increased, Skeleton attack speed +20%"
+    },
+    "min_b2_c": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b2_n": {
+      "name": "Skeletal Drill",
+      "description": "Skeleton damage +20% increased"
+    },
+    "min_b2_e": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b2_g1": {
+      "name": "Vitality",
+      "description": "HP +55, Block chance +1%"
+    },
+    "min_b2_g2": {
+      "name": "Stalwart",
+      "description": "DEF +14"
+    },
+    "min_b2_k": {
+      "name": "Bone Horde",
+      "description": "Skeletons +1, Skeleton damage -25% more"
+    },
+    "min_b3_c": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b3_n": {
+      "name": "Spectral Ward",
+      "description": "HP +8% increased, Damage defer +5%"
+    },
+    "min_b3_e": {
+      "name": "Necromantic Study",
+      "description": "HP +40, Skeleton damage +6% increased"
+    },
+    "min_b3_g1": {
+      "name": "Stalwart",
+      "description": "DEF +14"
+    },
+    "min_b3_g2": {
+      "name": "Strength",
+      "description": "ATK +12, Attack speed +2%"
+    },
+    "min_b3_k": {
+      "name": "Lord of the Underworld",
+      "description": "Skeletons +1, Skeleton attack speed -20%"
+    },
+    "sustain_6_hit1": {
+      "name": "Life Tap",
+      "description": "HP on Hit +45"
+    },
+    "sustain_6_leech1": {
+      "name": "Crit Leech",
+      "description": "Crit leech +10%"
+    },
+    "sustain_6_hit2": {
+      "name": "Life Tap",
+      "description": "HP on Hit +50"
+    },
+    "sustain_6_defer1": {
+      "name": "Deflection",
+      "description": "Damage defer +4%"
+    }
+  },
+  "passiveNodesS4": {
+    "cri_b3_k": {
+      "description": "ATK +15% increased, ATK 7% more, HP on Crit +120, Crit leech +30%, Damage defer +5%, HP when Hit +70, HP on Hit +70, Block chance +8%, Repeat Hit DR +15%"
+    },
+    "def_b1_k": {
+      "description": "DEF +30, DEF +20% increased, DEF 5% more, Damage defer +6%, Block chance +7%"
+    },
+    "def_b2_k": {
+      "description": "Shield +35% increased, Shield 6% more, Convert max HP to shield, Shield takes damage over time"
+    },
+    "def_b3_k": {
+      "description": "Damage defer +5%, DEF retaliation on hit +25%, Shield 6% more, shield recovery +18% every 10 attacks, Repeat Hit DR +25%, low HP damage reduction +20%"
+    },
+    "poi_b2_k": {
+      "description": "EVA +60, EVA +25% increased, EVA 6% more, Shield recovery on hit after evasion streak +8%"
+    },
+    "poi_b3_k": {
+      "description": "Poison damage 7% more, Poison leech +25%, No direct damage"
+    },
+    "pet_b1_k": {
+      "description": "HP +260, HP 5% more, Damage defer +5%, Pet effect +20%"
+    },
+    "pet_b3_k": {
+      "description": "HP 6% more, HP regen/sec +3%, Damage defer +6%, HP on Hit +110, Pet effect +40%, Pet drop rate +0.5%, Low HP damage reduction +20%"
+    },
+    "frz_b3_k": {
+      "description": "DEF 6% more, Damage defer +8%, Freeze chance +5%, Freeze duration +40%, Damage vs chilled/frozen x1.35"
+    },
+    "sustain_0_hit1": {
+      "description": "HP on Hit +45"
+    },
+    "sustain_0_hit2": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_0_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "sustain_1_hit1": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_1_hit2": {
+      "description": "HP on Hit +55"
+    },
+    "sustain_1_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "sustain_2_hit1": {
+      "description": "HP on Hit +45"
+    },
+    "sustain_2_hit2": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_2_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "sustain_3_hit1": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_3_hit2": {
+      "description": "HP on Hit +60"
+    },
+    "sustain_3_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "sustain_4_hit1": {
+      "description": "HP on Hit +45"
+    },
+    "sustain_4_hit2": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_4_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "sustain_5_hit1": {
+      "description": "HP on Hit +45"
+    },
+    "sustain_5_hit2": {
+      "description": "HP on Hit +50"
+    },
+    "sustain_5_defer1": {
+      "description": "Damage defer +4%"
+    },
+    "ign_b3_k": {
+      "description": "Ignite damage 15% more, Ignite leech +15%, Damage reduction vs ignited enemies +10%, Damage defer +5%"
     }
   },
   "ranking": {
@@ -3498,7 +3926,38 @@
     "retry": "Retry",
     "noData": "No ranking data",
     "cacheInfo": "Refresh available in {{minutes}}min",
-    "season": "Season {{season}}"
+    "season": "Season {{season}}",
+    "boards": {
+      "kraken": "Kraken",
+      "demon_lord": "Demon Lord",
+      "dimensional": "Dimensional",
+      "pvp": "PvP"
+    },
+    "ongoing": "(Live)",
+    "allClasses": "All",
+    "selectClass": "Select class",
+    "boardNote": {
+      "kraken": "Season kill order ranking",
+      "demon_lord": "Season kill order ranking",
+      "dimensional": "Highest Dimensional Corridor floor (ties share a rank)",
+      "pvp": "Highest confirmed PvP rating first"
+    },
+    "overallRank": "Overall #{{rank}}",
+    "yourRecords": "Your records",
+    "topList": "Top {{top}}",
+    "updateNote": "Shows the top {{top}}. Updated every 3 hours, so new records can take up to 3 hours to appear",
+    "build": {
+      "open": "View passive tree & gear",
+      "tabs": {
+        "passive": "Passive Tree",
+        "equipment": "Gear & Skills"
+      },
+      "battleSkills": "Battle Skills",
+      "uberTree": "Uber Tree",
+      "loadFailed": "Could not load this build",
+      "unlockedCount": "Allocated: {{count}}"
+    },
+    "pvpUpdateNote": "Shows the top 100. Updated hourly, so it can take up to an hour for a battle to show"
   },
   "modDescriptions": {
     "poisonChance": "Poison Chance +{{value}}%",
@@ -3506,36 +3965,47 @@
     "igniteDuration": "Ignite Duration +{{value}}%",
     "igniteTickSpeed": "Ignite Tick Speed +{{value}}%",
     "igniteDamage": "Ignite Damage +{{value}}%",
-    "criticalChance": "Critical Chance +{{value}}%",
-    "criticalDamage": "Critical Damage +{{value}}%",
+    "criticalChance": "Crit Chance +{{value}}%",
+    "criticalDamage": "Crit Damage +{{value}}%",
     "damageDefer": "Damage Defer {{value}}%",
-    "damageReduction": "Damage Taken -{{value}}%",
+    "damageReduction": "Damage Reduction +{{value}}%",
     "attackSpeed": "Attack Speed {{value}}%",
     "hpOnHit": "HP on Hit +{{value}}",
-    "lifesteal": "Lifesteal +{{value}}%",
+    "lifesteal": "Leech +{{value}}%",
     "warlordEnrage": "Warlord",
     "timeAtkInc": "ATK +{{value}}% every 5s",
     "timeDefInc": "DEF +{{value}}% every 5s",
     "timeHpRegen": "HP Regen +{{value}} every 5s",
     "attackSpeedMore": "Attack Speed {{value}}% more",
-    "criticalFollowUpAttack": "Follow-up Attack on Critical",
-    "igniteLifesteal": "Ignite Lifesteal +{{value}}%",
+    "criticalFollowUpAttack": "Follow-up Attack on Crit",
+    "igniteLifesteal": "Ignite Leech +{{value}}%",
     "hpRegenToAtk": "Convert {{value}}% HP Regen to ATK",
     "poisonDamagePct": "Poison Damage +{{value}}%",
     "poisonDamageMore": "Poison Damage {{value}}% more",
-    "poisonDamageReduction": "Damage Taken -{{value}}% vs Poisoned",
-    "hpOnCrit": "HP +{{value}} on Critical",
+    "poisonDamageReduction": "Damage Reduction +{{value}}% vs Poisoned",
+    "hpOnCrit": "HP +{{value}} on Crit",
     "chillChance": "Chill Chance +{{value}}%",
     "chillEffect": "Chill Effect +{{value}}%",
     "chillDuration": "Chill Duration +{{value}}%",
     "freezeChance": "Freeze Chance +{{value}}%",
     "freezeDuration": "Freeze Duration +{{value}}%",
     "igniteResist": "Ignite Damage Taken -{{value}}%",
-    "evasion": "Evasion +{{value}}%",
+    "evasion": "Evasion +{{value}}",
     "evasionIncreased": "Evasion +{{value}}%",
     "evasionMore": "Evasion {{value}}% more",
-    "hpOnTakenHit": "HP +{{value}} when hit",
-    "shieldOnEvadeStreakHit": "Recover {{value}}% of max shield per evade when hit after an evade streak"
+    "hpOnTakenHit": "HP when Hit +{{value}}",
+    "shieldOnEvadeStreakHit": "Recover {{value}}% of max shield per evasion when hit after an evasion streak",
+    "blockRetaliate": "Retribution",
+    "chillStacking": "Permafrost",
+    "critOverflowToCritDamage": "Execution",
+    "igniteParallel": "Annihilation",
+    "overhealToShield": "World Tree's Blessing",
+    "critAilmentDamage": "Torment",
+    "fireIceInc": "Duality",
+    "critSkillCooldown": "Arcana",
+    "tempMinionBurst": "Last Rites",
+    "keystoneCompass": "Void ({{keystone}})",
+    "directDamageLess": "{{value}}% less Attack & Skill Damage"
   },
   "boost": {
     "dropRate": {
@@ -3588,6 +4058,7 @@
     "title": "Shop",
     "subtitle": "Purchase Premium Features",
     "purchased": "Purchased",
+    "inviteActivated": "Activated via invite code",
     "restore": "Restore Purchases",
     "noProducts": "No products available",
     "alreadyPurchased": "Already Purchased",
@@ -3602,6 +4073,8 @@
     "restoreSuccessMessage": "Purchases restored successfully",
     "restoreFailed": "Restore Failed",
     "restoreFailedMessage": "Failed to restore purchases",
+    "restoreEmpty": "Nothing to Restore",
+    "restoreEmptyMessage": "No previous purchases were found. Please make sure you are signed in with the same Apple ID you used to purchase.",
     "inventoryExpansion": {
       "name": "Inventory Expansion",
       "description": "Increases inventory item limit from {{from}} to {{to}}"
@@ -3627,8 +4100,8 @@
       "description": "Allows creating up to 5 characters"
     },
     "speedBoost": {
-      "name": "Speed Boost",
-      "description": "Unlock 2x-3x battle speed options"
+      "name": "3x Speed",
+      "description": "Unlock 3x battle speed"
     },
     "inviteCodeBanner": {
       "title": "Unlock 3x Speed",
@@ -3637,7 +4110,9 @@
     },
     "premiumBundle": {
       "name": "Premium Bundle",
-      "description": "Includes Inventory Expansion, Storage Expansion, Low Tier Filter, Permanent Boost, and Character Slots at a discounted price"
+      "description": "Includes all 7 current premium items (Inventory, Storage and Pet Expansion, Low Tier Filter, Permanent Boost, Character Slots, 3x Speed) at a discounted price",
+      "futureItems": "Every premium item added in the future is included automatically, at no extra cost",
+      "badge": "Best value"
     }
   },
   "news": {
@@ -3691,7 +4166,11 @@
     },
     "earned": "Earned",
     "notEarned": "Not Earned",
-    "newBadge": "New Badge Earned!"
+    "newBadge": "New Badge Earned!",
+    "uber_uber_demon_lord": {
+      "name": "Sovereign of the Dimensional Demon",
+      "description": "Defeated the UberUber Demon Lord"
+    }
   },
   "uberTree": {
     "title": "Uber Tree",
@@ -3707,11 +4186,508 @@
       "frostbite": "Path of Frostbite"
     }
   },
+  "uberNodes": {
+    "uber_start": {
+      "name": "Origin of Awakening",
+      "description": ""
+    },
+    "uber_atk_1": {
+      "name": "Seed of Destruction",
+      "description": "ATK +5% increased"
+    },
+    "uber_atk_2": {
+      "name": "Torrent of Destruction",
+      "description": "ATK +8% increased"
+    },
+    "uber_atk_3": {
+      "name": "Apex of Destruction",
+      "description": "ATK 10% more"
+    },
+    "uber_atk_4": {
+      "name": "Heavy Strike Awakening",
+      "description": "Heavy Strike: Attack Speed -20%, leech 100% of damage dealt as HP. Each attack applies a Grievous stack (max 5). Each Grievous stack multiplies damage by 1.2x. Loses 1 stack every 4 enemy actions."
+    },
+    "uber_def_1": {
+      "name": "Foundation of Immortality",
+      "description": "HP +10% increased"
+    },
+    "uber_def_2": {
+      "name": "Will of Steel",
+      "description": "DEF +10% increased, Damage defer +8%"
+    },
+    "uber_def_3": {
+      "name": "Fountain of Life",
+      "description": "HP regen/sec +5, HP 5% more"
+    },
+    "uber_def_4": {
+      "name": "Guardian Awakening",
+      "description": "Defense Conversion: adds DEF + 20% of Max HP to ATK"
+    },
+    "uber_crit_1": {
+      "name": "Keen Edge",
+      "description": "Crit Chance +5%"
+    },
+    "uber_crit_2": {
+      "name": "Knowledge of Vitals",
+      "description": "Crit Damage +15%"
+    },
+    "uber_crit_3": {
+      "name": "Mind's Eye",
+      "description": "Crit Chance +3%, Attack Speed +5%"
+    },
+    "uber_crit_4": {
+      "name": "Twin Strike Awakening",
+      "description": "Crit Follow-up: a crit triggers a follow-up attack dealing 100% ATK"
+    },
+    "uber_poison_1": {
+      "name": "Venomous Aptitude",
+      "description": "Poison Chance +5%"
+    },
+    "uber_poison_2": {
+      "name": "Corroding Fangs",
+      "description": "Poison Damage +15%"
+    },
+    "uber_poison_3": {
+      "name": "Seeping Venom Mist",
+      "description": "Poison Chance +5%, Poison Damage +10%"
+    },
+    "uber_poison_4": {
+      "name": "Venom Awakening",
+      "description": "Venomous Instinct: each poison application inflicts 1.5 stacks. Fractions accumulate and grant an extra stack once they reach 1."
+    },
+    "uber_ignite_1": {
+      "name": "Infernal Spark",
+      "description": "Ignite Chance +5%"
+    },
+    "uber_ignite_2": {
+      "name": "Scorching Flame",
+      "description": "Ignite Damage +15%"
+    },
+    "uber_ignite_3": {
+      "name": "Blazing Fury",
+      "description": "Ignite Chance +5%, Ignite Damage +10%"
+    },
+    "uber_ignite_4": {
+      "name": "Inferno Awakening",
+      "description": "Searing Acceleration: Ignite duration is halved and its damage interval is halved as well."
+    },
+    "uber_ice_1": {
+      "name": "Breath of Frost",
+      "description": "Chill Chance +5%"
+    },
+    "uber_ice_2": {
+      "name": "Freezing Air",
+      "description": "Chill Chance +3%, Freeze Chance +1%"
+    },
+    "uber_ice_3": {
+      "name": "Prison of Ice Crystals",
+      "description": "Freeze Chance +1%, Chill effect +15%"
+    },
+    "uber_ice_4": {
+      "name": "Frostbite Awakening",
+      "description": "Frostbite Blade: deal 1.5x damage to Chilled or Frozen enemies"
+    }
+  },
   "forceUpdate": {
     "updateTitle": "Update Required",
     "updateMessage": "A new version is available.\nPlease update to continue.",
     "updateButton": "Update",
     "maintenanceTitle": "Under Maintenance",
     "maintenanceMessage": "The app is currently under maintenance.\nPlease try again later."
+  },
+  "engrave": {
+    "title": "Engraving",
+    "hint": "Engrave one chosen mod onto a rare item (one per item, uniques excluded)",
+    "tag": "Engrave",
+    "apply": "Engrave",
+    "applied": "Engraved!",
+    "replaceHint": "All 4 mod slots are full. Choose a mod to replace.",
+    "section": {
+      "stones": "1. Choose an Engrave",
+      "items": "2. Choose an Item",
+      "preview": "3. Preview"
+    },
+    "empty": {
+      "stones": "You have no Engraves (drop from endgame dungeons)",
+      "items": "No rare item can take this Engrave"
+    },
+    "error": {
+      "already": "This item is already engraved",
+      "unique": "Cannot engrave unique items",
+      "slot": "This mod cannot go on this slot",
+      "generic": "Engraving failed",
+      "noStone": "Not enough Engraves"
+    },
+    "mods": {
+      "hp_on_hit": "HP on Hit",
+      "evasion_increased_pct": "Evasion %",
+      "hp_regen_to_atk_pct": "Regen to ATK",
+      "ignite_damage_pct": "Ignite Damage",
+      "atk_increased_pct": "ATK Increased",
+      "critical_damage": "Crit Damage",
+      "hp_bonus": "Max HP",
+      "def_increased_pct": "DEF Increased",
+      "attack_speed_pct": "Attack Speed",
+      "hp_regen": "HP Regen",
+      "damage_reduction_pct": "Damage Reduction",
+      "evasion": "Evasion"
+    }
+  },
+  "battleSkills": {
+    "warrior_cleave": {
+      "name": "Cleave"
+    },
+    "warrior_warcry": {
+      "name": "War Cry"
+    },
+    "warrior_iron_wall": {
+      "name": "Iron Wall"
+    },
+    "elementalist_fireball": {
+      "name": "Fireball"
+    },
+    "elementalist_scorch": {
+      "name": "Scorch"
+    },
+    "elementalist_mana_surge": {
+      "name": "Mana Surge"
+    },
+    "ranger_poison_rain": {
+      "name": "Poison Arrow Rain"
+    },
+    "ranger_snipe": {
+      "name": "Snipe"
+    },
+    "ranger_smoke": {
+      "name": "Smoke Screen"
+    },
+    "frostmage_ice_lance": {
+      "name": "Ice Lance"
+    },
+    "frostmage_ice_cage": {
+      "name": "Ice Cage"
+    },
+    "frostmage_ice_armor": {
+      "name": "Ice Armor"
+    },
+    "tamer_beast_blessing": {
+      "name": "Beast Blessing"
+    },
+    "tamer_wild_roar": {
+      "name": "Wild Roar"
+    },
+    "tamer_healing_touch": {
+      "name": "Healing Touch"
+    },
+    "necromancer_raise_bones": {
+      "name": "Raise Bones"
+    },
+    "necromancer_frenzy": {
+      "name": "Frenzy of the Dead"
+    },
+    "necromancer_bone_explosion": {
+      "name": "Bone Explosion"
+    },
+    "necromancer_life_drain": {
+      "name": "Life Drain"
+    },
+    "berserker_rampage": {
+      "name": "Rampage"
+    },
+    "paladin_holy_shield": {
+      "name": "Holy Shield"
+    },
+    "pyromancer_inferno": {
+      "name": "Inferno"
+    },
+    "archmage_meteor": {
+      "name": "Meteor"
+    },
+    "assassin_assassinate": {
+      "name": "Assassinate"
+    },
+    "venomancer_toxic_mist": {
+      "name": "Toxic Mist"
+    },
+    "cryomancer_absolute_zero": {
+      "name": "Absolute Zero"
+    },
+    "frost_warden_glacier_wall": {
+      "name": "Glacier Wall"
+    },
+    "beastmaster_pack_hunt": {
+      "name": "Pack Hunt"
+    },
+    "druid_rejuvenation": {
+      "name": "Rejuvenation"
+    },
+    "bone_lord_legion": {
+      "name": "Bone Legion"
+    },
+    "lich_death_curse": {
+      "name": "Death Curse"
+    }
+  },
+  "battleSkillEffect": {
+    "damage": "Deals ATK×{{mult}} damage",
+    "damageHits": "{{hits}} hits of ATK×{{mult}}",
+    "damagePerMinion": "ATK×{{mult}} damage per temporary Skeleton (they are consumed)",
+    "forceAilment": "Always applies {{ailment}}",
+    "guaranteedCrit": "Guaranteed Crit",
+    "lifesteal": "Heals {{value}}% of damage dealt",
+    "buff": "{{stat}} for {{turns}} turns",
+    "heal": "Heals {{value}}% of max HP",
+    "shield": "Shield equal to {{value}}% of max HP",
+    "summon": "Summons {{count}} Skeletons for {{turns}} turns",
+    "cleanse": "Removes your Poison, Chill and Freeze",
+    "reduceCooldowns": "Other battle skills trigger {{turns}} turns sooner",
+    "timing": "Triggers on turn {{first}}, then every {{cooldown}} turns",
+    "timingFree": "Triggers on turn {{first}}, then every {{cooldown}} turns (does not use your action)",
+    "unlock": "Learned at Lv{{level}}",
+    "stat": {
+      "atkPct": "ATK +{{value}}%",
+      "attackSpeedPct": "Attack Speed +{{value}}%",
+      "minionAttackSpeedPct": "Skeleton Attack Speed +{{value}}%",
+      "evasion": "Evasion +{{value}}",
+      "enemyDamageTakenPct": "Enemy damage taken +{{value}}%"
+    },
+    "ailment": {
+      "poison": "Poison",
+      "ignite": "Ignite",
+      "chill": "Chill",
+      "freeze": "Freeze"
+    }
+  },
+  "battleSkillScreen": {
+    "title": "Battle Skills",
+    "help": "Triggered automatically every few turns during battle. On that turn the skill is used instead of a normal attack. If several are ready at once, the upper slot takes priority.",
+    "slot": "Slot {{n}}",
+    "empty": "Empty",
+    "remove": "Remove",
+    "locked": "Not learned",
+    "turnsLeft": "{{turns}} turns",
+    "ready": "Next turn",
+    "selectSlotHint": "Select a slot, then tap a skill below to equip it"
+  },
+  "passiveEffectText": {
+    "low_hp_damage_more_pct": "Deal more damage the lower your HP (up to {{value}}% more)",
+    "critical_chance": "Crit Chance +{{value}}%",
+    "critical_damage": "Crit Damage +{{value}}%",
+    "attack_speed_pct": "Attack Speed +{{value}}%",
+    "lifestealPct": "Leech {{value}}% of damage dealt",
+    "block_chance": "Block Chance +{{value}}%",
+    "hp_on_taken_hit": "HP when Hit +{{value}}",
+    "retaliate_def_pct": "Retaliate for {{value}}% of DEF when hit",
+    "hp_increased_pct": "Max HP +{{value}}%",
+    "def_increased_pct": "DEF +{{value}}%",
+    "atk_increased_pct": "ATK +{{value}}%",
+    "ignite_chance": "Ignite Chance +{{value}}%",
+    "ignite_damage_pct": "Ignite Damage +{{value}}%",
+    "ignite_spread": "Ignite spreads to the next enemy on kill",
+    "ignite_duration_pct": "Ignite Duration +{{value}}%",
+    "ignite_damage_more_pct": "Ignite Damage {{value}}% more",
+    "skill_damage_pct": "Battle skill damage +{{value}}%",
+    "skill_cooldown_reduction": "Battle skill interval -{{value}} turn(s)",
+    "critical_lifesteal_pct": "Leech {{value}}% of crit damage",
+    "hp_on_crit": "Recover {{value}} HP on crit",
+    "poison_duration": "Poison duration +{{value}} turn(s)",
+    "poison_damage_pct": "Poison Damage +{{value}}%",
+    "poison_lifesteal": "Leech {{value}}% of Poison damage",
+    "poison_chance": "Poison Chance +{{value}}%",
+    "poison_damage_more_pct": "Poison Damage {{value}}% more",
+    "chill_freeze_damage_mult": "Damage vs Chilled/Frozen enemies x{{value}}",
+    "chill_effect_pct": "Chill Effect +{{value}}%",
+    "freeze_chance": "Freeze Chance +{{value}}%",
+    "freeze_duration_pct": "Freeze Duration +{{value}}%",
+    "shield": "Shield +{{value}}",
+    "shield_recharge_pct": "Shield recharges {{value}}% per second",
+    "shield_recharge_delay_ms": "Recharge starts {{seconds}}s after being hit",
+    "chill_resist_pct": "Chill Resist +{{value}}%",
+    "freeze_resist_pct": "Freeze Resist +{{value}}%",
+    "shield_increased_pct": "Shield +{{value}}%",
+    "pet_effect_pct": "Pet Effect +{{value}}%",
+    "pet_drop_rate_pct": "Pet Drop Rate +{{value}}%",
+    "hp_regen_pct": "Regenerate {{value}}% of max HP per second",
+    "hp_on_hit": "Recover {{value}} HP on hit",
+    "damage_defer_pct": "Defer {{value}}% of damage taken",
+    "minion_count": "Skeletons {{signed}}",
+    "minion_attack_speed_pct": "Skeleton Attack Speed +{{value}}%",
+    "minion_damage_pct": "Skeleton Damage +{{value}}%",
+    "minion_damage_more_pct": "Skeleton Damage {{value}}% more",
+    "enemy_damage_taken_pct": "Enemies take {{value}}% more damage (curse)",
+    "pet_attacks": "Your pet attacks too (ATK is 60% of yours)"
+  },
+  "advancedClasses": {
+    "berserker": {
+      "name": "Berserker",
+      "tagline": "A reckless warrior who grows stronger as HP drops"
+    },
+    "paladin": {
+      "name": "Paladin",
+      "tagline": "A holy knight who endures with block and retaliation"
+    },
+    "pyromancer": {
+      "name": "Pyromancer",
+      "tagline": "A master of flames who spreads Ignite"
+    },
+    "archmage": {
+      "name": "Archmage",
+      "tagline": "A grand mage who has mastered battle skills"
+    },
+    "assassin": {
+      "name": "Assassin",
+      "tagline": "A killer who aims for crits"
+    },
+    "venomancer": {
+      "name": "Venomancer",
+      "tagline": "A poisoner who piles on Poison stacks"
+    },
+    "cryomancer": {
+      "name": "Cryomancer",
+      "tagline": "An ice mage who shatters frozen foes"
+    },
+    "frost_warden": {
+      "name": "Frost Warden",
+      "tagline": "A guardian protected by an ice shield"
+    },
+    "beastmaster": {
+      "name": "Beastmaster",
+      "tagline": "A beast tamer who fights alongside their pet"
+    },
+    "druid": {
+      "name": "Druid",
+      "tagline": "A keeper of nature who never falls thanks to regeneration"
+    },
+    "bone_lord": {
+      "name": "Bone Lord",
+      "tagline": "A necromantic general who leads an army of bones"
+    },
+    "lich": {
+      "name": "Lich",
+      "tagline": "An undead king who weakens foes with curses and lets his servants finish them"
+    }
+  },
+  "advancedClassScreen": {
+    "title": "Advanced Class",
+    "help": "At Lv{{level}}, choose one of two advanced classes. This choice cannot be changed.",
+    "passives": "Passives",
+    "skill": "Exclusive battle skill",
+    "choose": "Advance to {{name}}",
+    "confirmTitle": "Advance to {{name}}?",
+    "confirmMessage": "This choice cannot be changed.",
+    "confirm": "Advance",
+    "unlockAt": "Lv{{level}}",
+    "done": "You advanced to {{name}}!",
+    "locked": "Advance at Lv{{level}}",
+    "ceremonyTitle": "CLASS ADVANCED!",
+    "ceremonyClose": "Tap to close"
+  },
+  "modDetails": {
+    "blockRetaliate": "When you block, retaliate for {{value}}% of the blocked hit's unmitigated damage (reduced by enemy DEF)",
+    "chillStacking": "Chilling an already chilled enemy adds a stack (max {{max}}). Each stack: +{{slow}}% enemy slow and {{value}}% more damage to chilled/frozen enemies. Stacks vanish when Chill ends",
+    "critOverflowToCritDamage": "+{{value}}% Crit Damage per 1% Crit Chance above 100% (up to {{cap}}% over)",
+    "igniteParallel": "Ignites no longer overwrite each other; up to {{value}} Ignite stacks deal damage at once (-{{reduce}}% Ignite DMG per stack)",
+    "overhealToShield": "Healing above max HP becomes Shield (cap: {{value}}% of max HP, or your max Shield if higher)",
+    "critAilmentDamage": "Poison and Ignite inflicted by crits gain a multiplier equal to {{value}}% of your bonus Crit Damage (base crit multiplier not included)",
+    "fireIceInc": "Ignite inflicted on chilled or frozen enemies deals +{{value}}% damage. Chill inflicted on ignited enemies has +{{value}}% effect",
+    "critSkillCooldown": "When your attack crits, {{value}}% chance to bring your battle skills' next cast 1 turn earlier (once per turn; summon and pet attacks do not trigger it)",
+    "tempMinionBurst": "When a temporary summon expires, it explodes for {{value}}% of your ATK",
+    "keystoneCompass": "You can allocate the passive \"{{keystone}}\" and nodes within {{radius}} steps of it without a connection from your start. Unequipping refunds the unconnected nodes",
+    "kingSlam": "Every 5th attack, a follow-up strike for ATK×3",
+    "royalRoar": "Every 3rd attack, remove Poison and Chill from yourself",
+    "followUpAttack": "Every attack adds a follow-up strike for {{value}}% of ATK (regardless of crits)",
+    "directDamageLess": "{{value}}% less damage dealt directly by normal attacks, follow-ups and battle skills. Does not apply to poison, ignite, retaliation, or summon and pet attacks"
+  },
+  "pvp": {
+    "title": "PvP",
+    "ratingLabel": "Rating",
+    "record": "{{wins}}W {{losses}}L {{draws}}D",
+    "skip": "Skip",
+    "ranking": "PvP Ranking",
+    "resume": "View previous battle",
+    "provisionalNote": "Your rating is provisional. It is confirmed by an hourly check and then appears in the ranking",
+    "error": {
+      "updateRequired": "Please update the app to the latest version",
+      "invalidBuild": "This build was judged invalid for PvP. Changing your equipment or passives will have it checked again",
+      "dailyLimit": "No battles left today. Come back tomorrow",
+      "noOpponent": "No opponents are available right now. Please try again later",
+      "rateLimited": "Please try again later",
+      "network": "Could not connect. Please check your connection",
+      "generic": "An error occurred"
+    },
+    "season": "Season {{season}}",
+    "provisional": "Provisional",
+    "confirmedShort": "Confirmed {{rating}}",
+    "rank": "Rank #{{rank}}",
+    "streak": "{{count}} win streak",
+    "todayLabel": "Battles today",
+    "resetAt": "Resets at {{time}}",
+    "findOpponent": "Find Opponent",
+    "findOpponentSub": "Auto-battle a player near your rating",
+    "searching": "Searching…",
+    "noTickets": "No battles left today",
+    "recent": "Recent Battles",
+    "tapToReplay": "Tap to replay",
+    "recentSub": "{{className}} Lv.{{level}} · {{seconds}}s",
+    "short": {
+      "win": "W",
+      "lose": "L",
+      "draw": "D"
+    },
+    "rules": {
+      "title": "PvP Rules",
+      "win": "Bring your opponent's HP to 0 first to win",
+      "suddenDeath": "Sudden death starts after {{start}}s: damage dealt by both sides rises by {{pct}}% every second",
+      "timeout": "If no one falls within {{limit}}s, the side with the higher remaining HP % wins",
+      "draw": "If both fall at the same moment, it's a draw"
+    },
+    "suddenDeath": "Sudden Death  Damage +{{pct}}%",
+    "replay": "Replay",
+    "replayDelta": "Rating change",
+    "log": {
+      "attack": "{{name}} attacks! {{target}} takes {{damage}} damage!",
+      "critical": "{{name}} crits! {{target}} takes {{damage}} damage!",
+      "minionAttack": "{{name}}'s skeleton attacks! {{target}} takes {{damage}} damage!",
+      "minionCritical": "{{name}}'s skeleton crits! {{target}} takes {{damage}} damage!",
+      "minionBurst": "{{name}}'s skeleton explodes! {{target}} takes {{damage}} damage!",
+      "petAttack": "{{pet}} attacks! {{target}} takes {{damage}} damage!",
+      "petCritical": "{{pet}} crits! {{target}} takes {{damage}} damage!",
+      "skillHit": "[{{skill}}] {{target}} takes {{damage}} damage!",
+      "evaded": "{{target}} evaded {{name}}'s attack!",
+      "blocked": "{{target}} blocked {{name}}'s attack!",
+      "skillCast": "{{name}} used [{{skill}}]!",
+      "poison": "{{target}} is poisoned!",
+      "ignite": "{{target}} is ignited!",
+      "chill": "{{target}} is chilled!",
+      "freeze": "{{target}} is frozen!",
+      "suddenDeath": "Sudden death! Damage from both sides keeps rising",
+      "defeated": "{{name}} has fallen!",
+      "timeout": "Time up! Decided by remaining HP %"
+    },
+    "resultLine": {
+      "win": "You beat {{name}}! ({{seconds}}s)",
+      "lose": "You lost to {{name}} ({{seconds}}s)",
+      "draw": "You and {{name}} fell together ({{seconds}}s)",
+      "timeout": "Time up — decided by remaining HP %"
+    },
+    "stats": {
+      "dealt": "Damage dealt",
+      "taken": "Damage taken",
+      "maxHit": "Biggest hit",
+      "skills": "Skills used",
+      "skillsValue": "{{count}}"
+    },
+    "streakWin": "{{count}} wins in a row!",
+    "lossHint": "Opponent: {{className}} · Ailments taken: {{ailments}}",
+    "lossHintPlain": "Opponent: {{className}}",
+    "ailment": {
+      "poison": "Poison",
+      "ignite": "Ignite",
+      "chill": "Chill",
+      "freeze": "Freeze"
+    },
+    "oneMore": "One More",
+    "oneMoreSub": "{{remaining}} / {{limit}} left",
+    "toLobby": "Lobby"
   }
 }

@@ -70,7 +70,10 @@
     "monsterSourcesHeading": "怪物掉落",
     "dungeonSourcesHeading": "地下城掉落",
     "dungeonExclusive": "专属",
-    "commonDropNote": "※ 所有地下城通用掉落"
+    "commonDropNote": "※ 所有地下城通用掉落",
+    "endContentUniqueNote": "※ 击败敌人时，可能掉落{{count}}种新专武中的1件。除固定MOD外还会附带随机MOD",
+    "uniqueHeading": "专武",
+    "normalHeading": "普通装备"
   },
   "dungeons": {
     "listTitle": "地下城列表 | Loot Dive攻略 wiki",
@@ -152,7 +155,10 @@
     "evasion_more_pct": "闪避{{value}}% more",
     "shield_on_evade_streak_hit_pct": "连续闪避后受击时，每次闪避回复最大护盾的{{value}}%",
     "hp_on_taken_hit": "受击时HP+{{value}}回复",
-    "ignite_resist_pct": "受到发火伤害 -{{value}}%"
+    "ignite_resist_pct": "受到发火伤害 -{{value}}%",
+    "keystoneCompassRandom": "随机",
+    "keystoneCompassTargets": "（掉落时为以下之一：{{list}}）",
+    "keystoneCompassChosen": "抽中的核心"
   },
   "bossTips": {
     "uber_uber_goblin_king": [
@@ -173,6 +179,12 @@
       "灼热抗性会将其受到的发火伤害减少至2/3。以发火为主的流派威力下降，物理·毒·暴击流派更有效",
       "触手乱打每10次攻击发动一次10连击，造成大量伤害。用护盾·闪避·伤害延迟·回复来扛住",
       "深海之铠能抵御70%的冻结判定。比起冻结，用冰缓降低其攻击速度更稳定"
+    ],
+    "uber_uber_demon_lord": [
+      "超过50秒后，魔王的攻击会每秒不断增强。尽快击败它的火力最优先",
+      "毒的威力很高。用回复·护盾防止被持续消耗",
+      "死亡之手会降低回复效果。与其依赖回复，不如用伤害减免·护盾来承受",
+      "能抵御50%的冻结判定。想要压制它的行动，冰缓更稳定"
     ]
   },
   "langSwitcher": {

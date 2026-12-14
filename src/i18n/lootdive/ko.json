@@ -70,7 +70,10 @@
     "monsterSourcesHeading": "몬스터 드롭",
     "dungeonSourcesHeading": "던전 드롭",
     "dungeonExclusive": "고유",
-    "commonDropNote": "※ 모든 던전 공통 드롭 대상"
+    "commonDropNote": "※ 모든 던전 공통 드롭 대상",
+    "endContentUniqueNote": "※ 적을 쓰러뜨리면 신규 유니크 {{count}}종 중 1개가 드롭될 수 있음. 고정 MOD에 더해 랜덤 MOD가 붙음",
+    "uniqueHeading": "유니크",
+    "normalHeading": "일반 아이템"
   },
   "dungeons": {
     "listTitle": "던전 목록 | Loot Dive 공략 wiki",
@@ -152,7 +155,10 @@
     "evasion_more_pct": "회피 {{value}}% more",
     "shield_on_evade_streak_hit_pct": "연속 회피 후 피격 시 회피 1회마다 최대 실드의 {{value}}% 회복",
     "hp_on_taken_hit": "피격 시 HP +{{value}} 회복",
-    "ignite_resist_pct": "받는 발화 데미지 -{{value}}%"
+    "ignite_resist_pct": "받는 발화 데미지 -{{value}}%",
+    "keystoneCompassRandom": "랜덤",
+    "keystoneCompassTargets": "(드롭 시 다음 중 하나: {{list}})",
+    "keystoneCompassChosen": "선택된 키스톤"
   },
   "bossTips": {
     "uber_uber_goblin_king": [
@@ -173,6 +179,12 @@
       "작열 저항으로 받는 발화 데미지가 2/3로 감소합니다. 발화 중심 빌드는 위력이 떨어지므로 물리·독·치명타 계열이 유효합니다",
       "촉수 난타는 10회 공격마다 10연타로 큰 데미지를 줍니다. 실드·회피·피해 지연·회복으로 버텨내세요",
       "심해의 갑옷으로 빙결 판정의 70%를 견뎌냅니다. 빙결보다 냉기로 공격 속도를 낮추는 편이 안정적입니다"
+    ],
+    "uber_uber_demon_lord": [
+      "50초가 지나면 마왕의 공격이 매초 계속 강해집니다. 빠르게 쓰러뜨릴 화력이 최우선입니다",
+      "독의 위력이 높습니다. 회복·실드로 계속 깎이는 것을 막으세요",
+      "데스 핸드로 회복 효과가 떨어집니다. 회복에만 기대지 말고 피해 감소·실드로 받아내세요",
+      "빙결 판정의 50%를 견뎌냅니다. 움직임을 늦추려면 냉기가 더 안정적입니다"
     ]
   },
   "langSwitcher": {

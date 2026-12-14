@@ -2165,10 +2165,10 @@
       "fixedMods": [
         {
           "type": "time_atk_inc_pct",
-          "value": 10
+          "value": 2
         },
         {
-          "type": "atk_inc_pct",
+          "type": "atk_increased_pct",
           "value": 30
         },
         {
@@ -2606,20 +2606,20 @@
       "id": "uber_uber_double_strike_ring",
       "name": "UberUber 双撃の指輪",
       "slot": "accessory",
-      "atk": 200,
-      "def": 200,
+      "atk": 150,
+      "def": 150,
       "fixedMods": [
         {
           "type": "follow_up_attack_pct",
-          "value": 100
+          "value": 50
         },
         {
           "type": "hp_on_hit",
-          "value": 200
+          "value": 100
         },
         {
           "type": "attack_speed_pct",
-          "value": 25
+          "value": 10
         },
         {
           "type": "def_bonus",
@@ -2675,6 +2675,31 @@
         {
           "type": "shield_on_evade_streak_hit_pct",
           "value": 8
+        }
+      ]
+    },
+    "uber_uber_demon_sigil": {
+      "id": "uber_uber_demon_sigil",
+      "name": "UberUber 業炎の魔印",
+      "slot": "accessory",
+      "atk": 220,
+      "def": 220,
+      "fixedMods": [
+        {
+          "type": "atk_bonus",
+          "value": 150
+        },
+        {
+          "type": "hp_regen_to_atk_pct",
+          "value": 30
+        },
+        {
+          "type": "hp_regen",
+          "value": 300
+        },
+        {
+          "type": "ignite_resist_pct",
+          "value": 40
         }
       ]
     },
@@ -3369,6 +3394,162 @@
         {
           "type": "hp_bonus",
           "value": 280
+        }
+      ]
+    },
+    "_comment_new_uniques": "=== 異次元ラッシュ・次元回廊 新ユニーク（固定MODは新しい効果だけ、残りはランダムMOD） ===",
+    "retaliation_bulwark": {
+      "id": "retaliation_bulwark",
+      "name": "報復の大盾",
+      "slot": "armor",
+      "atk": 0,
+      "def": 180,
+      "fixedMods": [
+        {
+          "type": "block_retaliate_pct",
+          "value": 200
+        }
+      ]
+    },
+    "frost_sigil": {
+      "id": "frost_sigil",
+      "name": "霜の刻印",
+      "slot": "gloves",
+      "atk": 70,
+      "def": 80,
+      "fixedMods": [
+        {
+          "type": "chill_stacking",
+          "value": 5
+        }
+      ]
+    },
+    "execution_blade": {
+      "id": "execution_blade",
+      "name": "処刑の刃",
+      "slot": "weapon",
+      "weaponType": "sword",
+      "atk": 250,
+      "def": 0,
+      "fixedMods": [
+        {
+          "type": "critical_chance",
+          "value": 20
+        },
+        {
+          "type": "critical_damage",
+          "value": 50
+        },
+        {
+          "type": "crit_overflow_to_crit_damage",
+          "value": 3
+        }
+      ]
+    },
+    "annihilation_staff": {
+      "id": "annihilation_staff",
+      "name": "燼滅の杖",
+      "slot": "weapon",
+      "weaponType": "staff",
+      "atk": 220,
+      "def": 0,
+      "fixedMods": [
+        {
+          "type": "ignite_chance",
+          "value": 30
+        },
+        {
+          "type": "ignite_damage_pct",
+          "value": 40
+        },
+        {
+          "type": "ignite_parallel",
+          "value": 3
+        }
+      ]
+    },
+    "world_tree_branch": {
+      "id": "world_tree_branch",
+      "name": "世界樹の枝",
+      "slot": "accessory",
+      "atk": 88,
+      "def": 88,
+      "fixedMods": [
+        {
+          "type": "overheal_to_shield",
+          "value": 30
+        }
+      ]
+    },
+    "torment_fang": {
+      "id": "torment_fang",
+      "name": "トーメントファング",
+      "slot": "weapon",
+      "weaponType": "sword",
+      "atk": 220,
+      "def": 0,
+      "fixedMods": [
+        {
+          "type": "crit_ailment_damage_pct",
+          "value": 50
+        },
+        {
+          "type": "direct_damage_less_pct",
+          "value": 25
+        }
+      ]
+    },
+    "duality_gauntlet": {
+      "id": "duality_gauntlet",
+      "name": "デュアリティガントレット",
+      "slot": "gloves",
+      "atk": 70,
+      "def": 80,
+      "fixedMods": [
+        {
+          "type": "fire_ice_inc_pct",
+          "value": 100
+        }
+      ]
+    },
+    "arcane_step": {
+      "id": "arcane_step",
+      "name": "アルケインステップ",
+      "slot": "boots",
+      "atk": 48,
+      "def": 120,
+      "fixedMods": [
+        {
+          "type": "crit_skill_cooldown_pct",
+          "value": 30
+        }
+      ]
+    },
+    "funeral_shroud": {
+      "id": "funeral_shroud",
+      "name": "フューネラルシュラウド",
+      "slot": "armor",
+      "atk": 0,
+      "def": 180,
+      "fixedMods": [
+        {
+          "type": "temp_minion_burst_pct",
+          "value": 100
+        }
+      ]
+    },
+    "void_compass": {
+      "id": "void_compass",
+      "name": "ヴォイドコンパス",
+      "slot": "accessory",
+      "atk": 88,
+      "def": 88,
+      "fixedMods": [
+        {
+          "type": "keystone_compass",
+          "value": 1,
+          "min": 1,
+          "max": 10
         }
       ]
     }

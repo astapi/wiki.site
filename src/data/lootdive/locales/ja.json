@@ -17,7 +17,8 @@
     "none": "なし",
     "unequipped": "未装備",
     "items": "個",
-    "ticket": "入場券"
+    "ticket": "入場券",
+    "all": "すべて"
   },
   "characterSelect": {
     "title": "LootDive",
@@ -28,7 +29,8 @@
     "slotLimitTitle": "スロット上限",
     "slotLimitMessage": "キャラクタースロットが上限です（{{current}}/{{max}}）",
     "deleteConfirmTitle": "キャラクター削除",
-    "deleteConfirmMessage": "「{{name}}」を削除しますか？\nこの操作は取り消せません。"
+    "deleteConfirmMessage": "「{{name}}」を削除しますか？\nこの操作は取り消せません。",
+    "continueAs": "{{name}} で冒険を続ける"
   },
   "characterCreate": {
     "nameLabel": "キャラクター名",
@@ -39,7 +41,8 @@
       "elementalist": "エレメンタリスト",
       "ranger": "レンジャー",
       "frostmage": "フロストメイジ",
-      "tamer": "テイマー"
+      "tamer": "テイマー",
+      "necromancer": "ネクロマンサー"
     },
     "classAbility": "クラス固有能力",
     "ability": {
@@ -49,7 +52,8 @@
       "poisonChance": "毒付与率 {{value}}%",
       "chillChance": "チル付与率 {{value}}%",
       "petDropRatePct": "ペット入手率 +{{value}}%",
-      "petEffectMultiplier": "ペット効果 {{value}}倍"
+      "petEffectMultiplier": "ペット効果 {{value}}倍",
+      "minionCount": "スケルトン{{value}}体が攻撃（本人は攻撃しない）"
     },
     "initialStats": "初期ステータス"
   },
@@ -63,9 +67,18 @@
       "encyclopedia": "図鑑",
       "shop": "ショップ",
       "uberTree": "Uber",
-      "pets": "ペット"
+      "pets": "ペット",
+      "craft": "刻印",
+      "battleSkills": "戦闘スキル",
+      "advancedClass": "転職",
+      "passive": "パッシブ",
+      "more": "その他",
+      "battleSkillsCard": "戦闘スキル"
     },
-    "renameCharacter": "キャラクター名を変更"
+    "renameCharacter": "キャラクター名を変更",
+    "changeCharacter": "キャラ変更",
+    "adventureStart": "冒険に出る",
+    "pvpLeft": "残り{{count}}"
   },
   "pets": {
     "pet_slime": {
@@ -142,7 +155,15 @@
     "selectStartFloor": "スタート階層を選択",
     "startFloorLabel": "{{floor}}F",
     "startButton": "開始",
-    "cancelButton": "キャンセル"
+    "cancelButton": "キャンセル",
+    "lastCleared": "最後にクリア",
+    "best": "最高 {{floor}}F",
+    "tabNormal": "通常",
+    "tabRush": "異次元ラッシュ",
+    "tabUber": "ボス",
+    "tabCorridor": "回廊",
+    "shortTitle": "ダンジョン",
+    "lockedUber": "異次元ラッシュのボスを倒すと解放"
   },
   "encyclopedia": {
     "title": "図鑑",
@@ -212,7 +233,10 @@
     "totalItems": "累計アイテム ({{count}}個)",
     "noItems": "アイテムなし",
     "pets": "獲得ペット",
-    "returnButton": "ホームに戻る"
+    "returnButton": "ホームに戻る",
+    "again": "もう一度",
+    "toHome": "ホームへ",
+    "viewItems": "持ち物を見る"
   },
   "inventory": {
     "title": "インベントリ",
@@ -265,6 +289,14 @@
       "spanish": "Español",
       "french": "Français",
       "german": "Deutsch",
+      "chineseTraditional": "繁體中文",
+      "portuguese": "Português (Brasil)",
+      "russian": "Русский",
+      "indonesian": "Bahasa Indonesia",
+      "thai": "ไทย",
+      "vietnamese": "Tiếng Việt",
+      "italian": "Italiano",
+      "turkish": "Türkçe",
       "current": "現在: {{language}}"
     },
     "sound": {
@@ -350,7 +382,7 @@
     "poisonChance": "毒付与",
     "poisonDamage": "毒倍率",
     "poisonDamageMore": "毒more",
-    "poisonMaxStacks": "毒スタック",
+    "poisonDuration": "毒の持続",
     "poisonDamageReduction": "毒被ダメ減",
     "poisonLifesteal": "毒吸収",
     "noDirectDamage": "通常ダメ無効",
@@ -396,7 +428,11 @@
     "on": "ON",
     "off": "OFF",
     "max": "MAX",
-    "evasion": "EVA"
+    "evasion": "EVA",
+    "minionCount": "召喚数",
+    "minionAtk": "召喚ATK",
+    "minionAttackSpeed": "召喚AS",
+    "petAtk": "ペットATK"
   },
   "equipment": {
     "title": "装備",
@@ -470,10 +506,10 @@
     "hp": "HP",
     "auto_cleanse_interval_ms": "自動浄化",
     "block_chance": "ブロック",
-    "chill_freeze_damage_mult": "チル凍結ダメ",
+    "chill_freeze_damage_mult": "チルフリーズダメ",
     "chill_resist_pct": "チル耐性",
     "critical_lifesteal_pct": "会心吸収",
-    "freeze_resist_pct": "凍結耐性",
+    "freeze_resist_pct": "フリーズ耐性",
     "hp_to_shield": "HP盾変換",
     "ignite_damage_more_pct": "発火more",
     "ignite_damage_reduction": "発火被ダメ減",
@@ -485,7 +521,7 @@
     "pet_drop_rate_pct": "ペット泥率",
     "pet_effect_pct": "ペット効果",
     "poison_lifesteal": "毒吸収",
-    "poison_max_stacks": "毒スタック",
+    "poison_duration": "毒の持続",
     "poison_resist_pct": "毒耐性",
     "repeat_hit_damage_reduction_pct": "連続被弾減",
     "retaliate_def_pct": "DEF反撃",
@@ -495,7 +531,18 @@
     "shield_more_pct": "盾more",
     "shield_on_10_attacks_pct": "10撃盾",
     "shield_recharge_delay_ms": "盾遅延",
-    "shield_recharge_pct": "盾再構築"
+    "shield_recharge_pct": "盾再構築",
+    "block_retaliate_pct": "報復",
+    "chill_stacking": "永久凍土",
+    "crit_overflow_to_crit_damage": "処刑",
+    "ignite_parallel": "燼滅",
+    "overheal_to_shield": "世界樹の加護",
+    "crit_ailment_damage_pct": "トーメント",
+    "fire_ice_inc_pct": "デュアリティ",
+    "crit_skill_cooldown_pct": "アルケイン",
+    "temp_minion_burst_pct": "フューネラル",
+    "keystone_compass": "ヴォイド",
+    "direct_damage_less_pct": "攻撃ダメless"
   },
   "dungeon": {
     "floors": "全{{count}}階",
@@ -639,6 +686,50 @@
     "uber_true_final_boss": {
       "name": "Uber 終焉の王",
       "description": "真の終焉をもたらす存在。"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 魔王",
+      "description": "全てのUberボスとUberUberボスを退けた者の前にのみ顕現する、次元を超えた魔王。凄まじい再生力を持ち、生半可な火力では傷一つ与えられない。"
+    },
+    "debug_dimensional_goblin_king": {
+      "name": "DEBUG: 異次元ゴブリンキング",
+      "description": "デバッグ用。異次元ラッシュ50階のゴブリンキングが単体で出現する。"
+    },
+    "debug_dimensional_bandit_leader": {
+      "name": "DEBUG: 異次元盗賊の頭",
+      "description": "デバッグ用。異次元ラッシュ70階の盗賊の頭が単体で出現する。"
+    },
+    "debug_dimensional_vampire": {
+      "name": "DEBUG: 異次元ヴァンパイア",
+      "description": "デバッグ用。異次元ラッシュ90階のヴァンパイアが単体で出現する。"
+    },
+    "debug_dimensional_kraken": {
+      "name": "DEBUG: 異次元クラーケン",
+      "description": "デバッグ用。異次元ラッシュ110階のクラーケンが単体で出現する。"
+    },
+    "debug_dimensional_demon_lord": {
+      "name": "DEBUG: 異次元魔王",
+      "description": "デバッグ用。異次元ラッシュ120階の魔王が単体で出現する。"
+    },
+    "debug_dimensional_true_final_boss": {
+      "name": "DEBUG: 異次元真の最終ボス",
+      "description": "デバッグ用。異次元ラッシュ200階の真の最終ボスが単体で出現する。"
+    },
+    "debug_uber_uber_goblin_king": {
+      "name": "DEBUG: UberUber ゴブリンキング",
+      "description": "デバッグ用。UberUberゴブリンキングが単体で出現する。チケット不要。"
+    },
+    "debug_uber_uber_bandit_leader": {
+      "name": "DEBUG: UberUber 盗賊の頭",
+      "description": "デバッグ用。UberUber盗賊の頭が単体で出現する。チケット不要。"
+    },
+    "debug_uber_uber_kraken": {
+      "name": "DEBUG: UberUber クラーケン",
+      "description": "デバッグ用。UberUberクラーケンが単体で出現する。チケット不要。"
+    },
+    "debug_uber_uber_demon_lord": {
+      "name": "DEBUG: UberUber 魔王",
+      "description": "デバッグ用。UberUber魔王が単体で出現する。チケット不要。"
     }
   },
   "items": {
@@ -1430,6 +1521,39 @@
     },
     "final_land_evasion_accessory": {
       "name": "終焉の護符"
+    },
+    "uber_uber_demon_sigil": {
+      "name": "UberUber 業炎の魔印"
+    },
+    "retaliation_bulwark": {
+      "name": "報復の大盾"
+    },
+    "frost_sigil": {
+      "name": "霜の刻印"
+    },
+    "execution_blade": {
+      "name": "処刑の刃"
+    },
+    "annihilation_staff": {
+      "name": "燼滅の杖"
+    },
+    "world_tree_branch": {
+      "name": "世界樹の枝"
+    },
+    "torment_fang": {
+      "name": "トーメントファング"
+    },
+    "duality_gauntlet": {
+      "name": "デュアリティガントレット"
+    },
+    "arcane_step": {
+      "name": "アルケインステップ"
+    },
+    "funeral_shroud": {
+      "name": "フューネラルシュラウド"
+    },
+    "void_compass": {
+      "name": "ヴォイドコンパス"
     }
   },
   "monsters": {
@@ -1735,6 +1859,12 @@
     },
     "uber_true_final_boss": {
       "name": "Uber 終焉の王"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 魔王"
+    },
+    "kelpy": {
+      "name": "ケルピー"
     }
   },
   "skills": {
@@ -1827,7 +1957,9 @@
       "blackFlame": "黒炎の刻印",
       "blackFlameDesc": "ダメージ軽減+10%（永続、HP50%以下で発動）",
       "crown": "破滅の冠",
-      "crownDesc": "攻撃時HP回復効果が有効化（HP50%以下で発動）"
+      "crownDesc": "攻撃時HP回復効果が有効化（HP50%以下で発動）",
+      "infernalWrath": "滅びの刻限",
+      "infernalWrathDesc": "一定時間経過後、魔王の攻撃が時間とともに際限なく激化していく。速く倒し切れなければ、いずれどんな強者も滅ぼされる"
     },
     "true_final_boss": {
       "name": "終焉",
@@ -1886,7 +2018,14 @@
     "kingSlamHit": "【キングスラム】炸裂！ {{enemy}}に{{damage}}ダメージ！",
     "twinBladeHit": "【双撃の刃】追撃！ {{enemy}}に{{damage}}ダメージ！",
     "royalRoar": "【王の咆哮】発動！ 毒・チルを解除した！",
-    "evaded": "{{enemy}}の攻撃を回避！"
+    "evaded": "{{enemy}}の攻撃を回避！",
+    "engraveDrop": "{{name}}の刻印を入手！",
+    "minionAttack": "スケルトン{{label}}の攻撃！ {{enemy}}に{{damage}}ダメージ！",
+    "minionCriticalHit": "スケルトン{{label}}のクリティカル！ {{enemy}}に{{damage}}ダメージ！",
+    "skillCast": "【{{skill}}】発動！",
+    "skillHit": "【{{skill}}】{{enemy}}に{{damage}}ダメージ！",
+    "petAttack": "{{pet}}の攻撃！ {{enemy}}に{{damage}}ダメージ！",
+    "petCriticalHit": "{{pet}}のクリティカル！ {{enemy}}に{{damage}}ダメージ！"
   },
   "passiveTree": {
     "title": "パッシブツリー",
@@ -1900,7 +2039,42 @@
     "respecButton": "リスペック (消費: {{count}})",
     "noRespecToken": "リスペックアイテムがありません",
     "cannotRespec": "他のノードが依存しています",
-    "startHere": "スタート"
+    "startHere": "スタート",
+    "a11y": {
+      "sectionAvailable": "習得できるノード",
+      "sectionUnlocked": "習得済みのノード",
+      "sectionLocked": "まだ習得できないノード",
+      "sectionCount": "{{count}}件",
+      "statusUnlocked": "習得済み",
+      "statusAvailable": "習得可能",
+      "statusLocked": "未習得",
+      "requirement": "前提ノード: {{names}}",
+      "requirementOr": " または ",
+      "unlockHint": "ダブルタップで習得します",
+      "refundHint": "ダブルタップでリスペックします",
+      "announceUnlocked": "{{name}} を習得しました。残りポイント {{points}}",
+      "announceRefunded": "{{name}} をリスペックしました。残りポイント {{points}}",
+      "showLocked": "まだ習得できないノードを表示（{{count}}件）",
+      "hideLocked": "まだ習得できないノードを隠す",
+      "summary": "SP {{points}}。習得済み {{unlocked}}件。習得可能 {{available}}件",
+      "uberSummary": "Uberポイント {{points}}。解放済み {{unlocked}}件。解放可能 {{available}}件",
+      "uberPoints": "Uberポイント {{count}}",
+      "switchToList": "リスト表示に切り替え",
+      "switchToMap": "ツリー表示に切り替え",
+      "distance": "あと{{count}}ノードで到達",
+      "nodeNameWithArea": "{{name}}（{{area}}）",
+      "areaWithIndex": "{{area}}{{index}}",
+      "compass": {
+        "n": "北",
+        "ne": "北東",
+        "e": "東",
+        "se": "南東",
+        "s": "南",
+        "sw": "南西",
+        "w": "西",
+        "nw": "北西"
+      }
+    }
   },
   "passiveNodes": {
     "start": {
@@ -1961,7 +2135,7 @@
     },
     "poison_13": {
       "name": "毒スタック強化",
-      "description": "毒が2スタックまで重複可能"
+      "description": "毒の持続 +1ターン"
     },
     "poison_a1": {
       "name": "深淵の毒",
@@ -1969,7 +2143,7 @@
     },
     "poison_a2": {
       "name": "毒の極致",
-      "description": "毒スタック +3（計5スタック可能）"
+      "description": "毒の持続 +1ターン"
     },
     "poison_b1": {
       "name": "毒の護り",
@@ -3133,7 +3307,7 @@
     },
     "poi_b2_n": {
       "name": "蔓延",
-      "description": "毒付与率 +10%, 毒スタック +1, EVA +35, EVA +10% increased"
+      "description": "毒付与率 +10%, 毒の持続 +1ターン, EVA +35, EVA +10% increased"
     },
     "poi_b2_e": {
       "name": "毒の研鑽",
@@ -3486,6 +3660,300 @@
     "sustain_5_defer1": {
       "name": "受け流し",
       "description": "ダメージ遅延 +3%"
+    },
+    "ice_1": {
+      "name": "氷の心得",
+      "description": "HP +15, チル付与率 +3%"
+    },
+    "ice_2": {
+      "name": "冷気の知識 I",
+      "description": "チル付与率 +3%"
+    },
+    "ice_3": {
+      "name": "氷の防壁",
+      "description": "DEF +5, チル効果 +10%"
+    },
+    "ice_4": {
+      "name": "冷気持続",
+      "description": "チル持続時間 +20%"
+    },
+    "ice_5": {
+      "name": "冷気の知識 II",
+      "description": "チル付与率 +5%"
+    },
+    "ice_6": {
+      "name": "凍結の兆し",
+      "description": "フリーズ確率 +2%"
+    },
+    "ice_7": {
+      "name": "体力強化",
+      "description": "HP +20, DEF +3"
+    },
+    "ice_key1": {
+      "name": "凍てつく支配",
+      "description": "【キーストーン】チル付与率 +8%, チル効果 +20%, フリーズ確率 +2%"
+    },
+    "ice_8": {
+      "name": "深淵の冷気",
+      "description": "チル付与率 +5%, チル効果 +15%"
+    },
+    "ice_9": {
+      "name": "永久凍土",
+      "description": "フリーズ確率 +2%, フリーズ持続時間 +30%"
+    },
+    "ice_10": {
+      "name": "氷の鎧",
+      "description": "DEF +10, ダメージ遅延 +5%, チル持続時間 +25%"
+    },
+    "ice_final1": {
+      "name": "絶対零度",
+      "description": "チル付与率 +5%, フリーズ確率 +2%, チル効果 +25%"
+    },
+    "ice_final2": {
+      "name": "氷河の終焉",
+      "description": "フリーズ確率 +2%, フリーズ持続時間 +50%, HP +15% increased"
+    },
+    "necromancer_start": {
+      "name": "死霊術の素養",
+      "description": "HP +55, ATK +8, DEF +6"
+    },
+    "min_j0": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_j1": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_j2": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_j3": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_si": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_s0": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "min_s1": {
+      "name": "活力",
+      "description": "HP +55, ブロック率 +1%"
+    },
+    "min_s2": {
+      "name": "頑強",
+      "description": "DEF +14"
+    },
+    "ring0_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "ring0_6_2": {
+      "name": "活力",
+      "description": "HP +55, ブロック率 +1%"
+    },
+    "ring0_6_3": {
+      "name": "頑強",
+      "description": "DEF +14"
+    },
+    "ring0_6_4": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "ring1_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "ring1_6_2": {
+      "name": "活力",
+      "description": "HP +55, ブロック率 +1%"
+    },
+    "ring1_6_3": {
+      "name": "頑強",
+      "description": "DEF +14"
+    },
+    "ring2_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "ring2_6_2": {
+      "name": "活力",
+      "description": "HP +55, ブロック率 +1%"
+    },
+    "ring3_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "min_b1_c": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b1_n": {
+      "name": "骨の兵団",
+      "description": "スケルトンダメージ +15% increased, スケルトン攻撃速度 +8%"
+    },
+    "min_b1_e": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b1_k": {
+      "name": "死者の行軍",
+      "description": "スケルトンダメージ +10% increased, スケルトン攻撃速度 +20%"
+    },
+    "min_b2_c": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b2_n": {
+      "name": "骸骨の鍛錬",
+      "description": "スケルトンダメージ +20% increased"
+    },
+    "min_b2_e": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b2_g1": {
+      "name": "活力",
+      "description": "HP +55, ブロック率 +1%"
+    },
+    "min_b2_g2": {
+      "name": "頑強",
+      "description": "DEF +14"
+    },
+    "min_b2_k": {
+      "name": "骨の大軍",
+      "description": "スケルトン +1体, スケルトンダメージ -25% more"
+    },
+    "min_b3_c": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b3_n": {
+      "name": "死霊の加護",
+      "description": "HP +8% increased, ダメージ遅延 +5%"
+    },
+    "min_b3_e": {
+      "name": "死霊術の研鑽",
+      "description": "HP +40, スケルトンダメージ +6% increased"
+    },
+    "min_b3_g1": {
+      "name": "頑強",
+      "description": "DEF +14"
+    },
+    "min_b3_g2": {
+      "name": "筋力",
+      "description": "ATK +12, 攻撃速度 +2%"
+    },
+    "min_b3_k": {
+      "name": "冥府の王",
+      "description": "スケルトン +1体, スケルトン攻撃速度 -20%"
+    },
+    "sustain_6_hit1": {
+      "name": "吸命",
+      "description": "HIT時HP +45回復"
+    },
+    "sustain_6_leech1": {
+      "name": "会心吸収",
+      "description": "クリティカル時ダメージ吸収 +10%"
+    },
+    "sustain_6_hit2": {
+      "name": "吸命",
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_6_defer1": {
+      "name": "受け流し",
+      "description": "ダメージ遅延 +4%"
+    }
+  },
+  "passiveNodesS4": {
+    "cri_b3_k": {
+      "description": "ATK +15% increased, ATK 7% more, クリティカル時HP +120回復, クリティカル時ダメージ吸収 +30%, ダメージ遅延 +5%, 被弾時HP +70回復, HIT時HP +70回復, ブロック率 +8%, 連続被弾軽減 +15%"
+    },
+    "def_b1_k": {
+      "description": "DEF +30, DEF +20% increased, DEF 5% more, ダメージ遅延 +6%, ブロック率 +7%"
+    },
+    "def_b2_k": {
+      "description": "シールド +35% increased, シールド 6% more, 最大HPをシールドに変換, 継続ダメージをシールドで受ける"
+    },
+    "def_b3_k": {
+      "description": "ダメージ遅延 +5%, 被ダメ時DEF反撃 +25%, シールド 6% more, 10回攻撃ごとシールド回復 +18%, 連続被弾軽減 +25%, 低HP時被ダメ軽減 +20%"
+    },
+    "poi_b2_k": {
+      "description": "EVA +60, EVA +25% increased, EVA 6% more, 連続回避後の被弾時シールド回復 +8%"
+    },
+    "poi_b3_k": {
+      "description": "毒ダメージ 7% more, 毒ダメージ吸収 +25%, 通常ダメージ無効"
+    },
+    "pet_b1_k": {
+      "description": "HP +260, HP 5% more, ダメージ遅延 +5%, ペット効果 +20%"
+    },
+    "pet_b3_k": {
+      "description": "HP 6% more, 毎秒HP回復 +3%, ダメージ遅延 +6%, HIT時HP +110回復, ペット効果 +40%, ペットドロップ率 +0.5%, 低HP時被ダメ軽減 +20%"
+    },
+    "frz_b3_k": {
+      "description": "DEF 6% more, ダメージ遅延 +8%, フリーズ付与率 +5%, フリーズ持続 +40%, チル/フリーズ中ダメージ x1.35"
+    },
+    "sustain_0_hit1": {
+      "description": "HIT時HP +45回復"
+    },
+    "sustain_0_hit2": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_0_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "sustain_1_hit1": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_1_hit2": {
+      "description": "HIT時HP +55回復"
+    },
+    "sustain_1_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "sustain_2_hit1": {
+      "description": "HIT時HP +45回復"
+    },
+    "sustain_2_hit2": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_2_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "sustain_3_hit1": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_3_hit2": {
+      "description": "HIT時HP +60回復"
+    },
+    "sustain_3_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "sustain_4_hit1": {
+      "description": "HIT時HP +45回復"
+    },
+    "sustain_4_hit2": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_4_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "sustain_5_hit1": {
+      "description": "HIT時HP +45回復"
+    },
+    "sustain_5_hit2": {
+      "description": "HIT時HP +50回復"
+    },
+    "sustain_5_defer1": {
+      "description": "ダメージ遅延 +4%"
+    },
+    "ign_b3_k": {
+      "description": "発火ダメージ 15% more, 発火ダメージ吸収 +15%, 発火中の敵からの被ダメ軽減 +10%, ダメージ遅延 +5%"
     }
   },
   "ranking": {
@@ -3498,7 +3966,38 @@
     "retry": "再試行",
     "noData": "ランキングデータがありません",
     "cacheInfo": "{{minutes}}分後に更新可能",
-    "season": "Season {{season}}"
+    "season": "Season {{season}}",
+    "boards": {
+      "kraken": "クラーケン",
+      "demon_lord": "魔王",
+      "dimensional": "次元回廊",
+      "pvp": "PvP"
+    },
+    "ongoing": "（開催中）",
+    "allClasses": "全クラス",
+    "selectClass": "クラスを選ぶ",
+    "boardNote": {
+      "kraken": "シーズン内の討伐順ランキング",
+      "demon_lord": "シーズン内の討伐順ランキング",
+      "dimensional": "次元回廊の到達階の高い順（同じ階は同順位）",
+      "pvp": "PvP の確定レートの高い順"
+    },
+    "overallRank": "全体{{rank}}位",
+    "yourRecords": "あなたの記録",
+    "topList": "上位{{top}}位",
+    "updateNote": "上位{{top}}位まで表示。3時間ごとに更新するため、記録してから載るまで最大3時間かかります",
+    "build": {
+      "open": "パッシブツリー・装備を見る",
+      "tabs": {
+        "passive": "パッシブツリー",
+        "equipment": "装備・スキル"
+      },
+      "battleSkills": "戦闘スキル",
+      "uberTree": "Uberツリー",
+      "loadFailed": "ビルドを読み込めませんでした",
+      "unlockedCount": "取得 {{count}}"
+    },
+    "pvpUpdateNote": "上位100人まで表示。1時間ごとに更新するため、対戦してから載るまで最大1時間かかります"
   },
   "modDescriptions": {
     "poisonChance": "毒付与+{{value}}%",
@@ -3535,7 +4034,18 @@
     "evasionIncreased": "EVA+{{value}}%",
     "evasionMore": "EVA {{value}}% more",
     "hpOnTakenHit": "被弾時HP+{{value}}回復",
-    "shieldOnEvadeStreakHit": "連続回避後の被弾時、回避1回ごとに最大シールドの{{value}}%回復"
+    "shieldOnEvadeStreakHit": "連続回避後の被弾時、回避1回ごとに最大シールドの{{value}}%回復",
+    "blockRetaliate": "報復",
+    "chillStacking": "永久凍土",
+    "critOverflowToCritDamage": "処刑",
+    "igniteParallel": "燼滅",
+    "overhealToShield": "世界樹の加護",
+    "critAilmentDamage": "トーメント",
+    "fireIceInc": "デュアリティ",
+    "critSkillCooldown": "アルケイン",
+    "tempMinionBurst": "フューネラル",
+    "keystoneCompass": "ヴォイド（{{keystone}}）",
+    "directDamageLess": "攻撃・スキルのダメージ {{value}}% less"
   },
   "boost": {
     "dropRate": {
@@ -3588,6 +4098,7 @@
     "title": "ショップ",
     "subtitle": "プレミアム機能を購入",
     "purchased": "購入済み",
+    "inviteActivated": "招待コードで有効化済み",
     "restore": "購入を復元",
     "noProducts": "商品がありません",
     "alreadyPurchased": "購入済み",
@@ -3602,6 +4113,8 @@
     "restoreSuccessMessage": "購入履歴を復元しました",
     "restoreFailed": "復元失敗",
     "restoreFailedMessage": "購入履歴の復元に失敗しました",
+    "restoreEmpty": "復元対象なし",
+    "restoreEmptyMessage": "復元できる購入が見つかりませんでした。購入時と同じApple IDでサインインしているかご確認ください。",
     "inventoryExpansion": {
       "name": "インベントリ拡張",
       "description": "インベントリのアイテム数の上限を{{from}}個から{{to}}個に拡張します"
@@ -3637,7 +4150,9 @@
     },
     "premiumBundle": {
       "name": "プレミアムバンドル",
-      "description": "インベントリ拡張・倉庫拡張・低Tier除外・常時ブースト・キャラスロット拡張がすべて含まれたお得なセットです"
+      "description": "いまある課金アイテム7つ（持ち物拡張・倉庫拡張・ペット枠拡張・低Tier除外・常時ブースト・キャラスロット拡張・3倍速）がすべて入ったお得なセットです",
+      "futureItems": "これから追加される課金アイテムも、追加料金なしで自動で使えます",
+      "badge": "おすすめ"
     }
   },
   "news": {
@@ -3691,7 +4206,11 @@
     },
     "earned": "獲得済み",
     "notEarned": "未獲得",
-    "newBadge": "新しいバッジを獲得！"
+    "newBadge": "新しいバッジを獲得！",
+    "uber_uber_demon_lord": {
+      "name": "次元の魔を統べる者",
+      "description": "UberUber魔王を撃破"
+    }
   },
   "uberTree": {
     "title": "Uberツリー",
@@ -3707,11 +4226,508 @@
       "frostbite": "氷結の道"
     }
   },
+  "uberNodes": {
+    "uber_start": {
+      "name": "覚醒の起点",
+      "description": ""
+    },
+    "uber_atk_1": {
+      "name": "破壊の萌芽",
+      "description": "ATK +5% increased"
+    },
+    "uber_atk_2": {
+      "name": "破壊の奔流",
+      "description": "ATK +8% increased"
+    },
+    "uber_atk_3": {
+      "name": "破壊の頂点",
+      "description": "ATK 10% more"
+    },
+    "uber_atk_4": {
+      "name": "重撃の覚醒",
+      "description": "重撃: 攻撃速度-20%、与ダメージの100%をHP吸収。攻撃ごとに重傷スタック付与(上限5)。重傷1スタックごとにダメージ1.2倍。敵行動4回で1スタック減少。"
+    },
+    "uber_def_1": {
+      "name": "不滅の礎",
+      "description": "HP +10% increased"
+    },
+    "uber_def_2": {
+      "name": "鋼の意志",
+      "description": "DEF +10% increased, ダメージ遅延 +8%"
+    },
+    "uber_def_3": {
+      "name": "生命の泉",
+      "description": "毎秒HP回復 +5, HP 5% more"
+    },
+    "uber_def_4": {
+      "name": "護りの覚醒",
+      "description": "防御転換: DEF + 最大HPの20%をATKに追加"
+    },
+    "uber_crit_1": {
+      "name": "鋭利なる刃",
+      "description": "クリティカル率 +5%"
+    },
+    "uber_crit_2": {
+      "name": "急所の知識",
+      "description": "クリティカルダメージ +15%"
+    },
+    "uber_crit_3": {
+      "name": "心眼",
+      "description": "クリティカル率 +3%, 攻撃速度 +5%"
+    },
+    "uber_crit_4": {
+      "name": "双撃の覚醒",
+      "description": "クリティカル追撃: クリティカル時にATK100%の追撃を行う"
+    },
+    "uber_poison_1": {
+      "name": "猛毒の素養",
+      "description": "毒付与率 +5%"
+    },
+    "uber_poison_2": {
+      "name": "蝕む毒牙",
+      "description": "毒ダメージ +15%"
+    },
+    "uber_poison_3": {
+      "name": "浸透する毒霧",
+      "description": "毒付与率 +5%, 毒ダメージ +10%"
+    },
+    "uber_poison_4": {
+      "name": "猛毒の覚醒",
+      "description": "猛毒の本能: 1回の毒付与で1.5スタックを与える。端数は蓄積され、1になると追加スタックが付与される。"
+    },
+    "uber_ignite_1": {
+      "name": "業火の点火",
+      "description": "発火確率 +5%"
+    },
+    "uber_ignite_2": {
+      "name": "灼熱の炎",
+      "description": "発火ダメージ +15%"
+    },
+    "uber_ignite_3": {
+      "name": "燃え盛る怒り",
+      "description": "発火確率 +5%, 発火ダメージ +10%"
+    },
+    "uber_ignite_4": {
+      "name": "業火の覚醒",
+      "description": "灼熱加速: 発火の継続時間が半分になり、ダメージ間隔も半分になる。"
+    },
+    "uber_ice_1": {
+      "name": "氷結の息吹",
+      "description": "チル付与率 +5%"
+    },
+    "uber_ice_2": {
+      "name": "凍てつく大気",
+      "description": "チル付与率 +3%, フリーズ確率 +1%"
+    },
+    "uber_ice_3": {
+      "name": "氷晶の牢獄",
+      "description": "フリーズ確率 +1%, チル効果強化 +15%"
+    },
+    "uber_ice_4": {
+      "name": "氷結の覚醒",
+      "description": "凍傷の刃: チルまたはフリーズ状態の敵に与えるダメージが1.5倍になる"
+    }
+  },
   "forceUpdate": {
     "updateTitle": "アップデートが必要です",
     "updateMessage": "新しいバージョンが利用可能です。\nアプリを最新版にアップデートしてください。",
     "updateButton": "アップデート",
     "maintenanceTitle": "メンテナンス中",
     "maintenanceMessage": "現在メンテナンス中です。\nしばらくお待ちください。"
+  },
+  "engrave": {
+    "title": "刻印クラフト",
+    "hint": "レア装備に狙ったMODを1つ彫り込む（1装備につき1つ・ユニーク不可）",
+    "tag": "刻印",
+    "apply": "刻印する",
+    "applied": "刻印しました！",
+    "replaceHint": "MODが4つ埋まっています。置き換えるMODを選んでください",
+    "section": {
+      "stones": "① 刻印を選ぶ",
+      "items": "② 装備を選ぶ",
+      "preview": "③ プレビュー"
+    },
+    "empty": {
+      "stones": "刻印を持っていません（終焉以降のダンジョンでドロップ）",
+      "items": "この刻印を彫れるレア装備がありません"
+    },
+    "error": {
+      "already": "この装備は既に刻印済みです",
+      "unique": "ユニーク装備には刻印できません",
+      "slot": "このスロットには彫れません",
+      "generic": "刻印できませんでした",
+      "noStone": "刻印が足りません"
+    },
+    "mods": {
+      "hp_on_hit": "HIT時回復",
+      "evasion_increased_pct": "回避率",
+      "hp_regen_to_atk_pct": "回復→ATK変換",
+      "ignite_damage_pct": "発火ダメージ",
+      "atk_increased_pct": "ATK増加",
+      "critical_damage": "クリダメージ",
+      "hp_bonus": "最大HP",
+      "def_increased_pct": "DEF増加",
+      "attack_speed_pct": "攻撃速度",
+      "hp_regen": "HP自動回復",
+      "damage_reduction_pct": "ダメージ軽減",
+      "evasion": "回避"
+    }
+  },
+  "battleSkills": {
+    "warrior_cleave": {
+      "name": "薙ぎ払い"
+    },
+    "warrior_warcry": {
+      "name": "雄叫び"
+    },
+    "warrior_iron_wall": {
+      "name": "鉄壁"
+    },
+    "elementalist_fireball": {
+      "name": "ファイアボール"
+    },
+    "elementalist_scorch": {
+      "name": "炎上"
+    },
+    "elementalist_mana_surge": {
+      "name": "魔力の奔流"
+    },
+    "ranger_poison_rain": {
+      "name": "毒矢の雨"
+    },
+    "ranger_snipe": {
+      "name": "狙撃"
+    },
+    "ranger_smoke": {
+      "name": "煙幕"
+    },
+    "frostmage_ice_lance": {
+      "name": "アイスランス"
+    },
+    "frostmage_ice_cage": {
+      "name": "氷の檻"
+    },
+    "frostmage_ice_armor": {
+      "name": "氷の鎧"
+    },
+    "tamer_beast_blessing": {
+      "name": "獣の加護"
+    },
+    "tamer_wild_roar": {
+      "name": "野生の咆哮"
+    },
+    "tamer_healing_touch": {
+      "name": "癒やしの手"
+    },
+    "necromancer_raise_bones": {
+      "name": "骨の召喚"
+    },
+    "necromancer_frenzy": {
+      "name": "死者の狂乱"
+    },
+    "necromancer_bone_explosion": {
+      "name": "骨の爆発"
+    },
+    "necromancer_life_drain": {
+      "name": "生命吸収"
+    },
+    "berserker_rampage": {
+      "name": "狂乱の一撃"
+    },
+    "paladin_holy_shield": {
+      "name": "聖なる盾"
+    },
+    "pyromancer_inferno": {
+      "name": "インフェルノ"
+    },
+    "archmage_meteor": {
+      "name": "メテオ"
+    },
+    "assassin_assassinate": {
+      "name": "暗殺"
+    },
+    "venomancer_toxic_mist": {
+      "name": "毒霧"
+    },
+    "cryomancer_absolute_zero": {
+      "name": "絶対零度"
+    },
+    "frost_warden_glacier_wall": {
+      "name": "氷河の壁"
+    },
+    "beastmaster_pack_hunt": {
+      "name": "群れの狩り"
+    },
+    "druid_rejuvenation": {
+      "name": "再生の祈り"
+    },
+    "bone_lord_legion": {
+      "name": "骨の軍勢"
+    },
+    "lich_death_curse": {
+      "name": "死の呪い"
+    }
+  },
+  "battleSkillEffect": {
+    "damage": "ATK×{{mult}}のダメージ",
+    "damageHits": "ATK×{{mult}}の{{hits}}連撃",
+    "damagePerMinion": "一時スケルトン1体につきATK×{{mult}}のダメージ（スケルトンは消える）",
+    "forceAilment": "{{ailment}}を確定付与",
+    "guaranteedCrit": "確定クリティカル",
+    "lifesteal": "与えたダメージの{{value}}%を回復",
+    "buff": "{{turns}}ターンの間 {{stat}}",
+    "heal": "最大HPの{{value}}%を回復",
+    "shield": "最大HPの{{value}}%のシールド",
+    "summon": "スケルトン{{count}}体を{{turns}}ターン召喚",
+    "cleanse": "自身の毒・チル・フリーズを解除",
+    "reduceCooldowns": "他の戦闘スキルの発動を{{turns}}ターン早める",
+    "timing": "{{first}}ターン目に発動、以降{{cooldown}}ターンごと",
+    "timingFree": "{{first}}ターン目に発動、以降{{cooldown}}ターンごと（行動を消費しない）",
+    "unlock": "Lv{{level}}で習得",
+    "stat": {
+      "atkPct": "ATK +{{value}}%",
+      "attackSpeedPct": "攻撃速度 +{{value}}%",
+      "minionAttackSpeedPct": "スケルトン攻撃速度 +{{value}}%",
+      "evasion": "回避 +{{value}}",
+      "enemyDamageTakenPct": "敵の被ダメージ +{{value}}%"
+    },
+    "ailment": {
+      "poison": "毒",
+      "ignite": "発火",
+      "chill": "チル",
+      "freeze": "フリーズ"
+    }
+  },
+  "battleSkillScreen": {
+    "title": "戦闘スキル",
+    "help": "戦闘中、一定ターンごとに自動で発動します。発動するターンは通常攻撃の代わりにスキルを使います。同じターンに複数発動できるときは上のスロットが優先されます。",
+    "slot": "スロット{{n}}",
+    "empty": "空き",
+    "remove": "外す",
+    "locked": "未習得",
+    "turnsLeft": "あと{{turns}}ターン",
+    "ready": "次のターン",
+    "selectSlotHint": "スロットを選んでから、下のスキルをタップして装備します"
+  },
+  "passiveEffectText": {
+    "low_hp_damage_more_pct": "HPが減るほど与ダメージ増（最大{{value}}% more）",
+    "critical_chance": "クリティカル率 +{{value}}%",
+    "critical_damage": "クリティカルダメージ +{{value}}%",
+    "attack_speed_pct": "攻撃速度 +{{value}}%",
+    "lifestealPct": "与ダメージの{{value}}%を吸収",
+    "block_chance": "ブロック率 +{{value}}%",
+    "hp_on_taken_hit": "被弾時HP +{{value}}回復",
+    "retaliate_def_pct": "被弾時にDEFの{{value}}%で反撃",
+    "hp_increased_pct": "最大HP +{{value}}%",
+    "def_increased_pct": "DEF +{{value}}%",
+    "atk_increased_pct": "ATK +{{value}}%",
+    "ignite_chance": "発火付与率 +{{value}}%",
+    "ignite_damage_pct": "発火ダメージ +{{value}}%",
+    "ignite_spread": "敵を倒すと発火が次の敵に燃え移る",
+    "ignite_duration_pct": "発火時間 +{{value}}%",
+    "ignite_damage_more_pct": "発火ダメージ {{value}}% more",
+    "skill_damage_pct": "戦闘スキルのダメージ +{{value}}%",
+    "skill_cooldown_reduction": "戦闘スキルの間隔 -{{value}}ターン",
+    "critical_lifesteal_pct": "クリティカル時に与ダメージの{{value}}%を吸収",
+    "hp_on_crit": "クリティカル時HP +{{value}}回復",
+    "poison_duration": "毒の持続 +{{value}}ターン",
+    "poison_damage_pct": "毒ダメージ +{{value}}%",
+    "poison_lifesteal": "毒ダメージの{{value}}%を吸収",
+    "poison_chance": "毒付与率 +{{value}}%",
+    "poison_damage_more_pct": "毒ダメージ {{value}}% more",
+    "chill_freeze_damage_mult": "チル/フリーズ中の敵へのダメージ x{{value}}",
+    "chill_effect_pct": "チル効果 +{{value}}%",
+    "freeze_chance": "フリーズ付与率 +{{value}}%",
+    "freeze_duration_pct": "フリーズ時間 +{{value}}%",
+    "shield": "シールド +{{value}}",
+    "shield_recharge_pct": "シールド再構築 毎秒{{value}}%",
+    "shield_recharge_delay_ms": "被弾後{{seconds}}秒で再構築開始",
+    "chill_resist_pct": "チル耐性 +{{value}}%",
+    "freeze_resist_pct": "フリーズ耐性 +{{value}}%",
+    "shield_increased_pct": "シールド +{{value}}%",
+    "pet_effect_pct": "ペット効果 +{{value}}%",
+    "pet_drop_rate_pct": "ペット入手率 +{{value}}%",
+    "hp_regen_pct": "毎秒 最大HPの{{value}}%回復",
+    "hp_on_hit": "攻撃ヒット時HP +{{value}}回復",
+    "damage_defer_pct": "被ダメージの{{value}}%を遅延",
+    "minion_count": "スケルトン {{signed}}体",
+    "minion_attack_speed_pct": "スケルトン攻撃速度 +{{value}}%",
+    "minion_damage_pct": "スケルトンダメージ +{{value}}%",
+    "minion_damage_more_pct": "スケルトンダメージ {{value}}% more",
+    "enemy_damage_taken_pct": "敵の被ダメージ +{{value}}%（呪い）",
+    "pet_attacks": "ペットも一緒に攻撃する（ATKは本人の6割）"
+  },
+  "advancedClasses": {
+    "berserker": {
+      "name": "バーサーカー",
+      "tagline": "HPが減るほど強くなる捨て身の戦士"
+    },
+    "paladin": {
+      "name": "パラディン",
+      "tagline": "ブロックと反撃で耐え抜く聖騎士"
+    },
+    "pyromancer": {
+      "name": "パイロマンサー",
+      "tagline": "発火を燃え広げる炎の使い手"
+    },
+    "archmage": {
+      "name": "アークメイジ",
+      "tagline": "戦闘スキルを極めた大魔導士"
+    },
+    "assassin": {
+      "name": "アサシン",
+      "tagline": "クリティカルで一撃を狙う暗殺者"
+    },
+    "venomancer": {
+      "name": "ヴェノマンサー",
+      "tagline": "毒を重ねて蝕む毒使い"
+    },
+    "cryomancer": {
+      "name": "クライオマンサー",
+      "tagline": "凍てついた敵を砕く氷術師"
+    },
+    "frost_warden": {
+      "name": "氷壁の魔導士",
+      "tagline": "氷のシールドで身を守る守護者"
+    },
+    "beastmaster": {
+      "name": "ビーストマスター",
+      "tagline": "ペットと共に戦う獣使い"
+    },
+    "druid": {
+      "name": "ドルイド",
+      "tagline": "再生の力で倒れない自然の守り手"
+    },
+    "bone_lord": {
+      "name": "スケルトンロード",
+      "tagline": "骨の軍勢を率いる死霊の将"
+    },
+    "lich": {
+      "name": "リッチ",
+      "tagline": "呪いで敵を弱らせ、しもべに討たせる不死の王"
+    }
+  },
+  "advancedClassScreen": {
+    "title": "転職",
+    "help": "Lv{{level}}で2つの2次職から1つを選べます。一度選ぶと変更できません。",
+    "passives": "パッシブ",
+    "skill": "専用戦闘スキル",
+    "choose": "{{name}}に転職する",
+    "confirmTitle": "{{name}}に転職しますか？",
+    "confirmMessage": "一度選ぶと変更できません。",
+    "confirm": "転職する",
+    "unlockAt": "Lv{{level}}",
+    "done": "{{name}}に転職しました！",
+    "locked": "Lv{{level}}で転職できます",
+    "ceremonyTitle": "転職！",
+    "ceremonyClose": "タップして閉じる"
+  },
+  "modDetails": {
+    "blockRetaliate": "ブロックしたとき、その攻撃の軽減前ダメージの{{value}}%で反撃する（敵のDEFで軽減される）",
+    "chillStacking": "チル中の敵にもう一度チルを付けるとスタックが増える（最大{{max}}）。1スタックごとに敵の速度低下+{{slow}}%、チル・フリーズ中の敵への与ダメージ{{value}}% more。チルが切れるとスタックは消える",
+    "critOverflowToCritDamage": "クリティカル率が100%を超えた1%ごとに、クリティカルダメージ+{{value}}%（超過{{cap}}%分まで）",
+    "igniteParallel": "発火を上書きせず、最大{{value}}スタックまで同時に燃やす（1スタックあたり発火ダメージ-{{reduce}}%）",
+    "overhealToShield": "最大HPを超えた回復をシールドにする（上限は最大HPの{{value}}%。もともとシールドがあれば、その最大値と大きいほう）",
+    "critAilmentDamage": "クリティカルで付けた毒・発火に、クリティカルダメージの上昇分の{{value}}%を倍率として乗せる（基礎のクリティカル倍率は含まない）",
+    "fireIceInc": "チル・フリーズ中の敵に付けた発火のダメージ+{{value}}%。発火中の敵に付けたチルの効果+{{value}}%",
+    "critSkillCooldown": "自分の攻撃がクリティカルになったとき、{{value}}%の確率で戦闘スキルの次の発動を1ターン早める（1ターンに1回まで。ミニオン・ペットの攻撃では起きない）",
+    "tempMinionBurst": "一時的に呼んだミニオンが時間切れで消えるとき、ATKの{{value}}%で爆発する",
+    "keystoneCompass": "パッシブの「{{keystone}}」と、その周り{{radius}}マスのノードを、スタートからつながっていなくても取れる。外すと、つながっていないノードは返却される",
+    "kingSlam": "5回攻撃ごとに、ATK×3の追撃",
+    "royalRoar": "3回攻撃ごとに、自分の毒・チルを解除する",
+    "followUpAttack": "攻撃するたびに、ATKの{{value}}%で追撃（クリティカルに関係なく出る）",
+    "directDamageLess": "通常攻撃・追撃・戦闘スキルで敵に直接与えるダメージ{{value}}% less。毒・発火のダメージ、反撃、ミニオン・ペットの攻撃には掛からない"
+  },
+  "pvp": {
+    "title": "PvP",
+    "ratingLabel": "レート",
+    "record": "{{wins}}勝{{losses}}敗{{draws}}分",
+    "skip": "スキップ",
+    "ranking": "PvP ランキング",
+    "resume": "前の対戦を見る",
+    "provisionalNote": "レートは暫定です。1時間ごとの判定で確定し、ランキングに載ります",
+    "error": {
+      "updateRequired": "アプリを最新版に更新してください",
+      "invalidBuild": "このビルドは対戦に使えないと判定されました。装備やパッシブを変えると、もう一度判定されます",
+      "dailyLimit": "今日の対戦は終わりです。明日また挑戦してください",
+      "noOpponent": "いま対戦できる相手がいません。しばらくしてからお試しください",
+      "rateLimited": "しばらくしてからお試しください",
+      "network": "通信できませんでした。接続を確かめてください",
+      "generic": "エラーが発生しました"
+    },
+    "season": "Season {{season}}",
+    "provisional": "暫定",
+    "confirmedShort": "確定 {{rating}}",
+    "rank": "全体 {{rank}}位",
+    "streak": "{{count}}連勝中",
+    "todayLabel": "今日の挑戦",
+    "resetAt": "{{time}} に回復",
+    "findOpponent": "対戦相手を探す",
+    "findOpponentSub": "レートの近い相手と自動で戦います",
+    "searching": "相手を探しています…",
+    "noTickets": "今日の挑戦は終わりです",
+    "recent": "最近の対戦",
+    "tapToReplay": "タップでリプレイ",
+    "recentSub": "{{className}} Lv.{{level}} ・ {{seconds}}秒",
+    "short": {
+      "win": "勝",
+      "lose": "負",
+      "draw": "分"
+    },
+    "rules": {
+      "title": "PvP のルール",
+      "win": "相手のHPを先に0にしたほうが勝ち",
+      "suddenDeath": "{{start}}秒を過ぎるとサドンデス。お互いの与えるダメージが1秒ごとに{{pct}}%ずつ増えていきます",
+      "timeout": "{{limit}}秒で決着がつかなければ、残りHPの割合が多いほうの勝ち",
+      "draw": "お互いのHPが同時に0になったら引き分け"
+    },
+    "suddenDeath": "サドンデス　与ダメージ +{{pct}}%",
+    "replay": "リプレイ",
+    "replayDelta": "このときのレート",
+    "log": {
+      "attack": "{{name}}の攻撃！ {{target}}に{{damage}}ダメージ！",
+      "critical": "{{name}}のクリティカル！ {{target}}に{{damage}}ダメージ！",
+      "minionAttack": "{{name}}のスケルトンの攻撃！ {{target}}に{{damage}}ダメージ！",
+      "minionCritical": "{{name}}のスケルトンのクリティカル！ {{target}}に{{damage}}ダメージ！",
+      "minionBurst": "{{name}}のスケルトンが爆発！ {{target}}に{{damage}}ダメージ！",
+      "petAttack": "{{pet}}の攻撃！ {{target}}に{{damage}}ダメージ！",
+      "petCritical": "{{pet}}のクリティカル！ {{target}}に{{damage}}ダメージ！",
+      "skillHit": "【{{skill}}】{{target}}に{{damage}}ダメージ！",
+      "evaded": "{{target}}は{{name}}の攻撃を回避！",
+      "blocked": "{{target}}は{{name}}の攻撃をブロック！",
+      "skillCast": "{{name}}の【{{skill}}】発動！",
+      "poison": "{{target}}は毒を受けた！",
+      "ignite": "{{target}}は発火した！",
+      "chill": "{{target}}はチル状態になった！",
+      "freeze": "{{target}}はフリーズ状態になった！",
+      "suddenDeath": "サドンデス！ お互いの与えるダメージが増えていく",
+      "defeated": "{{name}}は倒れた！",
+      "timeout": "時間切れ！ 残りHPの割合で決着"
+    },
+    "resultLine": {
+      "win": "{{name}} に勝った！（{{seconds}}秒）",
+      "lose": "{{name}} に負けた（{{seconds}}秒）",
+      "draw": "{{name}} と相打ち（{{seconds}}秒）",
+      "timeout": "時間切れ・残りHPの割合で決着"
+    },
+    "stats": {
+      "dealt": "与えたダメージ",
+      "taken": "受けたダメージ",
+      "maxHit": "最大の一撃",
+      "skills": "スキル発動",
+      "skillsValue": "{{count}}回"
+    },
+    "streakWin": "{{count}}連勝！",
+    "lossHint": "相手：{{className}} ・ 受けた状態異常：{{ailments}}",
+    "lossHintPlain": "相手：{{className}}",
+    "ailment": {
+      "poison": "毒",
+      "ignite": "発火",
+      "chill": "チル",
+      "freeze": "フリーズ"
+    },
+    "oneMore": "もう一戦",
+    "oneMoreSub": "残り {{remaining}} / {{limit}}",
+    "toLobby": "ロビーへ"
   }
 }
