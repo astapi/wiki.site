@@ -5,7 +5,7 @@
 // 上書きするときは HAKUSLA_DUNGEON_ROOT 環境変数で指定:
 //   HAKUSLA_DUNGEON_ROOT=~/projects/ReactNativeExpo/hakuslaDungeon pnpm sync:lootdive
 
-import { cpSync, existsSync, mkdirSync, renameSync, statSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from 'node:fs'
 import { resolve, dirname, basename } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -125,6 +125,29 @@ for (const [logical, actualFile] of Object.entries(MONSTER_IMAGE_ALIASES)) {
   }
   console.log(`  🔤 ${actualFile} → ${logical}.png`)
   copied += 1
+}
+
+// ---- 5. アイテムの固有アイコン ----
+// hakuslaDungeon/data/itemIcons.ts の ITEM_ICONS（itemId → 画像）を JSON にして持ってくる
+console.log('')
+console.log('[+] アイテム固有アイコン')
+const itemIconsSrc = resolve(SRC, 'data/itemIcons.ts')
+if (existsSync(itemIconsSrc)) {
+  const text = readFileSync(itemIconsSrc, 'utf8')
+  const block = text.match(/export const ITEM_ICONS[^=]*=\s*\{([\s\S]*?)\n\};/)
+  const icons = {}
+  if (block) {
+    for (const m of block[1].matchAll(/^\s*([a-z0-9_]+):\s*require\('@\/assets\/images\/items\/([^']+)\.png'\)/gm)) {
+      icons[m[1]] = m[2]
+    }
+  }
+  const dest = resolve(ROOT, 'src/data/lootdive/game/itemIcons.json')
+  writeFileSync(dest, JSON.stringify(icons, null, 2) + '\n')
+  console.log(`  📄 data/itemIcons.ts → src/data/lootdive/game/itemIcons.json (${Object.keys(icons).length} 件)`)
+  copied += 1
+} else {
+  console.warn('  skip (見つからない): data/itemIcons.ts')
+  skipped += 1
 }
 
 console.log('')

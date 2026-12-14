@@ -80,6 +80,7 @@ const BOSS_ABILITIES_MAP: Record<string, BossAbilities> = {
     bossId: 'demon_lord',
     regularSkills: [
       { skillKey: 'deathHand', descKey: 'deathHandDesc' },
+      { skillKey: 'infernalWrath', descKey: 'infernalWrathDesc', isUberUberOnly: true, triggerType: 'persistent' },
     ],
     thresholdSkills: [
       { skillKey: 'blackFlame', descKey: 'blackFlameDesc', isThreshold: true },
@@ -111,6 +112,7 @@ const UBER_UBER_BY_UBER: Record<string, string> = {
   uber_goblin_king: 'uber_uber_goblin_king',
   uber_bandit_leader: 'uber_uber_bandit_leader',
   uber_kraken: 'uber_uber_kraken',
+  uber_demon_lord: 'uber_uber_demon_lord',
 }
 const UBER_BY_UBER_UBER: Record<string, string> = Object.fromEntries(
   Object.entries(UBER_UBER_BY_UBER).map(([uber, uberUber]) => [uberUber, uber])

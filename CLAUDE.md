@@ -46,6 +46,8 @@ LootDive のマスターデータは **このリポジトリの正本ではな�
 - 新ボス種 → `src/data/lootdive/bossSkills.ts` の `BOSS_ABILITIES_MAP` / `UBER_BOSS_BY_BASE` / `UBER_UBER_BY_UBER` 追加
 - ボスのワンポイント攻略 → `src/data/lootdive/bossTips.ts` の `BOSS_TIPS` 追加
 - 画像ファイル名エイリアス → `scripts/sync-lootdive.mjs` の `MONSTER_IMAGE_ALIASES` 追加
+- 名前だけで出る MOD (報復・永久凍土など。アプリでは名前タップで中身) → `modDescription.ts` の `NAMED_MOD_KEYS` と定数。文言はアプリのロケール `modDescriptions` / `modDetails` から引く
+- 異次元ラッシュ・次元回廊で落ちるユニーク → `dropIndex.ts` の `END_CONTENT_UNIQUE_POOL` (アプリの `data/items.ts` から写す)
 
 ### ページ生成パターン
 

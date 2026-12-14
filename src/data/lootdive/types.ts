@@ -5,7 +5,7 @@ export type EquipmentSlot = 'weapon' | 'armor' | 'gloves' | 'boots' | 'accessory
 export type WeaponType = 'sword' | 'staff';
 
 // キャラクタークラス
-export type CharacterType = 'warrior' | 'elementalist' | 'ranger' | 'frostmage' | 'tamer';
+export type CharacterType = 'warrior' | 'elementalist' | 'ranger' | 'frostmage' | 'tamer' | 'necromancer';
 
 // クラス別固有能力
 export interface ClassAbility {
@@ -16,6 +16,8 @@ export interface ClassAbility {
   chillChance?: number;       // チル付与率%（フロストメイジ）
   petDropRatePct?: number;    // ペットドロップ率+%（テイマー）
   petEffectMultiplier?: number; // ペットバフ効果の倍率（テイマー: 2 = 2倍）
+  summonsMinions?: boolean;   // 本人は通常攻撃せず、ミニオンが攻撃する（ネクロマンサー）
+  minionCount?: number;       // 初期ミニオン数（ネクロマンサー）
 }
 
 // ドロップフィルター設定
@@ -65,6 +67,8 @@ export interface Character {
   def: number;
   /** キャラクターが属するシーズン（作成時に固定）。スキルツリー/ランキングの振り分けに使用 */
   season: number;
+  /** 2次職ID（S4、Lv40で選択・変更不可）。未選択は null */
+  advancedClass: string | null;
   createdAt: string;
   updatedAt: string;
 }
@@ -168,13 +172,27 @@ export type ModType =
   | 'poison_damage_more_pct'  // 毒ダメージ X% more
   | 'poison_damage_reduction' // 敵が毒状態時のダメージ軽減+X%
   | 'hp_on_crit'              // クリティカル時HP回復
-  | 'atk_inc_pct';            // ATK +X% (increased、加算) ※atk_increased_pctのエイリアス
+  | 'atk_inc_pct'            // ATK +X% (increased、加算) ※atk_increased_pctのエイリアス
+  // 異次元ラッシュ以降の新ユニーク（core/uniqueEffects.ts）
+  | 'block_retaliate_pct'           // ブロックした攻撃の、軽減前ダメージのX%で反撃（報復の大盾）
+  | 'chill_stacking'                // チル重ね掛け。valueは1スタックごとの与ダメ more%（霜の刻印）
+  | 'crit_overflow_to_crit_damage'  // クリ率100%超過1%ごとにクリダメ+X%（処刑の刃）
+  | 'ignite_parallel'               // 発火を同時にX本まで（1本のダメージは減る）（燼滅の杖）
+  | 'overheal_to_shield'            // 最大HPを超えた回復をシールドに。valueはシールドを持たないときの上限（最大HP×X%）（世界樹の枝）
+  // 第2弾（docs/new-unique-handoff.md「第2弾の案」）
+  | 'crit_ailment_damage_pct'       // 盛ったクリダメ（基礎倍率を除く）のX%を、クリで付けた毒・発火に倍率として掛ける（トーメントファング）
+  | 'direct_damage_less_pct'           // 通常攻撃・追撃・戦闘スキルのダメージ X% less（トーメントファングの代償）
+  | 'fire_ice_inc_pct'              // チル/フリーズ中の敵に付けた発火のダメージ +X%、発火中の敵に付けたチルの効果 +X%（increased。デュアリティガントレット）
+  | 'crit_skill_cooldown_pct'       // 本人のクリでX%の確率で戦闘スキルのCTを1進める（1行動1回）（秘術の足運び）
+  | 'temp_minion_burst_pct'         // 一時召喚のスケルトンが消えるとき、本人ATKのX%で爆発する（葬送の屍衣）
+  | 'keystone_compass';             // キーストーン周りを飛び地で取れる。valueは KEYSTONE_COMPASS_TARGETS の index+1（虚空の羅針）。戦闘MODではない
 
 // MOD定義
 export interface ItemMod {
   type: ModType;
   value: number;
   tier: number;  // 1〜10（1が最高、10が最低）
+  engraved?: boolean;  // 刻印クラフトで付与されたMOD（true時はティア表示を「刻印」にする / 1装備1つまで）
 }
 
 // Tier別の値範囲
@@ -240,7 +258,8 @@ export interface PassiveEffect {
   poison_chance?: number;      // 毒付与率（%）
   poison_damage_pct?: number;  // 毒ダメージ倍率 +X%（increased）
   poison_damage_more_pct?: number; // 毒ダメージ倍率 X% more
-  poison_max_stacks?: number;  // 毒スタック上限増加
+  poison_duration?: number;  // 毒の持続の追加回数
+  poison_max_stacks?: number;  // 毒の上限の追加。PvP の版数1の再現用（PvE と版数2以降では使わない。表示しない）
   poison_damage_reduction?: number; // 敵が毒状態時のダメージ軽減 +X%
   poison_lifesteal?: number;   // 毒ダメージ吸収 +X%
   no_direct_damage?: boolean;  // 通常ダメージを与えられなくなる（キーストーン）
@@ -301,6 +320,17 @@ export interface PassiveEffect {
   // フリーズ系
   freeze_chance?: number;          // フリーズ付与率（%、上限10%）
   freeze_duration_pct?: number;    // フリーズ持続時間+X%
+  // ミニオン系（ネクロマンサー）
+  minion_count?: number;           // ミニオン数 +X体
+  minion_damage_pct?: number;      // ミニオンダメージ +X% increased
+  minion_damage_more_pct?: number; // ミニオンダメージ X% more
+  minion_attack_speed_pct?: number; // ミニオン攻撃速度 +X% increased
+  // 2次職系（S4）
+  low_hp_damage_more_pct?: number;   // 減っているHPの割合に比例して与ダメージ more（HP0で最大 X%）
+  skill_damage_pct?: number;         // 戦闘スキルのダメージ +X% increased
+  skill_cooldown_reduction?: number; // 戦闘スキルのクールタイム -Xターン（最低1）
+  enemy_damage_taken_pct?: number;   // 敵の被ダメージ +X%（常時）
+  pet_attacks?: boolean;             // アクティブペットも攻撃する（ビーストマスター。ペットのATKは本人の6割）
   // Uberツリー最終ノード固有能力
   heavy_strike?: boolean;              // 重撃
   def_hp_to_atk?: boolean;            // 防御転換
@@ -401,6 +431,7 @@ export interface Enemy {
   accuracy?: number; // 命中精度（%）。プレイヤー攻撃は必中
   uniqueDrop: UniqueDrop | null; // モンスター固有ドロップ
   uniqueDrops?: UniqueDrop[]; // 複数ユニークドロップ（Uber用）
+  isBoss?: boolean; // ボスかどうか（刻印ドロップ率などの判定に使用）
 }
 
 // モンスター出現設定
@@ -508,6 +539,7 @@ export interface BattleEnemy {
   accuracy?: number;
   exp: number;
   attackSpeed: number; // 攻撃速度
+  isBoss?: boolean; // ボスかどうか（刻印ドロップ率などの判定に使用）
 }
 
 // 戦闘ログエントリ
@@ -515,6 +547,8 @@ export interface BattleLogEntry {
   id: number;
   message: string;
   type: 'player_attack' | 'enemy_attack' | 'block' | 'evade' | 'victory' | 'defeat' | 'floor_clear' | 'info' | 'poison' | 'ignite' | 'critical' | 'heal' | 'chill' | 'freeze';
+  minionIndex?: number; // ミニオンの攻撃なら何体目か（攻撃アニメの振り分け用）
+  pet?: boolean;        // ペットの攻撃（ビーストマスター）
 }
 
 // 発火状態
@@ -540,6 +574,8 @@ export interface BattleState {
   enemyIgnite: IgniteState | null; // 敵の発火状態
   enemyChill: { speedMultiplier: number; remainingMs: number } | null; // 敵のチル状態
   enemyFreeze: { remainingMs: number } | null; // 敵のフリーズ状態
+  enemyChillStacks: number; // チル重ね掛けのスタック数（霜の刻印）
+  enemyIgniteStacks: number; // 同時に燃えている発火のスタック数（燼滅の杖）
   playerChill: { speedMultiplier: number; remainingMs: number } | null; // プレイヤーのチル状態
   playerFreeze: { remainingMs: number } | null; // プレイヤーのフリーズ状態
   phase: BattlePhase;
@@ -549,6 +585,8 @@ export interface BattleState {
   totalExpGained: number;
   playerGauge: number; // プレイヤーの行動ゲージ (0-100)
   enemyGauge: number;  // 敵の行動ゲージ (0-100)
+  minionCount: number; // 戦闘中のミニオン数（一時召喚を含む）
+  battleSkillCooldowns: { skillId: string; turnsLeft: number }[]; // 装備中スキルの発動まで残りターン（0 = 次のターン）
 }
 
 // ダンジョン戦闘状態（Core型を内包する新しい型）
@@ -616,7 +654,7 @@ export interface DungeonBattleState {
 // @deprecated 新規コードでは DungeonBattleAction を使用
 export type BattleAction =
   | { type: 'START_BATTLE'; enemy: BattleEnemy }
-  | { type: 'PLAYER_ATTACK'; damage: number; isCritical?: boolean; source?: 'king_slam' | 'twin_blade' }
+  | { type: 'PLAYER_ATTACK'; damage: number; isCritical?: boolean; source?: 'king_slam' | 'twin_blade'; minionIndex?: number; skillId?: string; petId?: string }
   | { type: 'ENEMY_ATTACK'; damage: number; shieldDamage?: number; blocked?: boolean; evaded?: boolean; playerShield?: number }
   | { type: 'PLAYER_DAMAGE'; damage: number; message: string; logType?: BattleLogEntry['type'] }
   | { type: 'ENEMY_HEAL'; amount: number; source?: 'regen' | 'on_hit' }
@@ -634,7 +672,7 @@ export type BattleAction =
   | { type: 'APPLY_IGNITE'; damage: number; durationMs: number; tickIntervalMs: number }
   | { type: 'APPLY_IGNITE_SPREAD'; damage: number; durationMs: number; tickIntervalMs: number }
   | { type: 'IGNITE_DAMAGE'; damage: number; remainingMs: number }
-  | { type: 'UPDATE_GAUGES'; playerGauge: number; enemyGauge: number; playerShield?: number; playerMaxShield?: number; enemyChill?: { speedMultiplier: number; remainingMs: number } | null; enemyFreeze?: { remainingMs: number } | null; playerChill?: { speedMultiplier: number; remainingMs: number } | null; playerFreeze?: { remainingMs: number } | null }
+  | { type: 'UPDATE_GAUGES'; playerGauge: number; enemyGauge: number; minionCount?: number; battleSkillCooldowns?: BattleState['battleSkillCooldowns']; playerShield?: number; playerMaxShield?: number; enemyChill?: { speedMultiplier: number; remainingMs: number } | null; enemyFreeze?: { remainingMs: number } | null; enemyChillStacks?: number; enemyIgniteStacks?: number; playerChill?: { speedMultiplier: number; remainingMs: number } | null; playerFreeze?: { remainingMs: number } | null }
   | { type: 'RESET_PLAYER_GAUGE' }
   | { type: 'RESET_ENEMY_GAUGE' };
 

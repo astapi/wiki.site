@@ -70,7 +70,10 @@
     "monsterSourcesHeading": "モンスタードロップ",
     "dungeonSourcesHeading": "ダンジョンドロップ",
     "dungeonExclusive": "固有",
-    "commonDropNote": "※ 全ダンジョンで共通ドロップ対象"
+    "commonDropNote": "※ 全ダンジョンで共通ドロップ対象",
+    "endContentUniqueNote": "※ 敵を倒すと、{{count}}種の新ユニークのどれか1つが落ちることがある。固定MODに加えてランダムMODが付く",
+    "uniqueHeading": "ユニーク",
+    "normalHeading": "通常アイテム"
   },
   "dungeons": {
     "listTitle": "ダンジョン一覧 | ルートダイブ攻略 wiki",
@@ -152,7 +155,10 @@
     "evasion_more_pct": "EVA {{value}}% more",
     "shield_on_evade_streak_hit_pct": "連続回避後の被弾時、回避1回ごとに最大シールドの{{value}}%回復",
     "hp_on_taken_hit": "被弾時HP+{{value}}回復",
-    "ignite_resist_pct": "受ける発火ダメージ-{{value}}%"
+    "ignite_resist_pct": "受ける発火ダメージ-{{value}}%",
+    "keystoneCompassRandom": "ランダム",
+    "keystoneCompassTargets": "（ドロップ時に次のどれか1つ: {{list}}）",
+    "keystoneCompassChosen": "選ばれたキーストーン"
   },
   "bossTips": {
     "uber_uber_goblin_king": [
@@ -173,6 +179,12 @@
       "灼熱耐性で受ける発火ダメージが2/3に軽減される。発火主体ビルドは火力が落ちるので、物理・毒・クリティカル系が有効",
       "触手乱打は10回攻撃ごとの10連撃で大ダメージ。シールド・回避・ダメージ遅延・回復で受けきろう",
       "深海の鎧でフリーズ判定の70%を耐えてくる。フリーズより、チルで攻撃速度を下げる方が安定する"
+    ],
+    "uber_uber_demon_lord": [
+      "50秒を過ぎると魔王の攻撃が毎秒強くなり続ける。速く倒し切る火力が最優先",
+      "毒の威力が高い。回復・シールドで削られ続けるのを防ごう",
+      "デスハンドで回復効果が下がる。回復頼みより、ダメージ軽減・シールドで受けよう",
+      "フリーズ判定の50%を耐えてくる。動きを抑えるならチルのほうが安定する"
     ]
   },
   "langSwitcher": {

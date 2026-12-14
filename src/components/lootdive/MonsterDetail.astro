@@ -3,6 +3,7 @@ import GameLayout from '../../layouts/GameLayout.astro'
 import itemsData from '../../data/lootdive/game/items.json'
 import { itemName, monsterName, slotName } from '../../data/lootdive/i18n'
 import { getModDescription } from '../../data/lootdive/modDescription'
+import { itemIconPath } from '../../data/lootdive/itemIcon'
 import { getBossTips } from '../../data/lootdive/bossTips'
 import {
   getBossAbilities,
@@ -183,8 +184,6 @@ const detailDescription = t(lang, 'monsters.detailDescription', {
       <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
         {drops.map((d) => {
           const item = getItem(d.itemId)
-          const iconSlug =
-            item?.slot === 'weapon' && item.weaponType === 'staff' ? 'staff' : item?.slot
           return (
             <li>
               <a
@@ -192,9 +191,9 @@ const detailDescription = t(lang, 'monsters.detailDescription', {
                 class="block p-4 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border-light)] hover:bg-[var(--color-gradient-start)] transition-colors"
               >
                 <div class="flex items-start gap-3">
-                  {iconSlug && (
+                  {item && (
                     <img
-                      src={`/${gameSlug}/images/items/${iconSlug}.png`}
+                      src={itemIconPath(item, gameSlug)}
                       alt=""
                       class="w-10 h-10 object-contain shrink-0"
                     />
