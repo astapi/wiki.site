@@ -7,7 +7,7 @@ import itemsData from './game/items.json'
 export interface DungeonDropSource {
   dungeonId: string
   category: 'common' | 'dungeon'
-  dropRate: number
+  dropRate: number | null
 }
 
 export interface MonsterDropSource {
@@ -65,6 +65,39 @@ for (const [key, v] of Object.entries(monstersData.monsters as Record<string, un
       dropRate: drop.dropRate,
     })
   }
+}
+
+// 異次元ラッシュ・次元回廊で、敵1体ごとに落ちる新ユニーク。
+// アプリ側では data/items.ts の END_CONTENT_UNIQUE_POOL にあり、JSON に無いので手で写す。ドロップ率は載せない
+const END_CONTENT_UNIQUE_POOL = [
+  'retaliation_bulwark',
+  'frost_sigil',
+  'execution_blade',
+  'annihilation_staff',
+  'world_tree_branch',
+  'torment_fang',
+  'duality_gauntlet',
+  'arcane_step',
+  'funeral_shroud',
+  'void_compass',
+]
+const endContentUniqueIds = new Set(END_CONTENT_UNIQUE_POOL)
+const endContentDungeonIds = Object.keys(dungeonsData.dungeons as Record<string, unknown>).filter(
+  (key) => key.startsWith('dimensional_rush_') || key === 'dimensional_corridor'
+)
+for (const itemId of END_CONTENT_UNIQUE_POOL) {
+  if (!dungeonDrops[itemId]) dungeonDrops[itemId] = []
+  for (const dungeonId of endContentDungeonIds) {
+    dungeonDrops[itemId].push({ dungeonId, category: 'dungeon', dropRate: null })
+  }
+}
+
+export function isEndContentUnique(itemId: string): boolean {
+  return endContentUniqueIds.has(itemId)
+}
+
+export const END_CONTENT_UNIQUE_INFO = {
+  count: END_CONTENT_UNIQUE_POOL.length,
 }
 
 const commonDropIds = new Set<string>((itemsData.commonDrops as string[]) ?? [])

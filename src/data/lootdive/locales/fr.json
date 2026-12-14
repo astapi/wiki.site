@@ -17,7 +17,8 @@
     "none": "Aucun",
     "unequipped": "Vide",
     "items": "objets",
-    "ticket": "Ticket"
+    "ticket": "Ticket",
+    "all": "Tous"
   },
   "characterSelect": {
     "title": "LootDive",
@@ -28,7 +29,8 @@
     "slotLimitTitle": "Limite d'emplacements",
     "slotLimitMessage": "Les emplacements de personnages sont pleins ({{current}}/{{max}})",
     "deleteConfirmTitle": "Supprimer le personnage",
-    "deleteConfirmMessage": "Supprimer \"{{name}}\" ?\nCette action est irréversible."
+    "deleteConfirmMessage": "Supprimer \"{{name}}\" ?\nCette action est irréversible.",
+    "continueAs": "Continuer avec {{name}}"
   },
   "characterCreate": {
     "nameLabel": "Nom du personnage",
@@ -39,17 +41,19 @@
       "elementalist": "Élémentaliste",
       "ranger": "Rôdeur",
       "frostmage": "Mage de Givre",
-      "tamer": "Dresseur"
+      "tamer": "Dresseur",
+      "necromancer": "Nécromancien"
     },
     "classAbility": "Capacité de classe",
     "ability": {
-      "igniteChance": "Chance d'Ignite {{value}}%",
+      "igniteChance": "Chance de Brûlure {{value}}%",
       "criticalChance": "Chance de Critique {{value}}%",
       "attackSpeedPct": "Vitesse d'attaque +{{value}}%",
       "poisonChance": "Chance de Poison {{value}}%",
-      "chillChance": "Chance de Gel {{value}}%",
+      "chillChance": "Chance de Froid {{value}}%",
       "petDropRatePct": "Taux d'obtention de familier +{{value}}%",
-      "petEffectMultiplier": "Effet de familier ×{{value}}"
+      "petEffectMultiplier": "Effet de familier ×{{value}}",
+      "minionCount": "{{value}} squelettes combattent pour vous (vous n'attaquez pas)"
     },
     "initialStats": "Stats initiales"
   },
@@ -63,14 +67,23 @@
       "encyclopedia": "Archives",
       "shop": "Boutique",
       "uberTree": "Uber",
-      "pets": "Familiers"
+      "pets": "Familiers",
+      "craft": "Gravure",
+      "battleSkills": "Compétences de combat",
+      "advancedClass": "Classe avancée",
+      "passive": "Passifs",
+      "more": "Plus",
+      "battleSkillsCard": "Compétences de combat"
     },
-    "renameCharacter": "Renommer le personnage"
+    "renameCharacter": "Renommer le personnage",
+    "changeCharacter": "Changer",
+    "adventureStart": "Partir à l'aventure",
+    "pvpLeft": "Reste {{count}}"
   },
   "pets": {
     "pet_slime": {
       "name": "Slime Baby",
-      "buff": "Régén PV +20/s"
+      "buff": "Régén. HP +20/s"
     },
     "pet_wolf": {
       "name": "Wolf Kid",
@@ -94,7 +107,7 @@
     },
     "pet_goblin_king": {
       "name": "Petit King",
-      "buff": "ATK +15%, Vit. Attaque +5%, Régén PV +30/s"
+      "buff": "ATK +15%, Vit. Attaque +5%, Régén. HP +30/s"
     }
   },
   "petBuff": {
@@ -104,8 +117,8 @@
     "poisonChance": "Chance Poison +{{value}}%",
     "igniteChance": "Chance Brûlure +{{value}}%",
     "freezeChance": "Chance Gel +{{value}}%",
-    "hpRegen": "Régén PV +{{value}}/s",
-    "maxHp": "PV Max +{{value}}",
+    "hpRegen": "Régén. HP +{{value}}/s",
+    "maxHp": "HP Max +{{value}}",
     "freezeChanceCapPct": "Limite Gel +{{value}}%",
     "critChancePct": "Chance Critique +{{value}}%",
     "lifestealPct": "Vol de Vie +{{value}}%",
@@ -142,7 +155,15 @@
     "selectStartFloor": "Choisir l’étage de départ",
     "startFloorLabel": "Étage de départ {{floor}}",
     "startButton": "Démarrer",
-    "cancelButton": "Annuler"
+    "cancelButton": "Annuler",
+    "lastCleared": "Dernier terminé",
+    "best": "Record {{floor}}F",
+    "tabNormal": "Normal",
+    "tabRush": "Rush",
+    "tabUber": "Boss",
+    "tabCorridor": "Couloir",
+    "shortTitle": "Donjons",
+    "lockedUber": "Débloqué en battant un boss du Rush dimensionnel"
   },
   "encyclopedia": {
     "title": "Archives",
@@ -154,7 +175,7 @@
     "bestFloor": "Meilleur étage : {{floor}}",
     "detail": {
       "monsters": "Monstres présents",
-      "drops": "Objets obtenables",
+      "drops": "Drops",
       "uniqueDrops": "Drops uniques",
       "dungeonDrops": "Drops du donjon",
       "commonDrops": "Drops communs",
@@ -212,7 +233,10 @@
     "totalItems": "Total des objets ({{count}})",
     "noItems": "Aucun objet",
     "pets": "Familiers obtenus",
-    "returnButton": "Retour à l'accueil"
+    "returnButton": "Retour à l'accueil",
+    "again": "Encore",
+    "toHome": "Accueil",
+    "viewItems": "Voir les objets"
   },
   "inventory": {
     "title": "Inventaire",
@@ -227,7 +251,7 @@
     "bulkSellConfirmMessage": "Vendre les {{count}} objets de type {{slot}} ?\nCette action est irréversible.",
     "bulkSellConfirmAction": "Vendre",
     "bulkSellCount": "{{count}} objets",
-    "noItemsInSlot": "Aucun {{slot}}",
+    "noItemsInSlot": "Aucun objet ({{slot}})",
     "tabs": {
       "equipment": "Équipement",
       "misc": "Divers"
@@ -249,7 +273,7 @@
     "toInventory": "Vers l'inventaire",
     "inventoryFull": "Inventaire plein",
     "storageFull": "Entrepôt plein",
-    "noItemsInSlot": "Aucun {{slot}}"
+    "noItemsInSlot": "Aucun objet ({{slot}})"
   },
   "settings": {
     "title": "Paramètres",
@@ -265,6 +289,14 @@
       "spanish": "Español",
       "french": "Français",
       "german": "Deutsch",
+      "chineseTraditional": "繁體中文",
+      "portuguese": "Português (Brasil)",
+      "russian": "Русский",
+      "indonesian": "Bahasa Indonesia",
+      "thai": "ไทย",
+      "vietnamese": "Tiếng Việt",
+      "italian": "Italiano",
+      "turkish": "Türkçe",
       "current": "Actuel : {{language}}"
     },
     "sound": {
@@ -350,8 +382,8 @@
     "poisonChance": "Poison",
     "poisonDamage": "Dégâts de poison",
     "poisonDamageMore": "Poison More",
-    "poisonMaxStacks": "Cumuls de poison",
-    "poisonDamageReduction": "RD Poison",
+    "poisonDuration": "Durée du poison",
+    "poisonDamageReduction": "Réduc. Poison",
     "poisonLifesteal": "Vol de vie Poison",
     "noDirectDamage": "Pas de dégâts directs",
     "hpRegen": "Régén. HP",
@@ -371,32 +403,36 @@
     "blockChance": "Blocage",
     "repeatHitDamageReduction": "Red. Coups",
     "lowHpDamageReduction": "Red. HP Bas",
-    "chillResist": "Res. Frisson",
-    "freezeResist": "Res. Gel",
-    "poisonResist": "Res. Poison",
-    "autoCleanse": "Auto Purge",
+    "chillResist": "Rés. Froid",
+    "freezeResist": "Rés. Gel",
+    "poisonResist": "Rés. Poison",
+    "autoCleanse": "Auto-purge",
     "retaliateDef": "Riposte DEF",
     "damageDefer": "Dégâts différés",
     "damageReduction": "Réduction de dégâts",
     "attackSpeed": "Vitesse d'attaque",
     "attackSpeedMore": "VA More",
     "finalAttackSpeed": "VA finale",
-    "igniteChance": "Chance d'Ignite",
-    "igniteDamage": "Dégâts d'Ignite",
-    "igniteDamageMore": "Ignite More",
-    "igniteDuration": "Durée Ignite",
-    "igniteTickSpeed": "Vitesse Ignite",
-    "igniteLifesteal": "Vol de vie Ignite",
-    "chillChance": "Chance de Gel",
-    "chillEffect": "Effet de Gel",
-    "freezeChance": "Chance de Congélation",
-    "chillDuration": "Durée de Gel",
-    "freezeDuration": "Durée de Congélation",
+    "igniteChance": "Chance de Brûlure",
+    "igniteDamage": "Dégâts de Brûlure",
+    "igniteDamageMore": "Brûlure More",
+    "igniteDuration": "Durée Brûlure",
+    "igniteTickSpeed": "Vitesse Brûlure",
+    "igniteLifesteal": "Vol de vie Brûlure",
+    "chillChance": "Chance de Froid",
+    "chillEffect": "Effet de Froid",
+    "freezeChance": "Chance de Gel",
+    "chillDuration": "Durée de Froid",
+    "freezeDuration": "Durée de Gel",
     "perSecond": "/s",
     "on": "ON",
     "off": "OFF",
     "max": "MAX",
-    "evasion": "Esquive"
+    "evasion": "Esquive",
+    "minionCount": "Invocations",
+    "minionAtk": "ATK invoc.",
+    "minionAttackSpeed": "VA invoc.",
+    "petAtk": "ATK familier"
   },
   "equipment": {
     "title": "Équipement",
@@ -432,12 +468,12 @@
     "atk_more_pct": "ATK more",
     "def_more_pct": "DEF more",
     "hp_more_pct": "HP more",
-    "everyTurnHpRegen": "+{{value}} HP par tour",
-    "everyTurnHpRegenPct": "+{{value}}% HP par tour",
-    "ignite_chance": "Ignite",
-    "ignite_duration_pct": "Durée Ignite",
-    "ignite_tick_speed_pct": "Vitesse Ignite",
-    "ignite_damage_pct": "DMG Ignite",
+    "everyTurnHpRegen": "+{{value}} HP par seconde",
+    "everyTurnHpRegenPct": "+{{value}}% HP par seconde",
+    "ignite_chance": "Brûlure",
+    "ignite_duration_pct": "Durée Brûlure",
+    "ignite_tick_speed_pct": "Vitesse Brûlure",
+    "ignite_damage_pct": "DMG Brûlure",
     "hp_regen_to_atk_pct": "Conv. Régén.",
     "time_atk_inc_pct": "ATK/5s",
     "time_def_inc_pct": "DEF/5s",
@@ -445,25 +481,25 @@
     "attack_speed_more_pct": "Vitesse more",
     "poison_damage_pct": "Dég. poison",
     "poison_damage_more_pct": "Dég. poison more",
-    "poison_damage_reduction": "Déf. poison",
+    "poison_damage_reduction": "Réduc. poison",
     "critical_follow_up_attack": "Crit poursuite",
     "follow_up_attack_pct": "Lame Jumelle",
     "king_slam": "Frappe du Roi",
     "royal_roar": "Rugissement Royal",
     "atk_inc_pct": "ATK augm.",
-    "hp_on_crit": "PV sur crit",
+    "hp_on_crit": "HP sur crit",
     "warlord_enrage": "Seigneur de guerre",
-    "chill_chance": "Gel",
-    "chill_effect_pct": "Effet gel",
-    "chill_duration_pct": "Durée gel",
-    "freeze_chance": "Congélation",
-    "freeze_duration_pct": "Durée congél.",
-    "ignite_resist_pct": "Rés. ignition",
+    "chill_chance": "Froid",
+    "chill_effect_pct": "Effet froid",
+    "chill_duration_pct": "Durée froid",
+    "freeze_chance": "Gel",
+    "freeze_duration_pct": "Durée gel",
+    "ignite_resist_pct": "Rés. brûlure",
     "evasion_increased_pct": "Esquive",
     "evasion_more_pct": "Esquive more",
-    "evasion": "EVA",
+    "evasion": "Esquive",
     "hp_on_taken_hit": "HP quand touché",
-    "ignite_lifesteal": "Vol embras.",
+    "ignite_lifesteal": "Vol de vie brûlure",
     "shield_on_evade_streak_hit_pct": "Bouclier esquive",
     "atk": "ATK",
     "def": "DEF",
@@ -472,20 +508,20 @@
     "block_chance": "Blocage",
     "chill_freeze_damage_mult": "Dégâts froid/gel",
     "chill_resist_pct": "Rés. froid",
-    "critical_lifesteal_pct": "Vol crit.",
+    "critical_lifesteal_pct": "Vol de vie crit.",
     "freeze_resist_pct": "Rés. gel",
     "hp_to_shield": "HP en bouclier",
-    "ignite_damage_more_pct": "Embras. more",
-    "ignite_damage_reduction": "Réduc. embras.",
-    "ignite_spread": "Propagation embras.",
-    "ignite_stacking_damage": "Embras. cumul",
+    "ignite_damage_more_pct": "Brûlure more",
+    "ignite_damage_reduction": "Réduc. brûlure",
+    "ignite_spread": "Propagation brûlure",
+    "ignite_stacking_damage": "Brûlure cumul",
     "lifestealPct": "Vol de vie",
     "low_hp_damage_reduction_pct": "Réduc. bas HP",
     "no_direct_damage": "Aucun dégât direct",
     "pet_drop_rate_pct": "Drop familier",
     "pet_effect_pct": "Effet familier",
-    "poison_lifesteal": "Vol poison",
-    "poison_max_stacks": "Cumuls poison",
+    "poison_lifesteal": "Vol de vie poison",
+    "poison_duration": "Durée poison",
     "poison_resist_pct": "Rés. poison",
     "repeat_hit_damage_reduction_pct": "Réduc. coups rép.",
     "retaliate_def_pct": "Riposte DEF",
@@ -495,7 +531,18 @@
     "shield_more_pct": "Bouclier more",
     "shield_on_10_attacks_pct": "Bouclier/10 coups",
     "shield_recharge_delay_ms": "Délai bouclier",
-    "shield_recharge_pct": "Recharge bouclier"
+    "shield_recharge_pct": "Recharge bouclier",
+    "block_retaliate_pct": "Châtiment",
+    "chill_stacking": "Pergélisol",
+    "crit_overflow_to_crit_damage": "Exécution",
+    "ignite_parallel": "Annihilation",
+    "overheal_to_shield": "Bénédiction de l'Arbre-Monde",
+    "crit_ailment_damage_pct": "Tourment",
+    "fire_ice_inc_pct": "Dualité",
+    "crit_skill_cooldown_pct": "Arcanes",
+    "temp_minion_burst_pct": "Funérailles",
+    "keystone_compass": "Néant",
+    "direct_damage_less_pct": "Dég. directs less"
   },
   "dungeon": {
     "floors": "{{count}} étages",
@@ -577,27 +624,27 @@
       "description": "La frontière ultime au bout du monde. L'être suprême vous attend."
     },
     "dimensional_rush_1": {
-      "name": "Dimensional Rush I",
+      "name": "Rush dimensionnel I",
       "description": "Labyrinthe dimensionnel. Battez le Roi Gobelin à l'étage 50."
     },
     "dimensional_rush_2": {
-      "name": "Dimensional Rush II",
+      "name": "Rush dimensionnel II",
       "description": "Labyrinthe dimensionnel. Battez le Chef des bandits à l'étage 70."
     },
     "dimensional_rush_3": {
-      "name": "Dimensional Rush III",
+      "name": "Rush dimensionnel III",
       "description": "Labyrinthe dimensionnel. Battez le Vampire à l'étage 90."
     },
     "dimensional_rush_4": {
-      "name": "Dimensional Rush IV",
+      "name": "Rush dimensionnel IV",
       "description": "Labyrinthe dimensionnel. Battez le Kraken à l'étage 110."
     },
     "dimensional_rush_5": {
-      "name": "Dimensional Rush V",
+      "name": "Rush dimensionnel V",
       "description": "Labyrinthe dimensionnel. Battez le Seigneur démon à l'étage 120."
     },
     "dimensional_rush_6": {
-      "name": "Dimensional Rush VI",
+      "name": "Rush dimensionnel VI",
       "description": "Dernière couche dimensionnelle. Battez le Vrai Boss Final à l'étage 200."
     },
     "dimensional_corridor": {
@@ -610,7 +657,7 @@
     },
     "uber_uber_goblin_king": {
       "name": "UberUber Roi Gobelin",
-      "description": "Le Roi Gobelin définitivement éveillé."
+      "description": "Le Roi Gobelin définitivement éveillé. Seuls ceux qui ont vaincu tous les boss Uber peuvent le défier."
     },
     "uber_uber_bandit_leader": {
       "name": "UberUber Chef des bandits",
@@ -639,6 +686,10 @@
     "uber_true_final_boss": {
       "name": "Uber Vrai Boss Final",
       "description": "L'être qui apporte les véritables fins."
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber Seigneur Démon",
+      "description": "Un seigneur démon au-delà des dimensions, qui n'apparaît que devant ceux ayant repoussé tous les boss Uber et UberUber. Sa régénération monstrueuse ignore tout sauf la plus puissante offensive."
     }
   },
   "items": {
@@ -1430,6 +1481,39 @@
     },
     "final_land_evasion_accessory": {
       "name": "Fin - Charme"
+    },
+    "uber_uber_demon_sigil": {
+      "name": "Sceau du Feu Infernal UberUber"
+    },
+    "retaliation_bulwark": {
+      "name": "Rempart du châtiment"
+    },
+    "frost_sigil": {
+      "name": "Sceau de givre"
+    },
+    "execution_blade": {
+      "name": "Lame du bourreau"
+    },
+    "annihilation_staff": {
+      "name": "Bâton d'annihilation"
+    },
+    "world_tree_branch": {
+      "name": "Branche de l'Arbre-Monde"
+    },
+    "torment_fang": {
+      "name": "Croc du tourment"
+    },
+    "duality_gauntlet": {
+      "name": "Gantelet de dualité"
+    },
+    "arcane_step": {
+      "name": "Pas arcanique"
+    },
+    "funeral_shroud": {
+      "name": "Linceul funèbre"
+    },
+    "void_compass": {
+      "name": "Boussole du néant"
     }
   },
   "monsters": {
@@ -1735,6 +1819,12 @@
     },
     "uber_true_final_boss": {
       "name": "Uber Vrai Boss Final"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber Seigneur démon"
+    },
+    "kelpy": {
+      "name": "Kelpie"
     }
   },
   "skills": {
@@ -1777,7 +1867,7 @@
       "kingsSlam": "Fracas du Roi",
       "kingsSlamDesc": "Une frappe dévastatrice ATK×3 tous les 10 attaques",
       "kingsRoar": "Rugissement du Roi",
-      "kingsRoarDesc": "Purifie le poison et le feu tous les 3 attaques"
+      "kingsRoarDesc": "Purge le Poison et la Brûlure toutes les 3 attaques"
     },
     "bandit_leader": {
       "name": "Piège à ours",
@@ -1790,7 +1880,7 @@
       "shadowBindDesc": "Soins réduits de 50% de façon permanente (se déclenche sous 50% HP)",
       "shadowBindDescUberUber": "Soins réduits de 25% (permanent dès le début du combat)",
       "twinStrike": "Lame du Double Coup",
-      "twinStrikeDesc": "Déclenche à chaque attaque un coup de suite infligeant les mêmes dégâts que l'attaque principale",
+      "twinStrikeDesc": "Déclenche à chaque attaque une poursuite infligeant les mêmes dégâts que l'attaque principale",
       "shadowGarrote": "Garrot d'ombre",
       "shadowGarroteDesc": "Gèle le joueur 0,5 seconde toutes les 10 attaques"
     },
@@ -1812,13 +1902,13 @@
       "abyssalEbb": "Reflux abyssal",
       "abyssalEbbDesc": "-15% de vitesse d'attaque pendant 2 tours",
       "tentacleFlurry": "Rafale de Tentacules",
-      "tentacleFlurryDesc": "Chaque 10e attaque devient une rafale de 10 coups",
+      "tentacleFlurryDesc": "Chaque 10e attaque ajoute 9 frappes supplémentaires (10 d'affilée ; chaque poursuite inflige 1/3 des dégâts normaux)",
       "frostAura": "Aura de Givre Abyssale",
-      "frostAuraDesc": "Inflige froid et gel au joueur lors des attaques",
+      "frostAuraDesc": "En attaquant : 10% de chance de Gel et 20% de chance de Froid sur le joueur",
       "freezeResist": "Égide Abyssale",
       "freezeResistDesc": "70% de chance de résister au gel",
       "igniteResist": "Braises Étouffées",
-      "igniteResistDesc": "Réduit les dégâts d’embrasement d’un tiers"
+      "igniteResistDesc": "Réduit les dégâts de Brûlure d’un tiers"
     },
     "demon_lord": {
       "name": "Main de la mort",
@@ -1827,7 +1917,9 @@
       "blackFlame": "Marque de flamme noire",
       "blackFlameDesc": "+10% de réduction de dégâts de façon permanente (se déclenche sous 50% HP)",
       "crown": "Couronne de ruine",
-      "crownDesc": "Active la récupération de HP par coup (se déclenche sous 50% HP)"
+      "crownDesc": "Active la récupération de HP par coup (se déclenche sous 50% HP)",
+      "infernalWrath": "L'Heure de la Ruine",
+      "infernalWrathDesc": "Passé un délai de grâce, ses attaques s'intensifient sans fin. Si vous ne l'abattez pas vite, même le plus puissant sera détruit."
     },
     "true_final_boss": {
       "name": "Fin",
@@ -1845,7 +1937,7 @@
     "criticalHit": "Coup Crit ! {{enemy}} subit {{damage}} dégâts !",
     "enemyAttack": "{{enemy}} attaque ! Vous subissez {{damage}} dégâts !",
     "enemyDefeated": "{{enemy}} vaincu ! {{exp}} EXP gagnée !",
-    "itemDropped": "{{item}} obtenu !",
+    "itemDropped": "Drop : {{item}} !",
     "petDrop": "{{name}} est devenu votre ami !",
     "petDropFull": "{{name}} est apparu, mais vos slots de familiers sont pleins...",
     "playerDefeated": "Vous avez été vaincu...",
@@ -1865,28 +1957,35 @@
     "respecToken": "Objet de respec obtenu ! ({{count}})",
     "bossSkillActivated": "{{enemy}} a déclenché {{skill}} !",
     "warlordEnrage": "[Seigneur de guerre] Activé ! Vitesse d'attaque+20%, HP par coup+300",
-    "chillApplied": "{{enemy}} est gelé ! Vitesse d'attaque réduite !",
-    "chillExpired": "Le gel de {{enemy}} a expiré",
-    "freezeApplied": "{{enemy}} est congelé ! Incapable d'agir !",
-    "freezeExpired": "La congélation de {{enemy}} a expiré",
+    "chillApplied": "{{enemy}} est sous Froid ! Vitesse d'attaque réduite !",
+    "chillExpired": "Le Froid de {{enemy}} a expiré",
+    "freezeApplied": "{{enemy}} est sous Gel ! Incapable d'agir !",
+    "freezeExpired": "Le Gel de {{enemy}} a expiré",
     "reflectedDamage": "La marque de {{enemy}} se reflète ! Vous subissez {{damage}} dégâts !",
     "deferredDamage": "Dégâts différés {{damage}} !",
-    "retaliateDamage": "Représailles ! {{damage}} dégâts infligés à {{enemy}} !",
+    "retaliateDamage": "Riposte ! {{damage}} dégâts infligés à {{enemy}} !",
     "enemyHealRegen": "{{enemy}} a régénéré {{amount}} HP !",
-    "enemyHealOnHit": "{{enemy}} a absorbé {{amount}} HP !",
-    "igniteApplied": "Ignite appliqué à {{enemy}} ! ({{damage}} dégâts × {{duration}}s)",
-    "igniteSpread": "Ignite propagé à {{enemy}} ! ({{damage}} dégâts × {{duration}}s)",
-    "igniteDamage": "Dégâts d'Ignite ! {{enemy}} subit {{damage}} dégâts !{{remaining}}{{ended}}",
+    "enemyHealOnHit": "{{enemy}} récupère {{amount}} HP grâce au vol de vie !",
+    "igniteApplied": "Brûlure appliquée à {{enemy}} ! ({{damage}} dégâts × {{duration}}s)",
+    "igniteSpread": "Brûlure propagée à {{enemy}} ! ({{damage}} dégâts × {{duration}}s)",
+    "igniteDamage": "Dégâts de Brûlure ! {{enemy}} subit {{damage}} dégâts !{{remaining}}{{ended}}",
     "igniteRemaining": " ({{seconds}}s restantes)",
-    "igniteEnded": " (Ignite terminé)",
+    "igniteEnded": " (Brûlure terminée)",
     "hpRegen": "Régénération HP ! {{amount}} HP récupérés !",
     "kingSlamHit": "[Frappe du Roi] déclenchée ! {{damage}} dégâts à {{enemy}} !",
     "twinBladeHit": "[Lame Jumelle] poursuite ! {{damage}} dégâts à {{enemy}} !",
-    "royalRoar": "[Rugissement Royal] activé ! Poison et Gel dissipés !",
+    "royalRoar": "[Rugissement Royal] activé ! Poison et Froid dissipés !",
     "evaded": "Attaque de {{enemy}} esquivée !",
     "blocked": "Bloqué ! Vous avez stoppé l’attaque de {{enemy}} !",
-    "chillAppliedPlayer": "Le joueur est ralenti ! Vitesse d’attaque réduite !",
-    "freezeAppliedPlayer": "Le joueur est gelé ! Incapable d’agir !"
+    "chillAppliedPlayer": "Le joueur est sous Froid ! Vitesse d’attaque réduite !",
+    "freezeAppliedPlayer": "Le joueur est sous Gel ! Incapable d’agir !",
+    "engraveDrop": "Gravure {{name}} obtenue !",
+    "minionAttack": "Le squelette {{label}} attaque ! {{enemy}} subit {{damage}} dégâts !",
+    "minionCriticalHit": "Coup critique du squelette {{label}} ! {{enemy}} subit {{damage}} dégâts !",
+    "skillCast": "[{{skill}}] activée !",
+    "skillHit": "[{{skill}}] {{enemy}} subit {{damage}} dégâts !",
+    "petAttack": "{{pet}} attaque ! {{enemy}} subit {{damage}} dégâts !",
+    "petCriticalHit": "Coup critique de {{pet}} ! {{enemy}} subit {{damage}} dégâts !"
   },
   "passiveTree": {
     "title": "Arbre passif",
@@ -1900,7 +1999,42 @@
     "respecButton": "Respec (Coût : {{count}})",
     "noRespecToken": "Aucun objet de respec",
     "cannotRespec": "D'autres nœuds dépendent de celui-ci",
-    "startHere": "DÉPART"
+    "startHere": "DÉPART",
+    "a11y": {
+      "sectionAvailable": "Nœuds disponibles",
+      "sectionUnlocked": "Nœuds débloqués",
+      "sectionLocked": "Nœuds verrouillés",
+      "sectionCount": "{{count}} nœuds",
+      "statusUnlocked": "Débloqué",
+      "statusAvailable": "Disponible",
+      "statusLocked": "Verrouillé",
+      "requirement": "Prérequis : {{names}}",
+      "requirementOr": " ou ",
+      "unlockHint": "Appuyez deux fois pour débloquer",
+      "refundHint": "Appuyez deux fois pour réinitialiser",
+      "announceUnlocked": "{{name}} débloqué. {{points}} points restants",
+      "announceRefunded": "{{name}} réinitialisé. {{points}} points restants",
+      "showLocked": "Afficher les nœuds verrouillés ({{count}})",
+      "hideLocked": "Masquer les nœuds verrouillés",
+      "summary": "{{points}} SP. {{unlocked}} débloqués. {{available}} disponibles",
+      "uberSummary": "{{points}} points Uber. {{unlocked}} débloqués. {{available}} disponibles",
+      "uberPoints": "{{count}} points Uber",
+      "switchToList": "Passer en vue liste",
+      "switchToMap": "Passer en vue arbre",
+      "distance": "À {{count}} nœuds",
+      "nodeNameWithArea": "{{name}} ({{area}})",
+      "areaWithIndex": "{{area}} {{index}}",
+      "compass": {
+        "n": "nord",
+        "ne": "nord-est",
+        "e": "est",
+        "se": "sud-est",
+        "s": "sud",
+        "sw": "sud-ouest",
+        "w": "ouest",
+        "nw": "nord-ouest"
+      }
+    }
   },
   "passiveNodes": {
     "start": {
@@ -1961,7 +2095,7 @@
     },
     "poison_13": {
       "name": "Cumuls de poison",
-      "description": "Le poison peut s'accumuler jusqu'à 2"
+      "description": "Durée du poison +1 tour"
     },
     "poison_a1": {
       "name": "Poison abyssal",
@@ -1969,7 +2103,7 @@
     },
     "poison_a2": {
       "name": "Apogée du poison",
-      "description": "Cumuls de poison +3 (jusqu'à 5 au total)"
+      "description": "Durée du poison +1 tour"
     },
     "poison_b1": {
       "name": "Garde empoisonnée",
@@ -2097,15 +2231,15 @@
     },
     "crit_final2": {
       "name": "Exécuteur",
-      "description": "HP sur Crit +150, ATK 15% more, Absorption de dégâts sur Crit +30%"
+      "description": "HP sur Crit +150, ATK 15% more, Vol de vie sur Crit +30%"
     },
     "guard_1": {
       "name": "Bases de la Garde",
-      "description": "DEF +5, Réduction de dégâts +1%"
+      "description": "DEF +5, Dégâts différés +3%"
     },
     "guard_2": {
       "name": "Garde Ferme I",
-      "description": "Réduction de dégâts +1%"
+      "description": "Dégâts différés +3%"
     },
     "guard_3": {
       "name": "Renfort de Défense",
@@ -2117,7 +2251,7 @@
     },
     "guard_5": {
       "name": "Garde Ferme II",
-      "description": "Réduction de dégâts +1%"
+      "description": "Dégâts différés +3%"
     },
     "guard_6": {
       "name": "Renfort de Défense II",
@@ -2129,11 +2263,11 @@
     },
     "guard_key1": {
       "name": "Bouclier de Fer",
-      "description": "Réduction de dégâts +3%"
+      "description": "Dégâts différés +5%"
     },
     "guard_8": {
       "name": "Garde Ferme III",
-      "description": "Réduction de dégâts +2%"
+      "description": "Dégâts différés +4%"
     },
     "guard_iron_1": {
       "name": "Posture Solide",
@@ -2157,7 +2291,7 @@
     },
     "guard_iron_ks": {
       "name": "Gardien de Fer",
-      "description": "Réduction de dégâts +5%, DEF 5% more"
+      "description": "Dégâts différés +8%, DEF 5% more"
     },
     "guard_fort_1": {
       "name": "Corps Résistant",
@@ -2181,7 +2315,7 @@
     },
     "guard_fort_ks": {
       "name": "Muraille Indestructible",
-      "description": "Réduction de dégâts +3%, HP 20% more"
+      "description": "Dégâts différés +6%, HP 20% more"
     },
     "guard_regen_1": {
       "name": "Bases de la Récupération",
@@ -2193,7 +2327,7 @@
     },
     "guard_regen_3": {
       "name": "Absorption",
-      "description": "HP au toucher +20"
+      "description": "HP par coup +20"
     },
     "guard_regen_4": {
       "name": "Soin Amélioré",
@@ -2201,11 +2335,11 @@
     },
     "guard_regen_5": {
       "name": "Absorption Vitale",
-      "description": "HP au toucher +30"
+      "description": "HP par coup +30"
     },
     "guard_regen_ks": {
       "name": "Source de Vie",
-      "description": "Réduction de dégâts +2%, Régénération HP +300/s, HP au toucher +100"
+      "description": "Dégâts différés +5%, Régénération HP +300/s, HP par coup +100"
     },
     "guard_retal_1": {
       "name": "Posture de Défi",
@@ -2216,7 +2350,7 @@
       "description": "DEF +10"
     },
     "guard_retal_3": {
-      "name": "Posture de Contre-attaque",
+      "name": "Posture de Riposte",
       "description": "ATK +8"
     },
     "guard_retal_4": {
@@ -2228,8 +2362,8 @@
       "description": "ATK +10"
     },
     "guard_retal_ks": {
-      "name": "Représailles d'Acier",
-      "description": "Réduction de dégâts +2%, Renvoie 30% de la DEF en dégâts lors d'un impact"
+      "name": "Châtiment d'Acier",
+      "description": "Dégâts différés +5%, Riposte de 30% de la DEF en étant touché"
     },
     "vamp_1": {
       "name": "Bases du vol de vie",
@@ -2488,60 +2622,60 @@
       "description": "Vitesse d'attaque 20% more, ATK 10% more"
     },
     "ignite_1": {
-      "name": "Bases de l'Ignite",
-      "description": "HP +20, Chance d'Ignite +6%, Dégâts d'Ignite +10%"
+      "name": "Bases de la Brûlure",
+      "description": "HP +20, Chance de Brûlure +6%, Dégâts de Brûlure +10%"
     },
     "ignite_2": {
-      "name": "Ignite Up I",
-      "description": "Chance d'Ignite +6%, Dégâts d'Ignite +10%"
+      "name": "Brûlure Up I",
+      "description": "Chance de Brûlure +6%, Dégâts de Brûlure +10%"
     },
     "ignite_3": {
       "name": "HP & DEF I",
-      "description": "HP +25, DEF +10, Chance d'Ignite +6%"
+      "description": "HP +25, DEF +10, Chance de Brûlure +6%"
     },
     "ignite_4": {
       "name": "Amplification de vitalité I",
-      "description": "DEF +10, HP +10% increased, Chance d'Ignite +6%"
+      "description": "DEF +10, HP +10% increased, Chance de Brûlure +6%"
     },
     "ignite_5": {
-      "name": "Ignite Up II",
-      "description": "Chance d'Ignite +6%, Dégâts d'Ignite +15%"
+      "name": "Brûlure Up II",
+      "description": "Chance de Brûlure +6%, Dégâts de Brûlure +15%"
     },
     "ignite_6": {
-      "name": "Durée d'Ignite I",
-      "description": "Chance d'Ignite +6%, Durée d'Ignite +15%"
+      "name": "Durée de Brûlure I",
+      "description": "Chance de Brûlure +6%, Durée de Brûlure +15%"
     },
     "ignite_7": {
       "name": "Endurance Up",
-      "description": "DEF +20, DEF +15% increased, Chance d'Ignite +6%"
+      "description": "DEF +20, DEF +15% increased, Chance de Brûlure +6%"
     },
     "ignite_key1": {
       "name": "Flamme lente",
-      "description": "[Keystone] Chance d'Ignite +6%, Réduction de dégâts +10% quand VA < 0.8"
+      "description": "[Keystone] Chance de Brûlure +6%, Dégâts de Brûlure +10% inc toutes les 5 Brûlures (max +200%)"
     },
     "ignite_8": {
-      "name": "Ignite Up III",
-      "description": "Chance d'Ignite +6%, Dégâts d'Ignite +20%"
+      "name": "Brûlure Up III",
+      "description": "Chance de Brûlure +6%, Dégâts de Brûlure +20%"
     },
     "ignite_9": {
-      "name": "Durée d'Ignite II",
-      "description": "Chance d'Ignite +6%, Durée d'Ignite +20%"
+      "name": "Durée de Brûlure II",
+      "description": "Chance de Brûlure +6%, Durée de Brûlure +20%"
     },
     "ignite_10": {
       "name": "Vie Up",
-      "description": "HP +30, HP +15% increased, Chance d'Ignite +6%"
+      "description": "HP +30, HP +15% increased, Chance de Brûlure +6%"
     },
     "ignite_11": {
       "name": "Corps fortifié",
-      "description": "DEF +30, DEF +20% increased, Chance d'Ignite +6%"
+      "description": "DEF +30, DEF +20% increased, Chance de Brûlure +6%"
     },
     "ignite_final1": {
       "name": "Apogée embrasée",
-      "description": "Chance d'Ignite +6%, Dégâts d'Ignite 25% more, HP +10% increased"
+      "description": "Chance de Brûlure +6%, Dégâts de Brûlure 25% more, HP +10% increased"
     },
     "ignite_final2": {
       "name": "Flammes propagées",
-      "description": "[Keystone] Chance d'Ignite +6%, Propagation d'Ignite - Quand un ennemi enflammé meurt, l'Ignite se transfère à l'ennemi suivant. DEF +10% increased"
+      "description": "[Keystone] Chance de Brûlure +6%, Propagation de Brûlure - Quand un ennemi sous Brûlure meurt, la Brûlure se transfère à l'ennemi suivant. DEF +10% increased"
     },
     "warrior_start": {
       "name": "Posture du Guerrier",
@@ -2549,7 +2683,7 @@
     },
     "ranger_start": {
       "name": "Discipline du Chasseur",
-      "description": "HP +55, ATK +9, EVA +20, EVA +6% increased"
+      "description": "HP +55, ATK +9, Esquive +20, Esquive +6% increased"
     },
     "tamer_start": {
       "name": "Lien du Dresseur",
@@ -2557,11 +2691,11 @@
     },
     "frostmage_start": {
       "name": "Aptitude de Givre",
-      "description": "HP +55, ATK +8, DEF +8, EVA +10"
+      "description": "HP +55, ATK +8, DEF +8, Esquive +10"
     },
     "elementalist_start": {
       "name": "Aptitude Arcanique",
-      "description": "HP +45, ATK +10, EVA +10"
+      "description": "HP +45, ATK +10, Esquive +10"
     },
     "cri_j0": {
       "name": "Entraînement",
@@ -2625,23 +2759,23 @@
     },
     "poi_j0": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_j1": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_j2": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_j3": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_si": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_s0": {
       "name": "Force",
@@ -2721,23 +2855,23 @@
     },
     "ign_j0": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_j1": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_j2": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_j3": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_si": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_s0": {
       "name": "Force",
@@ -2997,7 +3131,7 @@
     },
     "cri_b1_n": {
       "name": "Technique du Guerrier",
-      "description": "ATK +18, Chance critique +3%, HP quand touché +25soin, Chance de blocage +2%"
+      "description": "ATK +18, Chance critique +3%, HP quand touché +25, Chance de blocage +2%"
     },
     "cri_b1_e": {
       "name": "Entraînement",
@@ -3005,7 +3139,7 @@
     },
     "cri_b1_k": {
       "name": "Maîtrise Critique",
-      "description": "ATK +8% increased, Chance critique +8%, Dégâts critiques +35%, Dégâts différés +3%, HP quand touché +35soin, Chance de blocage +4%"
+      "description": "ATK +8% increased, Chance critique +8%, Dégâts critiques +35%, Dégâts différés +3%, HP quand touché +35, Chance de blocage +4%"
     },
     "cri_b2_c": {
       "name": "Entraînement",
@@ -3013,7 +3147,7 @@
     },
     "cri_b2_n": {
       "name": "Coup Assuré",
-      "description": "ATK +12, Chance critique +5%, Dégâts critiques +25%, HP au toucher +35soin"
+      "description": "ATK +12, Chance critique +5%, Dégâts critiques +25%, HP par coup +35"
     },
     "cri_b2_e": {
       "name": "Entraînement",
@@ -3021,7 +3155,7 @@
     },
     "cri_b2_k": {
       "name": "Asura",
-      "description": "ATK +25, Dégâts critiques +60%, Dégâts différés +4%, HP quand touché +45soin, Chance de blocage +5%, Vitesse d’attaque 5% more"
+      "description": "ATK +25, Dégâts critiques +60%, Dégâts différés +4%, HP quand touché +45, Chance de blocage +5%, Vitesse d’attaque 5% more"
     },
     "cri_b3_c": {
       "name": "Entraînement",
@@ -3029,7 +3163,7 @@
     },
     "cri_b3_n": {
       "name": "Coupe Éclair",
-      "description": "ATK +24, Chance critique +5%, Dégâts critiques +30%, HP au toucher +45soin"
+      "description": "ATK +24, Chance critique +5%, Dégâts critiques +30%, HP par coup +45"
     },
     "cri_b3_e": {
       "name": "Entraînement",
@@ -3045,7 +3179,7 @@
     },
     "cri_b3_k": {
       "name": "Exécuteur",
-      "description": "ATK +15% increased, ATK 14% more, HP sur critique +120soin, Vol de dégâts critiques +30%, Dégâts différés +5%, HP quand touché +70soin, HP au toucher +70soin, Chance de blocage +8%, Réduction des coups répétés +15%"
+      "description": "ATK +15% increased, ATK 14% more, HP sur critique +120, Vol de vie sur critique +30%, Dégâts différés +5%, HP quand touché +70, HP par coup +70, Chance de blocage +8%, Réduction des coups répétés +15%"
     },
     "def_b1_c": {
       "name": "Polissage",
@@ -3113,31 +3247,31 @@
     },
     "poi_b1_c": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b1_n": {
       "name": "Venin du Chasseur",
-      "description": "Chance de poison +8%, Dégâts de poison +16%, EVA +30, EVA +12% increased"
+      "description": "Chance de poison +8%, Dégâts de poison +16%, Esquive +30, Esquive +12% increased"
     },
     "poi_b1_e": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b1_k": {
       "name": "Discipline du Venin Mortel",
-      "description": "Chance de poison +10%, Dégâts de poison +28%, Vol de dégâts de poison +12%, EVA +45, EVA +20% increased"
+      "description": "Chance de poison +10%, Dégâts de poison +28%, Vol de vie poison +12%, Esquive +45, Esquive +20% increased"
     },
     "poi_b2_c": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b2_n": {
       "name": "Propagation",
-      "description": "Chance de poison +10%, Cumuls de poison +1, EVA +35, EVA +10% increased"
+      "description": "Chance de poison +10%, Durée du poison +1 tour, Esquive +35, Esquive +10% increased"
     },
     "poi_b2_e": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b2_g1": {
       "name": "Vitalité",
@@ -3149,19 +3283,19 @@
     },
     "poi_b2_k": {
       "name": "Accumulation Fantôme",
-      "description": "EVA +60, EVA +25% increased, EVA 12% more, Récup. bouclier quand touché après esquives +8%"
+      "description": "Esquive +60, Esquive +25% increased, Esquive 12% more, Récup. bouclier quand touché après esquives +8%"
     },
     "poi_b3_c": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b3_n": {
       "name": "Barrière Antipoison",
-      "description": "Chance de poison +8%, Vol de dégâts de poison +10%, EVA +40, EVA +15% increased, Bouclier +10% increased, Le bouclier subit les dégâts sur la durée, Rés. poison +20%"
+      "description": "Chance de poison +8%, Vol de vie poison +10%, Esquive +40, Esquive +15% increased, Bouclier +10% increased, Le bouclier subit les dégâts sur la durée, Rés. poison +20%"
     },
     "poi_b3_e": {
       "name": "Entraînement au Poison",
-      "description": "Chance de poison +5%, Dégâts de poison +4%, EVA +12, EVA +2% increased"
+      "description": "Chance de poison +5%, Dégâts de poison +4%, Esquive +12, Esquive +2% increased"
     },
     "poi_b3_g1": {
       "name": "Robuste",
@@ -3172,8 +3306,8 @@
       "description": "ATK +12, Vitesse d’attaque +2%"
     },
     "poi_b3_k": {
-      "name": "Venin Pur",
-      "description": "Dégâts de poison 65% more, Vol de dégâts de poison +25%, Aucun dégât direct"
+      "name": "Poison pur",
+      "description": "Dégâts de poison 65% more, Vol de vie poison +25%, Aucun dégât direct"
     },
     "pet_b1_c": {
       "name": "Lien",
@@ -3197,7 +3331,7 @@
     },
     "pet_b2_n": {
       "name": "Lien Guérisseur",
-      "description": "Régén. HP/s +90soin, HP au toucher +60soin, Effet familier +10%, Chance de blocage +4%"
+      "description": "Régén. HP/s +90, HP par coup +60, Effet familier +10%, Chance de blocage +4%"
     },
     "pet_b2_e": {
       "name": "Lien",
@@ -3205,7 +3339,7 @@
     },
     "pet_b2_k": {
       "name": "Lien Inflexible",
-      "description": "Régén. HP/s +2%, Dégâts différés +5%, HP au toucher +80soin, Effet familier +25%, Chance de blocage +10%"
+      "description": "Régén. HP/s +2%, Dégâts différés +5%, HP par coup +80, Effet familier +25%, Chance de blocage +10%"
     },
     "pet_b3_c": {
       "name": "Lien",
@@ -3229,7 +3363,7 @@
     },
     "pet_b3_k": {
       "name": "Symbiose",
-      "description": "HP 25% more, Régén. HP/s +3%, Dégâts différés +6%, HP au toucher +110soin, Effet familier +40%, Taux drop familier +0.5%, Réduction à bas HP +20%"
+      "description": "HP 25% more, Régén. HP/s +3%, Dégâts différés +6%, HP par coup +110, Effet familier +40%, Taux drop familier +0.5%, Réduction à bas HP +20%"
     },
     "frz_b1_c": {
       "name": "Entraînement au Givre",
@@ -3261,7 +3395,7 @@
     },
     "frz_b2_k": {
       "name": "Maîtrise du Gel",
-      "description": "DEF +18, Rés. gel +20%, Durée de froid +25%, Chance de gel +4%, Durée de gel +30%, Dégâts contre ralenti/gelé x1.2"
+      "description": "DEF +18, Rés. gel +20%, Durée de froid +25%, Chance de gel +4%, Durée de gel +30%, Dégâts contre ennemis sous froid/gel x1.2"
     },
     "frz_b3_c": {
       "name": "Entraînement au Givre",
@@ -3269,7 +3403,7 @@
     },
     "frz_b3_n": {
       "name": "Pergélisol",
-      "description": "Dégâts différés +7%, Rés. gel +15%, Réduction des coups répétés +12%, 8000ms toutes les purge les altérations, Effet de froid +20%, Chance de gel +4%"
+      "description": "Dégâts différés +7%, Rés. gel +15%, Réduction des coups répétés +12%, Purge les altérations toutes les 8000ms, Effet de froid +20%, Chance de gel +4%"
     },
     "frz_b3_e": {
       "name": "Entraînement au Givre",
@@ -3285,51 +3419,51 @@
     },
     "frz_b3_k": {
       "name": "Zéro Absolu",
-      "description": "DEF 10% more, Dégâts différés +8%, Chance de gel +5%, Durée de gel +40%, Dégâts contre ralenti/gelé x1.35"
+      "description": "DEF 10% more, Dégâts différés +8%, Chance de gel +5%, Durée de gel +40%, Dégâts contre ennemis sous froid/gel x1.35"
     },
     "ign_b1_c": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b1_n": {
       "name": "Discipline du Feu",
-      "description": "Chance d’embrasement +8%, Dégâts d’embrasement +18%, Vol de dégâts d’embrasement +5%"
+      "description": "Chance de brûlure +8%, Dégâts de brûlure +18%, Vol de vie brûlure +5%"
     },
     "ign_b1_e": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b1_k": {
       "name": "Discipline Infernale",
-      "description": "Chance d’embrasement +10%, Dégâts d’embrasement +30%, Vol de dégâts d’embrasement +15%, Dégâts reçus des ennemis enflammés réduits +6%"
+      "description": "Chance de brûlure +10%, Dégâts de brûlure +30%, Vol de vie brûlure +15%, Dégâts reçus des ennemis sous brûlure réduits +6%"
     },
     "ign_b2_c": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b2_n": {
       "name": "Feu Infernal",
-      "description": "Chance d’embrasement +10%, Dégâts d’embrasement +24%, Durée d’embrasement +15%, Dégâts reçus des ennemis enflammés réduits +5%"
+      "description": "Chance de brûlure +10%, Dégâts de brûlure +24%, Durée de brûlure +15%, Dégâts reçus des ennemis sous brûlure réduits +5%"
     },
     "ign_b2_e": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b2_k": {
       "name": "Inferno",
-      "description": "Dégâts d’embrasement +35%, Dégâts d’embrasement 12% more, Durée d’embrasement +25%, Vol de dégâts d’embrasement +10%, Dégâts reçus des ennemis enflammés réduits +8%"
+      "description": "Dégâts de brûlure +35%, Dégâts de brûlure 12% more, Durée de brûlure +25%, Vol de vie brûlure +10%, Dégâts reçus des ennemis sous brûlure réduits +8%"
     },
     "ign_b3_c": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b3_n": {
       "name": "Domination Infernale",
-      "description": "Chance d’embrasement +12%, Dégâts d’embrasement +28%, Vol de dégâts d’embrasement +16%, Dégâts reçus des ennemis enflammés réduits +8%"
+      "description": "Chance de brûlure +12%, Dégâts de brûlure +28%, Vol de vie brûlure +16%, Dégâts reçus des ennemis sous brûlure réduits +8%"
     },
     "ign_b3_e": {
       "name": "Entraînement au Feu",
-      "description": "Chance d’embrasement +2%, Dégâts d’embrasement +10%"
+      "description": "Chance de brûlure +2%, Dégâts de brûlure +10%"
     },
     "ign_b3_g1": {
       "name": "Robuste",
@@ -3341,7 +3475,7 @@
     },
     "ign_b3_k": {
       "name": "Flamme Céleste",
-      "description": "Dégâts d’embrasement 40% more, Vol de dégâts d’embrasement +15%, Dégâts reçus des ennemis enflammés réduits +10%, Dégâts différés +5%"
+      "description": "Dégâts de brûlure 40% more, Vol de vie brûlure +15%, Dégâts reçus des ennemis sous brûlure réduits +10%, Dégâts différés +5%"
     },
     "stat_def_inc_flat1": {
       "name": "Armure Lourde",
@@ -3393,15 +3527,15 @@
     },
     "sustain_0_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +30soin"
+      "description": "HP par coup +30"
     },
     "sustain_0_leech1": {
-      "name": "Absorption Critique",
-      "description": "Vol de dégâts critiques +10%"
+      "name": "Vol de vie critique",
+      "description": "Vol de vie sur critique +10%"
     },
     "sustain_0_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_0_defer1": {
       "name": "Déviation",
@@ -3409,15 +3543,15 @@
     },
     "sustain_1_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_1_leech1": {
-      "name": "Absorption de Garde",
+      "name": "Vol de vie de garde",
       "description": "Vol de vie +2%, Chance de blocage +2%"
     },
     "sustain_1_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +40soin"
+      "description": "HP par coup +40"
     },
     "sustain_1_defer1": {
       "name": "Déviation",
@@ -3425,15 +3559,15 @@
     },
     "sustain_2_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +30soin"
+      "description": "HP par coup +30"
     },
     "sustain_2_leech1": {
-      "name": "Absorption de Sang Toxique",
-      "description": "Vol de dégâts de poison +8%"
+      "name": "Vol de vie toxique",
+      "description": "Vol de vie poison +8%"
     },
     "sustain_2_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_2_defer1": {
       "name": "Déviation",
@@ -3441,7 +3575,7 @@
     },
     "sustain_3_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_3_leech1": {
       "name": "Vol de Vie",
@@ -3449,7 +3583,7 @@
     },
     "sustain_3_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +45soin"
+      "description": "HP par coup +45"
     },
     "sustain_3_defer1": {
       "name": "Déviation",
@@ -3457,15 +3591,15 @@
     },
     "sustain_4_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +30soin"
+      "description": "HP par coup +30"
     },
     "sustain_4_leech1": {
-      "name": "Absorption de Givre",
+      "name": "Vol de vie de givre",
       "description": "Vol de vie +2%, Rés. gel +5%"
     },
     "sustain_4_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_4_defer1": {
       "name": "Déviation",
@@ -3473,19 +3607,313 @@
     },
     "sustain_5_hit1": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +30soin"
+      "description": "HP par coup +30"
     },
     "sustain_5_leech1": {
-      "name": "Absorption de Flamme",
-      "description": "Vol de dégâts d’embrasement +8%"
+      "name": "Vol de vie de flamme",
+      "description": "Vol de vie brûlure +8%"
     },
     "sustain_5_hit2": {
       "name": "Siphon Vital",
-      "description": "HP au toucher +35soin"
+      "description": "HP par coup +35"
     },
     "sustain_5_defer1": {
       "name": "Déviation",
       "description": "Dégâts différés +3%"
+    },
+    "ice_1": {
+      "name": "Bases de la glace",
+      "description": "HP +15, Chance de froid +3%"
+    },
+    "ice_2": {
+      "name": "Connaissance du froid I",
+      "description": "Chance de froid +3%"
+    },
+    "ice_3": {
+      "name": "Barrière de glace",
+      "description": "DEF +5, Effet de froid +10%"
+    },
+    "ice_4": {
+      "name": "Froid persistant",
+      "description": "Durée de froid +20%"
+    },
+    "ice_5": {
+      "name": "Connaissance du froid II",
+      "description": "Chance de froid +5%"
+    },
+    "ice_6": {
+      "name": "Signe de gel",
+      "description": "Chance de gel +2%"
+    },
+    "ice_7": {
+      "name": "HP Up",
+      "description": "HP +20, DEF +3"
+    },
+    "ice_key1": {
+      "name": "Domination glaciale",
+      "description": "[Keystone] Chance de froid +8%, Effet de froid +20%, Chance de gel +2%"
+    },
+    "ice_8": {
+      "name": "Froid abyssal",
+      "description": "Chance de froid +5%, Effet de froid +15%"
+    },
+    "ice_9": {
+      "name": "Permafrost",
+      "description": "Chance de gel +2%, Durée de gel +30%"
+    },
+    "ice_10": {
+      "name": "Armure de glace",
+      "description": "DEF +10, Dégâts différés +5%, Durée de froid +25%"
+    },
+    "ice_final1": {
+      "name": "Zéro absolu",
+      "description": "Chance de froid +5%, Chance de gel +2%, Effet de froid +25%"
+    },
+    "ice_final2": {
+      "name": "Fin glaciaire",
+      "description": "Chance de gel +2%, Durée de gel +50%, HP +15% increased"
+    },
+    "necromancer_start": {
+      "name": "Aptitude nécromantique",
+      "description": "HP +55, ATK +8, DEF +6"
+    },
+    "min_j0": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_j1": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_j2": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_j3": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_si": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_s0": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "min_s1": {
+      "name": "Vitalité",
+      "description": "HP +55, Chance de blocage +1%"
+    },
+    "min_s2": {
+      "name": "Robuste",
+      "description": "DEF +14"
+    },
+    "ring0_6_1": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "ring0_6_2": {
+      "name": "Vitalité",
+      "description": "HP +55, Chance de blocage +1%"
+    },
+    "ring0_6_3": {
+      "name": "Robuste",
+      "description": "DEF +14"
+    },
+    "ring0_6_4": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "ring1_6_1": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "ring1_6_2": {
+      "name": "Vitalité",
+      "description": "HP +55, Chance de blocage +1%"
+    },
+    "ring1_6_3": {
+      "name": "Robuste",
+      "description": "DEF +14"
+    },
+    "ring2_6_1": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "ring2_6_2": {
+      "name": "Vitalité",
+      "description": "HP +55, Chance de blocage +1%"
+    },
+    "ring3_6_1": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "min_b1_c": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b1_n": {
+      "name": "Brigade d'os",
+      "description": "Dégâts des squelettes +15% increased, Vitesse d'attaque des squelettes +8%"
+    },
+    "min_b1_e": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b1_k": {
+      "name": "Marche des morts",
+      "description": "Dégâts des squelettes +10% increased, Vitesse d'attaque des squelettes +20%"
+    },
+    "min_b2_c": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b2_n": {
+      "name": "Entraînement squelettique",
+      "description": "Dégâts des squelettes +20% increased"
+    },
+    "min_b2_e": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b2_g1": {
+      "name": "Vitalité",
+      "description": "HP +55, Chance de blocage +1%"
+    },
+    "min_b2_g2": {
+      "name": "Robuste",
+      "description": "DEF +14"
+    },
+    "min_b2_k": {
+      "name": "Horde d'os",
+      "description": "Squelettes +1, Dégâts des squelettes -25% more"
+    },
+    "min_b3_c": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b3_n": {
+      "name": "Protection spectrale",
+      "description": "HP +8% increased, Dégâts différés +5%"
+    },
+    "min_b3_e": {
+      "name": "Étude nécromantique",
+      "description": "HP +40, Dégâts des squelettes +6% increased"
+    },
+    "min_b3_g1": {
+      "name": "Robuste",
+      "description": "DEF +14"
+    },
+    "min_b3_g2": {
+      "name": "Force",
+      "description": "ATK +12, Vitesse d’attaque +2%"
+    },
+    "min_b3_k": {
+      "name": "Seigneur des enfers",
+      "description": "Squelettes +1, Vitesse d'attaque des squelettes -20%"
+    },
+    "sustain_6_hit1": {
+      "name": "Siphon Vital",
+      "description": "HP par coup +45"
+    },
+    "sustain_6_leech1": {
+      "name": "Vol de vie critique",
+      "description": "Vol de vie sur critique +10%"
+    },
+    "sustain_6_hit2": {
+      "name": "Siphon Vital",
+      "description": "HP par coup +50"
+    },
+    "sustain_6_defer1": {
+      "name": "Déviation",
+      "description": "Dégâts différés +4%"
+    }
+  },
+  "passiveNodesS4": {
+    "cri_b3_k": {
+      "description": "ATK +15% increased, ATK 7% more, HP sur critique +120, Vol de vie sur critique +30%, Dégâts différés +5%, HP quand touché +70, HP par coup +70, Chance de blocage +8%, Réduction des coups répétés +15%"
+    },
+    "def_b1_k": {
+      "description": "DEF +30, DEF +20% increased, DEF 5% more, Dégâts différés +6%, Chance de blocage +7%"
+    },
+    "def_b2_k": {
+      "description": "Bouclier +35% increased, Bouclier 6% more, Convertit HP max en bouclier, Le bouclier subit les dégâts sur la durée"
+    },
+    "def_b3_k": {
+      "description": "Dégâts différés +5%, riposte DEF quand touché +25%, Bouclier 6% more, récupération du bouclier +18% toutes les 10 attaques, réduction des coups répétés +25%, réduction à bas HP +20%"
+    },
+    "poi_b2_k": {
+      "description": "Esquive +60, Esquive +25% increased, Esquive 6% more, Récup. bouclier quand touché après esquives +8%"
+    },
+    "poi_b3_k": {
+      "description": "Dégâts de poison 7% more, Vol de vie poison +25%, Aucun dégât direct"
+    },
+    "pet_b1_k": {
+      "description": "HP +260, HP 5% more, Dégâts différés +5%, Effet familier +20%"
+    },
+    "pet_b3_k": {
+      "description": "HP 6% more, Régén. HP/s +3%, Dégâts différés +6%, HP par coup +110, Effet familier +40%, Taux drop familier +0.5%, Réduction à bas HP +20%"
+    },
+    "frz_b3_k": {
+      "description": "DEF 6% more, Dégâts différés +8%, Chance de gel +5%, Durée de gel +40%, Dégâts contre ennemis sous froid/gel x1.35"
+    },
+    "sustain_0_hit1": {
+      "description": "HP par coup +45"
+    },
+    "sustain_0_hit2": {
+      "description": "HP par coup +50"
+    },
+    "sustain_0_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "sustain_1_hit1": {
+      "description": "HP par coup +50"
+    },
+    "sustain_1_hit2": {
+      "description": "HP par coup +55"
+    },
+    "sustain_1_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "sustain_2_hit1": {
+      "description": "HP par coup +45"
+    },
+    "sustain_2_hit2": {
+      "description": "HP par coup +50"
+    },
+    "sustain_2_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "sustain_3_hit1": {
+      "description": "HP par coup +50"
+    },
+    "sustain_3_hit2": {
+      "description": "HP par coup +60"
+    },
+    "sustain_3_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "sustain_4_hit1": {
+      "description": "HP par coup +45"
+    },
+    "sustain_4_hit2": {
+      "description": "HP par coup +50"
+    },
+    "sustain_4_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "sustain_5_hit1": {
+      "description": "HP par coup +45"
+    },
+    "sustain_5_hit2": {
+      "description": "HP par coup +50"
+    },
+    "sustain_5_defer1": {
+      "description": "Dégâts différés +4%"
+    },
+    "ign_b3_k": {
+      "description": "Dégâts de brûlure 15% more, Vol de vie brûlure +15%, Dégâts reçus des ennemis sous brûlure réduits +10%, Dégâts différés +5%"
     }
   },
   "ranking": {
@@ -3498,14 +3926,45 @@
     "retry": "Réessayer",
     "noData": "Aucune donnée de classement",
     "cacheInfo": "Actualisation disponible dans {{minutes}} min",
-    "season": "Season {{season}}"
+    "season": "Season {{season}}",
+    "boards": {
+      "kraken": "Kraken",
+      "demon_lord": "Seigneur démon",
+      "dimensional": "Dimensionnel",
+      "pvp": "JcJ"
+    },
+    "ongoing": "(En cours)",
+    "allClasses": "Toutes",
+    "selectClass": "Choisir une classe",
+    "boardNote": {
+      "kraken": "Classement par ordre de victoire de la saison",
+      "demon_lord": "Classement par ordre de victoire de la saison",
+      "dimensional": "Étage le plus haut du Couloir dimensionnel (égalités au même rang)",
+      "pvp": "Cote JcJ confirmée, de la plus haute à la plus basse"
+    },
+    "overallRank": "Général n° {{rank}}",
+    "yourRecords": "Vos records",
+    "topList": "Top {{top}}",
+    "updateNote": "Affiche le top {{top}}. Mise à jour toutes les 3 heures : un nouveau record peut mettre jusqu'à 3 heures à apparaître",
+    "build": {
+      "open": "Voir l'arbre passif et l'équipement",
+      "tabs": {
+        "passive": "Arbre passif",
+        "equipment": "Équipement et compétences"
+      },
+      "battleSkills": "Compétences de combat",
+      "uberTree": "Arbre Uber",
+      "loadFailed": "Impossible de charger ce build",
+      "unlockedCount": "Attribués : {{count}}"
+    },
+    "pvpUpdateNote": "Affiche les 100 premiers. Mis à jour toutes les heures : un combat peut mettre jusqu'à une heure à apparaître"
   },
   "modDescriptions": {
     "poisonChance": "Chance de poison +{{value}}%",
-    "igniteChance": "Chance d'Ignite +{{value}}%",
-    "igniteDuration": "Durée d'Ignite +{{value}}%",
-    "igniteTickSpeed": "Vitesse d'Ignite +{{value}}%",
-    "igniteDamage": "Dégâts d'Ignite +{{value}}%",
+    "igniteChance": "Chance de Brûlure +{{value}}%",
+    "igniteDuration": "Durée de Brûlure +{{value}}%",
+    "igniteTickSpeed": "Vitesse de Brûlure +{{value}}%",
+    "igniteDamage": "Dégâts de Brûlure +{{value}}%",
     "criticalChance": "Chance de Crit +{{value}}%",
     "criticalDamage": "DMG Crit +{{value}}%",
     "damageDefer": "Dégâts différés {{value}}%",
@@ -3518,24 +3977,35 @@
     "timeDefInc": "DEF +{{value}}% toutes les 5s",
     "timeHpRegen": "Régén. HP +{{value}} toutes les 5s",
     "attackSpeedMore": "Vitesse d'attaque {{value}}% more",
-    "criticalFollowUpAttack": "Attaque supplémentaire sur Critique",
-    "igniteLifesteal": "Vol de vie d'Embrasement +{{value}}%",
+    "criticalFollowUpAttack": "Poursuite sur Critique",
+    "igniteLifesteal": "Vol de vie de Brûlure +{{value}}%",
     "hpRegenToAtk": "Convertir {{value}}% Régén. HP en ATK",
     "poisonDamagePct": "Dégâts de poison +{{value}}%",
     "poisonDamageMore": "Dégâts de poison {{value}}% more",
     "poisonDamageReduction": "Dégâts reçus -{{value}}% vs Empoisonné",
     "hpOnCrit": "HP +{{value}} sur Critique",
-    "chillChance": "Chance de Gel +{{value}}%",
-    "chillEffect": "Effet de Gel +{{value}}%",
-    "chillDuration": "Durée de Gel +{{value}}%",
-    "freezeChance": "Chance de Congélation +{{value}}%",
-    "freezeDuration": "Durée de Congélation +{{value}}%",
-    "igniteResist": "Dégâts d'ignition reçus -{{value}}%",
-    "evasion": "Esquive +{{value}}%",
+    "chillChance": "Chance de Froid +{{value}}%",
+    "chillEffect": "Effet de Froid +{{value}}%",
+    "chillDuration": "Durée de Froid +{{value}}%",
+    "freezeChance": "Chance de Gel +{{value}}%",
+    "freezeDuration": "Durée de Gel +{{value}}%",
+    "igniteResist": "Dégâts de Brûlure reçus -{{value}}%",
+    "evasion": "Esquive +{{value}}",
     "evasionIncreased": "Esquive +{{value}}%",
     "evasionMore": "Esquive {{value}}% more",
     "hpOnTakenHit": "HP +{{value}} quand touché",
-    "shieldOnEvadeStreakHit": "Récupère {{value}}% du bouclier max par esquive quand touché après une série d’esquives"
+    "shieldOnEvadeStreakHit": "Récupère {{value}}% du bouclier max par esquive quand touché après une série d’esquives",
+    "blockRetaliate": "Châtiment",
+    "chillStacking": "Pergélisol",
+    "critOverflowToCritDamage": "Exécution",
+    "igniteParallel": "Annihilation",
+    "overhealToShield": "Bénédiction de l'Arbre-Monde",
+    "critAilmentDamage": "Tourment",
+    "fireIceInc": "Dualité",
+    "critSkillCooldown": "Arcanes",
+    "tempMinionBurst": "Funérailles",
+    "keystoneCompass": "Néant ({{keystone}})",
+    "directDamageLess": "Dégâts d'attaque et de compétence {{value}}% less"
   },
   "boost": {
     "dropRate": {
@@ -3572,7 +4042,7 @@
   },
   "endContentTooltip": {
     "title": "Contenu Endgame Debloque !",
-    "levelCap": "Rush Dimensionnel debloque",
+    "levelCap": "Rush dimensionnel débloqué",
     "speedUnlock": "Fonction d'avance rapide debloquee"
   },
   "uberTreeTooltip": {
@@ -3588,6 +4058,7 @@
     "title": "Boutique",
     "subtitle": "Acheter des fonctionnalités premium",
     "purchased": "Acheté",
+    "inviteActivated": "Activé par code d’invitation",
     "restore": "Restaurer les achats",
     "noProducts": "Aucun produit disponible",
     "alreadyPurchased": "Déjà acheté",
@@ -3602,6 +4073,8 @@
     "restoreSuccessMessage": "Les achats ont été restaurés avec succès",
     "restoreFailed": "Échec de la restauration",
     "restoreFailedMessage": "Échec de la restauration des achats",
+    "restoreEmpty": "Aucun achat à restaurer",
+    "restoreEmptyMessage": "Aucun achat antérieur n’a été trouvé. Vérifiez que vous êtes connecté avec l’identifiant Apple utilisé lors de l’achat.",
     "inventoryExpansion": {
       "name": "Extension d'inventaire",
       "description": "Augmente la limite d'objets de l'inventaire de {{from}} à {{to}}"
@@ -3627,8 +4100,8 @@
       "description": "Permet de créer jusqu'à 5 personnages"
     },
     "speedBoost": {
-      "name": "Boost de vitesse",
-      "description": "Débloquez les options de vitesse de combat 2x-3x"
+      "name": "Vitesse x3",
+      "description": "Débloquez la vitesse de combat x3"
     },
     "inviteCodeBanner": {
       "title": "Débloquez la vitesse 3x",
@@ -3637,7 +4110,9 @@
     },
     "premiumBundle": {
       "name": "Pack Premium",
-      "description": "Inclut l'extension d'inventaire, l'extension d'entrepôt, le filtre de palier bas, le boost permanent et les emplacements de personnages à prix réduit"
+      "description": "Inclut les 7 articles premium actuels (extension d'inventaire, d'entrepôt et de familiers, filtre de palier bas, boost permanent, emplacements de personnages, vitesse x3) à prix réduit",
+      "futureItems": "Tous les articles premium ajoutés à l’avenir sont inclus automatiquement, sans frais supplémentaires",
+      "badge": "Meilleure offre"
     }
   },
   "news": {
@@ -3691,7 +4166,11 @@
     },
     "earned": "Obtenu",
     "notEarned": "Non obtenu",
-    "newBadge": "Nouveau badge obtenu !"
+    "newBadge": "Nouveau badge obtenu !",
+    "uber_uber_demon_lord": {
+      "name": "Souverain du Démon Dimensionnel",
+      "description": "Vaincu le UberUber Seigneur Démon"
+    }
   },
   "uberTree": {
     "title": "Arbre Uber",
@@ -3707,11 +4186,508 @@
       "frostbite": "Voie du Givre"
     }
   },
+  "uberNodes": {
+    "uber_start": {
+      "name": "Origine de l'Éveil",
+      "description": ""
+    },
+    "uber_atk_1": {
+      "name": "Germe de la Destruction",
+      "description": "ATK +5% increased"
+    },
+    "uber_atk_2": {
+      "name": "Torrent de Destruction",
+      "description": "ATK +8% increased"
+    },
+    "uber_atk_3": {
+      "name": "Apogée de la Destruction",
+      "description": "ATK 10% more"
+    },
+    "uber_atk_4": {
+      "name": "Éveil du Coup Lourd",
+      "description": "Coup Lourd : Vitesse d'attaque -20%, vol de vie de 100% des dégâts infligés. Chaque attaque applique un cumul de Blessure Grave (max. 5). Chaque cumul multiplie les dégâts par 1,2. Perd 1 cumul toutes les 4 actions ennemies."
+    },
+    "uber_def_1": {
+      "name": "Fondation de l'Immortalité",
+      "description": "HP +10% increased"
+    },
+    "uber_def_2": {
+      "name": "Volonté d'Acier",
+      "description": "DEF +10% increased, Dégâts différés +8%"
+    },
+    "uber_def_3": {
+      "name": "Source de Vie",
+      "description": "Régén. HP/s +5, HP 5% more"
+    },
+    "uber_def_4": {
+      "name": "Éveil de la Garde",
+      "description": "Conversion Défensive : ajoute DEF + 20 % des HP max à l'ATK"
+    },
+    "uber_crit_1": {
+      "name": "Lame Acérée",
+      "description": "Chance de Crit +5%"
+    },
+    "uber_crit_2": {
+      "name": "Connaissance des Points Vitaux",
+      "description": "DMG Crit +15%"
+    },
+    "uber_crit_3": {
+      "name": "Œil de l'Esprit",
+      "description": "Chance de Crit +3%, Vitesse d'attaque +5%"
+    },
+    "uber_crit_4": {
+      "name": "Éveil du Double Coup",
+      "description": "Crit poursuite : un coup critique déclenche une poursuite infligeant 100% de l'ATK"
+    },
+    "uber_poison_1": {
+      "name": "Aptitude au Venin",
+      "description": "Chance de poison +5%"
+    },
+    "uber_poison_2": {
+      "name": "Crocs Corrosifs",
+      "description": "Dégâts de poison +15%"
+    },
+    "uber_poison_3": {
+      "name": "Brume Venimeuse Pénétrante",
+      "description": "Chance de poison +5%, Dégâts de poison +10%"
+    },
+    "uber_poison_4": {
+      "name": "Éveil du Venin",
+      "description": "Instinct Venimeux : chaque application de poison inflige 1,5 cumul. Les fractions s'additionnent et octroient un cumul supplémentaire à 1."
+    },
+    "uber_ignite_1": {
+      "name": "Étincelle de l'Enfer",
+      "description": "Chance de Brûlure +5%"
+    },
+    "uber_ignite_2": {
+      "name": "Flamme Brûlante",
+      "description": "Dégâts de Brûlure +15%"
+    },
+    "uber_ignite_3": {
+      "name": "Fureur Ardente",
+      "description": "Chance de Brûlure +5%, Dégâts de Brûlure +10%"
+    },
+    "uber_ignite_4": {
+      "name": "Éveil de l'Enfer",
+      "description": "Accélération Brûlante : la durée de la Brûlure est réduite de moitié, ainsi que son intervalle de dégâts."
+    },
+    "uber_ice_1": {
+      "name": "Souffle du Givre",
+      "description": "Chance de froid +5%"
+    },
+    "uber_ice_2": {
+      "name": "Air Glacial",
+      "description": "Chance de froid +3%, Chance de gel +1%"
+    },
+    "uber_ice_3": {
+      "name": "Prison de Cristal de Glace",
+      "description": "Chance de gel +1%, Effet de froid +15%"
+    },
+    "uber_ice_4": {
+      "name": "Éveil du Givre",
+      "description": "Lame de Givre : inflige 1,5× de dégâts aux ennemis sous Froid ou sous Gel"
+    }
+  },
   "forceUpdate": {
     "updateTitle": "Mise à jour requise",
     "updateMessage": "Une nouvelle version est disponible.\nVeuillez mettre à jour pour continuer.",
     "updateButton": "Mettre à jour",
     "maintenanceTitle": "Maintenance en cours",
     "maintenanceMessage": "L'application est en maintenance.\nVeuillez réessayer plus tard."
+  },
+  "engrave": {
+    "title": "Gravure",
+    "hint": "Grave un mod choisi sur un objet rare (un par objet, uniques exclus)",
+    "tag": "Gravure",
+    "apply": "Graver",
+    "applied": "Gravé !",
+    "replaceHint": "Les 4 emplacements de mods sont pleins. Choisissez un mod à remplacer.",
+    "section": {
+      "stones": "1. Choisir une gravure",
+      "items": "2. Choisir un objet",
+      "preview": "3. Aperçu"
+    },
+    "empty": {
+      "stones": "Vous n'avez aucune gravure (drop dans les donjons à partir de Terre des fins)",
+      "items": "Aucun objet rare ne peut recevoir cette gravure"
+    },
+    "error": {
+      "already": "Cet objet est déjà gravé",
+      "unique": "Impossible de graver les objets uniques",
+      "slot": "Ce mod ne va pas sur cet emplacement",
+      "generic": "Échec de la gravure",
+      "noStone": "Pas assez de gravures"
+    },
+    "mods": {
+      "hp_on_hit": "HP par coup",
+      "evasion_increased_pct": "Esquive %",
+      "hp_regen_to_atk_pct": "Régén. vers ATK",
+      "ignite_damage_pct": "Dégâts de brûlure",
+      "atk_increased_pct": "ATK augmentée",
+      "critical_damage": "Dégâts critiques",
+      "hp_bonus": "HP max",
+      "def_increased_pct": "DEF augmentée",
+      "attack_speed_pct": "Vitesse d'attaque",
+      "hp_regen": "Régén. HP",
+      "damage_reduction_pct": "Réduction de dégâts",
+      "evasion": "Esquive"
+    }
+  },
+  "battleSkills": {
+    "warrior_cleave": {
+      "name": "Fauchage"
+    },
+    "warrior_warcry": {
+      "name": "Cri de guerre"
+    },
+    "warrior_iron_wall": {
+      "name": "Mur de fer"
+    },
+    "elementalist_fireball": {
+      "name": "Boule de feu"
+    },
+    "elementalist_scorch": {
+      "name": "Embrasement"
+    },
+    "elementalist_mana_surge": {
+      "name": "Flux de mana"
+    },
+    "ranger_poison_rain": {
+      "name": "Pluie de flèches empoisonnées"
+    },
+    "ranger_snipe": {
+      "name": "Tir de précision"
+    },
+    "ranger_smoke": {
+      "name": "Écran de fumée"
+    },
+    "frostmage_ice_lance": {
+      "name": "Lance de glace"
+    },
+    "frostmage_ice_cage": {
+      "name": "Cage de glace"
+    },
+    "frostmage_ice_armor": {
+      "name": "Armure de glace"
+    },
+    "tamer_beast_blessing": {
+      "name": "Bénédiction bestiale"
+    },
+    "tamer_wild_roar": {
+      "name": "Rugissement sauvage"
+    },
+    "tamer_healing_touch": {
+      "name": "Toucher guérisseur"
+    },
+    "necromancer_raise_bones": {
+      "name": "Levée des os"
+    },
+    "necromancer_frenzy": {
+      "name": "Frénésie des morts"
+    },
+    "necromancer_bone_explosion": {
+      "name": "Explosion d'os"
+    },
+    "necromancer_life_drain": {
+      "name": "Drain de vie"
+    },
+    "berserker_rampage": {
+      "name": "Déchaînement"
+    },
+    "paladin_holy_shield": {
+      "name": "Bouclier sacré"
+    },
+    "pyromancer_inferno": {
+      "name": "Inferno"
+    },
+    "archmage_meteor": {
+      "name": "Météore"
+    },
+    "assassin_assassinate": {
+      "name": "Assassinat"
+    },
+    "venomancer_toxic_mist": {
+      "name": "Brume toxique"
+    },
+    "cryomancer_absolute_zero": {
+      "name": "Zéro absolu"
+    },
+    "frost_warden_glacier_wall": {
+      "name": "Mur glaciaire"
+    },
+    "beastmaster_pack_hunt": {
+      "name": "Chasse en meute"
+    },
+    "druid_rejuvenation": {
+      "name": "Régénération"
+    },
+    "bone_lord_legion": {
+      "name": "Légion d'os"
+    },
+    "lich_death_curse": {
+      "name": "Malédiction mortelle"
+    }
+  },
+  "battleSkillEffect": {
+    "damage": "Inflige ATK×{{mult}} dégâts",
+    "damageHits": "{{hits}} coups de ATK×{{mult}}",
+    "damagePerMinion": "ATK×{{mult}} dégâts par squelette temporaire (ils disparaissent)",
+    "forceAilment": "Applique toujours {{ailment}}",
+    "guaranteedCrit": "Toujours critique",
+    "lifesteal": "Soigne {{value}} % des dégâts infligés",
+    "buff": "{{stat}} pendant {{turns}} tours",
+    "heal": "Soigne {{value}} % des HP max",
+    "shield": "Bouclier de {{value}} % des HP max",
+    "summon": "Invoque {{count}} squelettes pendant {{turns}} tours",
+    "cleanse": "Retire vos Poison, Froid et Gel",
+    "reduceCooldowns": "Les autres compétences de combat se déclenchent {{turns}} tours plus tôt",
+    "timing": "Se déclenche au tour {{first}}, puis tous les {{cooldown}} tours",
+    "timingFree": "Se déclenche au tour {{first}}, puis tous les {{cooldown}} tours (ne consomme pas votre action)",
+    "unlock": "Appris au niv. {{level}}",
+    "stat": {
+      "atkPct": "ATK +{{value}} %",
+      "attackSpeedPct": "Vitesse d'attaque +{{value}} %",
+      "minionAttackSpeedPct": "Vitesse d'attaque des squelettes +{{value}} %",
+      "evasion": "Esquive +{{value}}",
+      "enemyDamageTakenPct": "Dégâts subis par l'ennemi +{{value}} %"
+    },
+    "ailment": {
+      "poison": "Poison",
+      "ignite": "Brûlure",
+      "chill": "Froid",
+      "freeze": "Gel"
+    }
+  },
+  "battleSkillScreen": {
+    "title": "Compétences de combat",
+    "help": "Se déclenchent automatiquement tous les quelques tours en combat. Ce tour-là, la compétence remplace l'attaque normale. Si plusieurs sont prêtes, l'emplacement du haut est prioritaire.",
+    "slot": "Emplacement {{n}}",
+    "empty": "Vide",
+    "remove": "Retirer",
+    "locked": "Non apprise",
+    "turnsLeft": "Dans {{turns}} tours",
+    "ready": "Tour suivant",
+    "selectSlotHint": "Choisissez un emplacement, puis touchez une compétence ci-dessous"
+  },
+  "passiveEffectText": {
+    "low_hp_damage_more_pct": "Plus de dégâts quand vos HP baissent (jusqu'à {{value}} % more)",
+    "critical_chance": "Chance de critique +{{value}} %",
+    "critical_damage": "Dégâts critiques +{{value}} %",
+    "attack_speed_pct": "Vitesse d'attaque +{{value}} %",
+    "lifestealPct": "Vol de vie : {{value}} % des dégâts",
+    "block_chance": "Chance de blocage +{{value}} %",
+    "hp_on_taken_hit": "Récupère {{value}} HP en étant touché",
+    "retaliate_def_pct": "Riposte de {{value}} % de la DEF en étant touché",
+    "hp_increased_pct": "HP max +{{value}} %",
+    "def_increased_pct": "DEF +{{value}} %",
+    "atk_increased_pct": "ATK +{{value}} %",
+    "ignite_chance": "Chance de brûlure +{{value}} %",
+    "ignite_damage_pct": "Dégâts de brûlure +{{value}} %",
+    "ignite_spread": "La brûlure se propage à l'ennemi suivant",
+    "ignite_duration_pct": "Durée de brûlure +{{value}} %",
+    "ignite_damage_more_pct": "Dégâts de brûlure {{value}} % more",
+    "skill_damage_pct": "Dégâts des compétences de combat +{{value}} %",
+    "skill_cooldown_reduction": "Intervalle des compétences -{{value}} tour(s)",
+    "critical_lifesteal_pct": "Vol de vie de {{value}} % sur critique",
+    "hp_on_crit": "Récupère {{value}} HP sur critique",
+    "poison_duration": "Durée du poison +{{value}} tour(s)",
+    "poison_damage_pct": "Dégâts de poison +{{value}} %",
+    "poison_lifesteal": "Vol de vie de {{value}} % du poison",
+    "poison_chance": "Chance de poison +{{value}} %",
+    "poison_damage_more_pct": "Dégâts de poison {{value}} % more",
+    "chill_freeze_damage_mult": "Dégâts contre ennemis sous froid/gel x{{value}}",
+    "chill_effect_pct": "Effet de froid +{{value}} %",
+    "freeze_chance": "Chance de gel +{{value}} %",
+    "freeze_duration_pct": "Durée de gel +{{value}} %",
+    "shield": "Bouclier +{{value}}",
+    "shield_recharge_pct": "Le bouclier se recharge de {{value}} %/s",
+    "shield_recharge_delay_ms": "Recharge {{seconds}} s après un coup",
+    "chill_resist_pct": "Résistance au froid +{{value}} %",
+    "freeze_resist_pct": "Résistance au gel +{{value}} %",
+    "shield_increased_pct": "Bouclier +{{value}} %",
+    "pet_effect_pct": "Effet de familier +{{value}} %",
+    "pet_drop_rate_pct": "Taux d'obtention de familier +{{value}} %",
+    "hp_regen_pct": "Régénère {{value}} % des HP max/s",
+    "hp_on_hit": "Récupère {{value}} HP par coup",
+    "damage_defer_pct": "Diffère {{value}} % des dégâts subis",
+    "minion_count": "Squelettes {{signed}}",
+    "minion_attack_speed_pct": "Vitesse d'attaque des squelettes +{{value}} %",
+    "minion_damage_pct": "Dégâts des squelettes +{{value}} %",
+    "minion_damage_more_pct": "Dégâts des squelettes {{value}} % more",
+    "enemy_damage_taken_pct": "Les ennemis subissent +{{value}} % de dégâts (malédiction)",
+    "pet_attacks": "Votre familier attaque aussi (ATK à 60 % de la vôtre)"
+  },
+  "advancedClasses": {
+    "berserker": {
+      "name": "Berserker",
+      "tagline": "Un guerrier téméraire, plus fort quand ses HP baissent"
+    },
+    "paladin": {
+      "name": "Paladin",
+      "tagline": "Un chevalier sacré qui tient bon par le blocage et la riposte"
+    },
+    "pyromancer": {
+      "name": "Pyromancien",
+      "tagline": "Un maître des flammes qui propage la brûlure"
+    },
+    "archmage": {
+      "name": "Archimage",
+      "tagline": "Un grand mage maître des compétences de combat"
+    },
+    "assassin": {
+      "name": "Assassin",
+      "tagline": "Un tueur qui vise les coups critiques"
+    },
+    "venomancer": {
+      "name": "Vénomancien",
+      "tagline": "Un empoisonneur qui cumule le poison"
+    },
+    "cryomancer": {
+      "name": "Cryomancien",
+      "tagline": "Un mage de glace qui brise les ennemis sous Gel"
+    },
+    "frost_warden": {
+      "name": "Gardien du givre",
+      "tagline": "Un gardien protégé par un bouclier de glace"
+    },
+    "beastmaster": {
+      "name": "Maître des bêtes",
+      "tagline": "Un dompteur qui combat aux côtés de son familier"
+    },
+    "druid": {
+      "name": "Druide",
+      "tagline": "Un gardien de la nature que la régénération maintient debout"
+    },
+    "bone_lord": {
+      "name": "Seigneur des os",
+      "tagline": "Un général nécromant à la tête d'une armée d'os"
+    },
+    "lich": {
+      "name": "Liche",
+      "tagline": "Un roi mort-vivant qui affaiblit ses ennemis par des malédictions et laisse ses serviteurs les achever"
+    }
+  },
+  "advancedClassScreen": {
+    "title": "Classe avancée",
+    "help": "Au niv. {{level}}, choisissez l'une des deux classes avancées. Ce choix est définitif.",
+    "passives": "Passifs",
+    "skill": "Compétence de combat exclusive",
+    "choose": "Devenir {{name}}",
+    "confirmTitle": "Devenir {{name}} ?",
+    "confirmMessage": "Ce choix est définitif.",
+    "confirm": "Confirmer",
+    "unlockAt": "Niv. {{level}}",
+    "done": "Vous êtes maintenant {{name}} !",
+    "locked": "Disponible au niv. {{level}}",
+    "ceremonyTitle": "CLASSE AVANCÉE !",
+    "ceremonyClose": "Touchez pour fermer"
+  },
+  "modDetails": {
+    "blockRetaliate": "En bloquant, riposte avec {{value}}% des dégâts avant réduction du coup bloqué (réduits par la DEF ennemie)",
+    "chillStacking": "Appliquer le Froid à un ennemi déjà sous Froid ajoute un cumul (max {{max}}). Par cumul : +{{slow}}% de ralentissement et {{value}}% more de dégâts contre les ennemis sous Froid ou sous Gel. Les cumuls disparaissent à la fin du Froid",
+    "critOverflowToCritDamage": "+{{value}}% de dégâts critiques par 1% de chance critique au-delà de 100% (jusqu'à {{cap}}% d'excédent)",
+    "igniteParallel": "Les Brûlures ne s'écrasent plus ; jusqu'à {{value}} cumuls brûlent en même temps (-{{reduce}}% de dégâts de Brûlure par cumul)",
+    "overhealToShield": "Les soins au-delà des HP max deviennent du Bouclier (plafond : {{value}}% des HP max, ou votre Bouclier max s'il est plus élevé)",
+    "critAilmentDamage": "Le Poison et la Brûlure infligés par un coup critique reçoivent un multiplicateur égal à {{value}}% de vos dégâts critiques bonus (multiplicateur critique de base exclu)",
+    "fireIceInc": "La Brûlure infligée à un ennemi sous Froid ou sous Gel inflige +{{value}}% de dégâts. Le Froid infligé à un ennemi sous Brûlure a +{{value}}% d'effet",
+    "critSkillCooldown": "Quand votre attaque est critique, {{value}}% de chances d'avancer d'1 tour la prochaine activation de vos compétences de combat (une fois par tour ; pas avec les attaques des invocations ou des familiers)",
+    "tempMinionBurst": "Quand une invocation temporaire disparaît, elle explose pour {{value}}% de votre ATK",
+    "keystoneCompass": "Vous pouvez prendre le passif « {{keystone}} » et les nœuds à {{radius}} cases autour sans lien avec votre départ. Les nœuds non reliés sont remboursés si vous le retirez",
+    "kingSlam": "Toutes les 5 attaques, une poursuite à ATK×3",
+    "royalRoar": "Toutes les 3 attaques, retire le Poison et le Froid sur vous",
+    "followUpAttack": "Chaque attaque déclenche une poursuite à {{value}}% de l'ATK (indépendamment des critiques)",
+    "directDamageLess": "Dégâts infligés directement par les attaques normales, les poursuites et les compétences de combat : {{value}}% less. Ne s'applique pas au Poison, à la Brûlure, aux ripostes ni aux attaques des invocations et des familiers"
+  },
+  "pvp": {
+    "title": "JcJ",
+    "ratingLabel": "Cote",
+    "record": "{{wins}}V {{losses}}D {{draws}}N",
+    "skip": "Passer",
+    "ranking": "Classement JcJ",
+    "resume": "Voir le combat précédent",
+    "provisionalNote": "Votre cote est provisoire. Elle est confirmée par une vérification horaire, puis apparaît dans le classement",
+    "error": {
+      "updateRequired": "Veuillez mettre l'application à jour",
+      "invalidBuild": "Ce build a été jugé invalide pour le JcJ. Changer d'équipement ou de passifs le fera vérifier à nouveau",
+      "dailyLimit": "Plus de combats aujourd'hui. Revenez demain",
+      "noOpponent": "Aucun adversaire disponible pour le moment. Réessayez plus tard",
+      "rateLimited": "Réessayez plus tard",
+      "network": "Connexion impossible. Vérifiez votre réseau",
+      "generic": "Une erreur est survenue"
+    },
+    "season": "Saison {{season}}",
+    "provisional": "Provisoire",
+    "confirmedShort": "Confirmée {{rating}}",
+    "rank": "Rang {{rank}}",
+    "streak": "Série de {{count}}",
+    "todayLabel": "Combats du jour",
+    "resetAt": "Recharge à {{time}}",
+    "findOpponent": "Trouver un adversaire",
+    "findOpponentSub": "Combat automatique contre un joueur de cote proche",
+    "searching": "Recherche…",
+    "noTickets": "Plus de combats aujourd'hui",
+    "recent": "Combats récents",
+    "tapToReplay": "Touchez pour revoir",
+    "recentSub": "{{className}} Niv.{{level}} · {{seconds}}s",
+    "short": {
+      "win": "V",
+      "lose": "D",
+      "draw": "N"
+    },
+    "rules": {
+      "title": "Règles JcJ",
+      "win": "Le premier à faire tomber les HP adverses à 0 gagne",
+      "suddenDeath": "Après {{start}}s, mort subite : les dégâts des deux camps augmentent de {{pct}} % par seconde",
+      "timeout": "Si personne ne tombe en {{limit}}s, le camp avec le plus de % de HP restants gagne",
+      "draw": "Si les deux tombent en même temps, c'est un match nul"
+    },
+    "suddenDeath": "Mort subite  Dégâts +{{pct}} %",
+    "replay": "Revoir",
+    "replayDelta": "Variation de cote",
+    "log": {
+      "attack": "{{name}} attaque ! {{target}} subit {{damage}} dégâts !",
+      "critical": "Coup Crit de {{name}} ! {{target}} subit {{damage}} dégâts !",
+      "minionAttack": "Le squelette de {{name}} attaque ! {{target}} subit {{damage}} dégâts !",
+      "minionCritical": "Coup Crit du squelette de {{name}} ! {{target}} subit {{damage}} dégâts !",
+      "minionBurst": "Le squelette de {{name}} explose ! {{target}} subit {{damage}} dégâts !",
+      "petAttack": "{{pet}} attaque ! {{target}} subit {{damage}} dégâts !",
+      "petCritical": "Coup Crit de {{pet}} ! {{target}} subit {{damage}} dégâts !",
+      "skillHit": "[{{skill}}] {{target}} subit {{damage}} dégâts !",
+      "evaded": "{{target}} esquive l'attaque de {{name}} !",
+      "blocked": "{{target}} bloque l'attaque de {{name}} !",
+      "skillCast": "{{name}} utilise [{{skill}}] !",
+      "poison": "{{target}} est empoisonné !",
+      "ignite": "{{target}} subit une Brûlure !",
+      "chill": "{{target}} est sous Froid !",
+      "freeze": "{{target}} est sous Gel !",
+      "suddenDeath": "Mort subite ! Les dégâts des deux camps ne cessent d'augmenter",
+      "defeated": "{{name}} est tombé !",
+      "timeout": "Temps écoulé ! Décidé au % de HP restants"
+    },
+    "resultLine": {
+      "win": "Vous avez battu {{name}} ! ({{seconds}}s)",
+      "lose": "Défaite contre {{name}} ({{seconds}}s)",
+      "draw": "Vous et {{name}} tombez ensemble ({{seconds}}s)",
+      "timeout": "Temps écoulé — décidé au % de HP restants"
+    },
+    "stats": {
+      "dealt": "Dégâts infligés",
+      "taken": "Dégâts subis",
+      "maxHit": "Plus gros coup",
+      "skills": "Compétences",
+      "skillsValue": "{{count}}"
+    },
+    "streakWin": "{{count}} victoires d'affilée !",
+    "lossHint": "Adversaire : {{className}} · Altérations subies : {{ailments}}",
+    "lossHintPlain": "Adversaire : {{className}}",
+    "ailment": {
+      "poison": "Poison",
+      "ignite": "Brûlure",
+      "chill": "Froid",
+      "freeze": "Gel"
+    },
+    "oneMore": "Encore un",
+    "oneMoreSub": "Reste {{remaining}} / {{limit}}",
+    "toLobby": "Salon"
   }
 }

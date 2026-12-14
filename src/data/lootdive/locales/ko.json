@@ -17,7 +17,8 @@
     "none": "없음",
     "unequipped": "비어 있음",
     "items": "아이템",
-    "ticket": "티켓"
+    "ticket": "티켓",
+    "all": "전체"
   },
   "characterSelect": {
     "title": "LootDive",
@@ -28,7 +29,8 @@
     "slotLimitTitle": "슬롯 제한",
     "slotLimitMessage": "캐릭터 슬롯이 가득 찼습니다 ({{current}}/{{max}})",
     "deleteConfirmTitle": "캐릭터 삭제",
-    "deleteConfirmMessage": "\"{{name}}\"을(를) 삭제하시겠습니까?\n이 작업은 되돌릴 수 없습니다."
+    "deleteConfirmMessage": "\"{{name}}\"을(를) 삭제하시겠습니까?\n이 작업은 되돌릴 수 없습니다.",
+    "continueAs": "{{name}}(으)로 계속하기"
   },
   "characterCreate": {
     "nameLabel": "캐릭터 이름",
@@ -39,17 +41,19 @@
       "elementalist": "정령술사",
       "ranger": "레인저",
       "frostmage": "프로스트 메이지",
-      "tamer": "테이머"
+      "tamer": "테이머",
+      "necromancer": "네크로맨서"
     },
     "classAbility": "클래스 능력",
     "ability": {
-      "igniteChance": "점화 확률 {{value}}%",
+      "igniteChance": "발화 확률 {{value}}%",
       "criticalChance": "치명타 확률 {{value}}%",
       "attackSpeedPct": "공격 속도 +{{value}}%",
       "poisonChance": "독 확률 {{value}}%",
-      "chillChance": "냉각 확률 {{value}}%",
+      "chillChance": "칠 확률 {{value}}%",
       "petDropRatePct": "펫 획득률 +{{value}}%",
-      "petEffectMultiplier": "펫 효과 ×{{value}}"
+      "petEffectMultiplier": "펫 효과 ×{{value}}",
+      "minionCount": "스켈레톤 {{value}}체가 공격 (본인은 공격하지 않음)"
     },
     "initialStats": "초기 스탯"
   },
@@ -63,9 +67,18 @@
       "encyclopedia": "도감",
       "shop": "상점",
       "uberTree": "Uber",
-      "pets": "펫"
+      "pets": "펫",
+      "craft": "각인",
+      "battleSkills": "전투 스킬",
+      "advancedClass": "전직",
+      "passive": "패시브",
+      "more": "더보기",
+      "battleSkillsCard": "전투 스킬"
     },
-    "renameCharacter": "캐릭터 이름 변경"
+    "renameCharacter": "캐릭터 이름 변경",
+    "changeCharacter": "캐릭터 변경",
+    "adventureStart": "모험 떠나기",
+    "pvpLeft": "남은 {{count}}회"
   },
   "pets": {
     "pet_slime": {
@@ -90,7 +103,7 @@
     },
     "pet_ice_witch": {
       "name": "Tiny Witch",
-      "buff": "동결 확률 +5%"
+      "buff": "빙결 확률 +5%"
     },
     "pet_goblin_king": {
       "name": "Petit King",
@@ -103,12 +116,12 @@
     "attackSpeedPct": "공격 속도 +{{value}}%",
     "poisonChance": "독 확률 +{{value}}%",
     "igniteChance": "발화 확률 +{{value}}%",
-    "freezeChance": "동결 확률 +{{value}}%",
+    "freezeChance": "빙결 확률 +{{value}}%",
     "hpRegen": "초당 HP 회복 +{{value}}",
     "maxHp": "최대 HP +{{value}}",
-    "freezeChanceCapPct": "동결 확률 상한 +{{value}}%",
+    "freezeChanceCapPct": "빙결 확률 상한 +{{value}}%",
     "critChancePct": "치명타 확률 +{{value}}%",
-    "lifestealPct": "생명력 흡수 +{{value}}%",
+    "lifestealPct": "흡수 +{{value}}%",
     "separator": ", ",
     "multiplierSuffix": " (×{{value}})"
   },
@@ -142,7 +155,15 @@
     "selectStartFloor": "시작 층 선택",
     "startFloorLabel": "시작 층 {{floor}}",
     "startButton": "시작",
-    "cancelButton": "취소"
+    "cancelButton": "취소",
+    "lastCleared": "최근 클리어",
+    "best": "최고 {{floor}}F",
+    "tabNormal": "일반",
+    "tabRush": "차원 돌파",
+    "tabUber": "보스",
+    "tabCorridor": "회랑",
+    "shortTitle": "던전",
+    "lockedUber": "차원 돌파의 보스를 쓰러뜨리면 해금"
   },
   "encyclopedia": {
     "title": "도감",
@@ -212,7 +233,10 @@
     "totalItems": "총 아이템 ({{count}}개)",
     "noItems": "아이템 없음",
     "pets": "획득한 펫",
-    "returnButton": "홈으로 돌아가기"
+    "returnButton": "홈으로 돌아가기",
+    "again": "한 번 더",
+    "toHome": "홈으로",
+    "viewItems": "아이템 보기"
   },
   "inventory": {
     "title": "인벤토리",
@@ -265,6 +289,14 @@
       "spanish": "Español",
       "french": "Français",
       "german": "Deutsch",
+      "chineseTraditional": "繁體中文",
+      "portuguese": "Português (Brasil)",
+      "russian": "Русский",
+      "indonesian": "Bahasa Indonesia",
+      "thai": "ไทย",
+      "vietnamese": "Tiếng Việt",
+      "italian": "Italiano",
+      "turkish": "Türkçe",
       "current": "현재: {{language}}"
     },
     "sound": {
@@ -345,18 +377,18 @@
   "status": {
     "title": "스탯",
     "tapForDetails": "자세한 정보를 보려면 탭하세요",
-    "critRate": "Crit 확률",
-    "critDamage": "Crit DMG",
+    "critRate": "치명타 확률",
+    "critDamage": "치명타 피해",
     "poisonChance": "독",
-    "poisonDamage": "독 데미지",
+    "poisonDamage": "독 피해",
     "poisonDamageMore": "독 More",
-    "poisonMaxStacks": "독 중첩",
+    "poisonDuration": "독 지속",
     "poisonDamageReduction": "독 피해 감소",
-    "poisonLifesteal": "독 흡혈",
-    "noDirectDamage": "직접 데미지 없음",
+    "poisonLifesteal": "독 흡수",
+    "noDirectDamage": "직접 피해 없음",
     "hpRegen": "HP 재생",
     "hpOnHit": "적중 시 HP",
-    "hpOnCrit": "Crit 시 HP",
+    "hpOnCrit": "치명타 시 HP",
     "hpOnTakenHit": "피격 HP",
     "maxShield": "최대 실드",
     "shieldBase": "실드",
@@ -379,24 +411,28 @@
     "damageDefer": "피해 지연",
     "damageReduction": "피해 감소",
     "attackSpeed": "공격 속도",
-    "attackSpeedMore": "AS More",
-    "finalAttackSpeed": "최종 AS",
-    "igniteChance": "점화 확률",
-    "igniteDamage": "점화 데미지",
-    "igniteDamageMore": "점화 More",
-    "igniteDuration": "점화 지속",
-    "igniteTickSpeed": "점화 속도",
-    "igniteLifesteal": "점화 흡혈",
-    "chillChance": "냉각 확률",
-    "chillEffect": "냉각 효과",
+    "attackSpeedMore": "공격 속도 More",
+    "finalAttackSpeed": "최종 공격 속도",
+    "igniteChance": "발화 확률",
+    "igniteDamage": "발화 피해",
+    "igniteDamageMore": "발화 More",
+    "igniteDuration": "발화 지속",
+    "igniteTickSpeed": "발화 속도",
+    "igniteLifesteal": "발화 흡수",
+    "chillChance": "칠 확률",
+    "chillEffect": "칠 효과",
     "freezeChance": "빙결 확률",
-    "chillDuration": "냉각 지속",
+    "chillDuration": "칠 지속",
     "freezeDuration": "빙결 지속",
     "perSecond": "/초",
     "on": "켜짐",
     "off": "꺼짐",
     "max": "MAX",
-    "evasion": "회피"
+    "evasion": "회피",
+    "minionCount": "소환 수",
+    "minionAtk": "소환 ATK",
+    "minionAttackSpeed": "소환 공격 속도",
+    "petAtk": "펫 ATK"
   },
   "equipment": {
     "title": "장비",
@@ -418,50 +454,50 @@
     "hp_regen": "재생",
     "hp_regen_pct": "HP 재생",
     "poison_chance": "독",
-    "critical_chance": "Crit",
-    "critical_damage": "Crit DMG",
+    "critical_chance": "치명타",
+    "critical_damage": "치명타 피해",
     "atk_increased_pct": "ATK",
     "def_increased_pct": "DEF",
     "hp_increased_pct": "HP",
     "hp_bonus": "HP",
     "hp_on_hit": "적중 시 HP",
-    "damage_defer_pct": "지연",
+    "damage_defer_pct": "피해 지연",
     "damage_reduction_pct": "피해 감소",
-    "attack_speed_pct": "속도",
-    "lifesteal": "흡혈",
+    "attack_speed_pct": "공격 속도",
+    "lifesteal": "흡수",
     "atk_more_pct": "ATK more",
     "def_more_pct": "DEF more",
     "hp_more_pct": "HP more",
-    "everyTurnHpRegen": "턴당 HP +{{value}}",
-    "everyTurnHpRegenPct": "턴당 HP +{{value}}%",
-    "ignite_chance": "점화",
-    "ignite_duration_pct": "점화 지속",
-    "ignite_tick_speed_pct": "점화 속도",
-    "ignite_damage_pct": "점화 DMG",
+    "everyTurnHpRegen": "초당 HP +{{value}}",
+    "everyTurnHpRegenPct": "초당 HP +{{value}}%",
+    "ignite_chance": "발화",
+    "ignite_duration_pct": "발화 지속",
+    "ignite_tick_speed_pct": "발화 속도",
+    "ignite_damage_pct": "발화 피해",
     "hp_regen_to_atk_pct": "회복 전환",
     "time_atk_inc_pct": "ATK/5초",
     "time_def_inc_pct": "DEF/5초",
     "time_hp_regen": "회복/5초",
-    "attack_speed_more_pct": "속도 more",
+    "attack_speed_more_pct": "공격 속도 more",
     "poison_damage_pct": "독 피해",
     "poison_damage_more_pct": "독 피해more",
-    "poison_damage_reduction": "중독 피감",
-    "critical_follow_up_attack": "크리 추격",
+    "poison_damage_reduction": "독 피해 감소",
+    "critical_follow_up_attack": "치명타 추격",
     "follow_up_attack_pct": "쌍격의 칼날",
     "king_slam": "킹 슬램",
     "royal_roar": "왕의 포효",
     "atk_inc_pct": "ATK 증가",
-    "hp_on_crit": "크리 회복",
+    "hp_on_crit": "치명타 시 HP",
     "warlord_enrage": "전쟁군주",
-    "chill_chance": "냉각",
-    "chill_effect_pct": "냉각 효과",
-    "chill_duration_pct": "냉각 시간",
+    "chill_chance": "칠",
+    "chill_effect_pct": "칠 효과",
+    "chill_duration_pct": "칠 시간",
     "freeze_chance": "빙결",
     "freeze_duration_pct": "빙결 시간",
     "ignite_resist_pct": "발화 저항",
     "evasion_increased_pct": "회피",
     "evasion_more_pct": "회피 more",
-    "evasion": "EVA",
+    "evasion": "회피",
     "hp_on_taken_hit": "피격 시 HP",
     "ignite_lifesteal": "발화 흡수",
     "shield_on_evade_streak_hit_pct": "회피 실드",
@@ -470,22 +506,22 @@
     "hp": "HP",
     "auto_cleanse_interval_ms": "자동 정화",
     "block_chance": "블록",
-    "chill_freeze_damage_mult": "냉각/빙결 피해",
-    "chill_resist_pct": "냉각 저항",
-    "critical_lifesteal_pct": "치명 흡수",
+    "chill_freeze_damage_mult": "칠/빙결 피해",
+    "chill_resist_pct": "칠 저항",
+    "critical_lifesteal_pct": "치명타 흡수",
     "freeze_resist_pct": "빙결 저항",
     "hp_to_shield": "HP→실드",
     "ignite_damage_more_pct": "발화 more",
-    "ignite_damage_reduction": "발화 피해감소",
+    "ignite_damage_reduction": "발화 피해 감소",
     "ignite_spread": "발화 전이",
     "ignite_stacking_damage": "발화 중첩",
-    "lifestealPct": "생명력 흡수",
-    "low_hp_damage_reduction_pct": "저HP 피해감소",
+    "lifestealPct": "흡수",
+    "low_hp_damage_reduction_pct": "저HP 피해 감소",
     "no_direct_damage": "직접 피해 없음",
     "pet_drop_rate_pct": "펫 드롭",
     "pet_effect_pct": "펫 효과",
     "poison_lifesteal": "독 흡수",
-    "poison_max_stacks": "독 중첩",
+    "poison_duration": "독 지속",
     "poison_resist_pct": "독 저항",
     "repeat_hit_damage_reduction_pct": "연속 피격 감소",
     "retaliate_def_pct": "DEF 반격",
@@ -495,7 +531,18 @@
     "shield_more_pct": "실드 more",
     "shield_on_10_attacks_pct": "10회 실드",
     "shield_recharge_delay_ms": "실드 지연",
-    "shield_recharge_pct": "실드 재충전"
+    "shield_recharge_pct": "실드 재충전",
+    "block_retaliate_pct": "보복",
+    "chill_stacking": "영구동토",
+    "crit_overflow_to_crit_damage": "처형",
+    "ignite_parallel": "소멸",
+    "overheal_to_shield": "세계수의 가호",
+    "crit_ailment_damage_pct": "고통",
+    "fire_ice_inc_pct": "상극",
+    "crit_skill_cooldown_pct": "비술",
+    "temp_minion_burst_pct": "장송",
+    "keystone_compass": "공허",
+    "direct_damage_less_pct": "직접 피해 less"
   },
   "dungeon": {
     "floors": "{{count}}층",
@@ -610,7 +657,7 @@
     },
     "uber_uber_goblin_king": {
       "name": "UberUber 고블린 킹",
-      "description": "궁극적으로 각성한 고블린 킹."
+      "description": "궁극적으로 각성한 고블린 킹. 모든 Uber 보스를 쓰러뜨린 자만이 도전할 수 있다."
     },
     "uber_uber_bandit_leader": {
       "name": "UberUber 산적 두목",
@@ -639,6 +686,10 @@
     "uber_true_final_boss": {
       "name": "Uber 진정한 최종 보스",
       "description": "진정한 종말을 가져오는 존재."
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 마왕",
+      "description": "모든 Uber 및 UberUber 보스를 물리친 자 앞에만 나타나는, 차원을 초월한 마왕. 엄청난 재생력을 지녀 어설픈 화력으로는 상처 하나 낼 수 없다."
     }
   },
   "items": {
@@ -1430,6 +1481,39 @@
     },
     "final_land_evasion_accessory": {
       "name": "종언의 부적"
+    },
+    "uber_uber_demon_sigil": {
+      "name": "UberUber 업염의 마인"
+    },
+    "retaliation_bulwark": {
+      "name": "보복의 대방패"
+    },
+    "frost_sigil": {
+      "name": "서리의 각인"
+    },
+    "execution_blade": {
+      "name": "처형의 칼날"
+    },
+    "annihilation_staff": {
+      "name": "소멸의 지팡이"
+    },
+    "world_tree_branch": {
+      "name": "세계수의 가지"
+    },
+    "torment_fang": {
+      "name": "고통의 송곳니"
+    },
+    "duality_gauntlet": {
+      "name": "이원의 건틀릿"
+    },
+    "arcane_step": {
+      "name": "비전의 발걸음"
+    },
+    "funeral_shroud": {
+      "name": "장송의 수의"
+    },
+    "void_compass": {
+      "name": "공허의 나침반"
     }
   },
   "monsters": {
@@ -1735,6 +1819,12 @@
     },
     "uber_true_final_boss": {
       "name": "Uber 진정한 최종 보스"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 마왕"
+    },
+    "kelpy": {
+      "name": "켈피"
     }
   },
   "skills": {
@@ -1769,8 +1859,8 @@
     "goblin_king": {
       "name": "고블린의 포효",
       "shield": "군단 방패",
-      "shieldDesc": "2턴 동안 피해 감소 20%, Crit 및 독 확률 -50%",
-      "shieldDescUberUber": "피해 감소 20%, Crit 및 독 확률 -50% (전투 시작 시부터 영구)",
+      "shieldDesc": "2턴 동안 피해 감소 20%, 치명타 및 독 확률 -50%",
+      "shieldDescUberUber": "피해 감소 20%, 치명타 및 독 확률 -50% (전투 시작 시부터 영구)",
       "warlord": "무리의 대장",
       "warlordDesc": "공격 속도 +30%, 적중 시 HP 500 회복 (HP 50% 이하에서 발동)",
       "warlordDescUberUber": "공격 속도 +30%, 적중 시 HP 500 회복 (전투 시작 시부터 영구)",
@@ -1812,9 +1902,9 @@
       "abyssalEbb": "심연의 썰물",
       "abyssalEbbDesc": "2턴 동안 공격 속도 -15%",
       "tentacleFlurry": "촉수 난타",
-      "tentacleFlurryDesc": "10번째 공격마다 10연격으로 변합니다",
+      "tentacleFlurryDesc": "10번째 공격마다 추가로 9회 연격 (총 10연격, 추격 1회당 일반 공격의 1/3 피해)",
       "frostAura": "심연의 냉기 오라",
-      "frostAuraDesc": "공격 시 플레이어에게 냉각과 빙결을 부여합니다",
+      "frostAuraDesc": "공격 시 10% 확률로 빙결, 20% 확률로 칠을 플레이어에게 부여합니다",
       "freezeResist": "심연의 갑옷",
       "freezeResistDesc": "빙결 시도를 70% 확률로 저항합니다",
       "igniteResist": "젖은 불씨",
@@ -1827,7 +1917,9 @@
       "blackFlame": "흑염의 표식",
       "blackFlameDesc": "영구적으로 피해 감소 +10% (HP 50% 이하에서 발동)",
       "crown": "파멸의 왕관",
-      "crownDesc": "적중 시 HP 회복 활성화 (HP 50% 이하에서 발동)"
+      "crownDesc": "적중 시 HP 회복 활성화 (HP 50% 이하에서 발동)",
+      "infernalWrath": "멸망의 시각",
+      "infernalWrathDesc": "일정 시간이 지나면 마왕의 공격이 시간이 갈수록 끝없이 격화된다. 빠르게 쓰러뜨리지 못하면 어떤 강자라도 결국 멸망한다"
     },
     "true_final_boss": {
       "name": "종말",
@@ -1865,28 +1957,35 @@
     "respecToken": "리스펙 아이템 획득! ({{count}})",
     "bossSkillActivated": "{{enemy}}의 {{skill}} 발동!",
     "warlordEnrage": "【전쟁군주】 발동! 공격 속도+20%, 적중 시 HP 회복+300",
-    "chillApplied": "{{enemy}}이(가) 냉각 상태! 공격 속도 감소!",
-    "chillExpired": "{{enemy}}의 냉각 상태가 해제되었다",
+    "chillApplied": "{{enemy}}이(가) 칠 상태! 공격 속도 감소!",
+    "chillExpired": "{{enemy}}의 칠 상태가 해제되었다",
     "freezeApplied": "{{enemy}}이(가) 빙결 상태! 행동 불가!",
     "freezeExpired": "{{enemy}}의 빙결 상태가 해제되었다",
     "reflectedDamage": "{{enemy}}의 표식이 반사! {{damage}} 피해를 받았다!",
     "deferredDamage": "지연 피해 {{damage}}!",
-    "retaliateDamage": "반격! {{enemy}}에게 {{damage}} 데미지!",
+    "retaliateDamage": "반격! {{enemy}}에게 {{damage}} 피해!",
     "enemyHealRegen": "{{enemy}}이(가) {{amount}} HP 재생!",
     "enemyHealOnHit": "{{enemy}}이(가) {{amount}} HP 흡수!",
-    "igniteApplied": "{{enemy}}에게 점화 적용! ({{damage}} 피해 × {{duration}}초)",
-    "igniteSpread": "점화가 {{enemy}}에게 전이! ({{damage}} 피해 × {{duration}}초)",
-    "igniteDamage": "점화 피해! {{enemy}}에게 {{damage}} 피해!{{remaining}}{{ended}}",
+    "igniteApplied": "{{enemy}}에게 발화 적용! ({{damage}} 피해 × {{duration}}초)",
+    "igniteSpread": "발화가 {{enemy}}에게 전이! ({{damage}} 피해 × {{duration}}초)",
+    "igniteDamage": "발화 피해! {{enemy}}에게 {{damage}} 피해!{{remaining}}{{ended}}",
     "igniteRemaining": " ({{seconds}}초 남음)",
-    "igniteEnded": " (점화 종료)",
+    "igniteEnded": " (발화 종료)",
     "hpRegen": "HP 재생! {{amount}} HP 회복!",
     "kingSlamHit": "[킹 슬램] 작렬! {{enemy}}에게 {{damage}} 피해!",
     "twinBladeHit": "[쌍격의 칼날] 추격! {{enemy}}에게 {{damage}} 피해!",
-    "royalRoar": "[왕의 포효] 발동! 독과 냉각 상태 해제!",
+    "royalRoar": "[왕의 포효] 발동! 독과 칠 상태 해제!",
     "evaded": "{{enemy}}의 공격을 회피!",
     "blocked": "블록! {{enemy}}의 공격을 막았다!",
-    "chillAppliedPlayer": "플레이어가 냉각 상태가 되었다! 공격 속도 감소!",
-    "freezeAppliedPlayer": "플레이어가 빙결 상태가 되었다! 행동 불가!"
+    "chillAppliedPlayer": "플레이어가 칠 상태가 되었다! 공격 속도 감소!",
+    "freezeAppliedPlayer": "플레이어가 빙결 상태가 되었다! 행동 불가!",
+    "engraveDrop": "{{name}} 각인을 획득!",
+    "minionAttack": "스켈레톤 {{label}}의 공격! {{enemy}}에게 {{damage}} 피해!",
+    "minionCriticalHit": "스켈레톤 {{label}}의 치명타! {{enemy}}에게 {{damage}} 피해!",
+    "skillCast": "【{{skill}}】 발동!",
+    "skillHit": "【{{skill}}】 {{enemy}}에게 {{damage}} 피해!",
+    "petAttack": "{{pet}}의 공격! {{enemy}}에게 {{damage}} 피해!",
+    "petCriticalHit": "{{pet}}의 치명타! {{enemy}}에게 {{damage}} 피해!"
   },
   "passiveTree": {
     "title": "패시브 트리",
@@ -1900,7 +1999,42 @@
     "respecButton": "리스펙 (비용: {{count}})",
     "noRespecToken": "리스펙 아이템 없음",
     "cannotRespec": "다른 노드가 이 노드에 의존함",
-    "startHere": "시작"
+    "startHere": "시작",
+    "a11y": {
+      "sectionAvailable": "습득 가능한 노드",
+      "sectionUnlocked": "습득한 노드",
+      "sectionLocked": "잠긴 노드",
+      "sectionCount": "{{count}}개",
+      "statusUnlocked": "습득 완료",
+      "statusAvailable": "습득 가능",
+      "statusLocked": "미습득",
+      "requirement": "선행 노드: {{names}}",
+      "requirementOr": " 또는 ",
+      "unlockHint": "두 번 탭하여 습득합니다",
+      "refundHint": "두 번 탭하여 리스펙합니다",
+      "announceUnlocked": "{{name}} 습득 완료. 남은 포인트 {{points}}",
+      "announceRefunded": "{{name}} 리스펙 완료. 남은 포인트 {{points}}",
+      "showLocked": "잠긴 노드 표시 ({{count}}개)",
+      "hideLocked": "잠긴 노드 숨기기",
+      "summary": "SP {{points}}. 습득 {{unlocked}}개. 습득 가능 {{available}}개",
+      "uberSummary": "Uber 포인트 {{points}}. 해방 {{unlocked}}개. 해방 가능 {{available}}개",
+      "uberPoints": "Uber 포인트 {{count}}",
+      "switchToList": "목록 보기로 전환",
+      "switchToMap": "트리 보기로 전환",
+      "distance": "{{count}}노드 남음",
+      "nodeNameWithArea": "{{name}} ({{area}})",
+      "areaWithIndex": "{{area}} {{index}}",
+      "compass": {
+        "n": "북",
+        "ne": "북동",
+        "e": "동",
+        "se": "남동",
+        "s": "남",
+        "sw": "남서",
+        "w": "서",
+        "nw": "북서"
+      }
+    }
   },
   "passiveNodes": {
     "start": {
@@ -1937,7 +2071,7 @@
     },
     "poison_key1": {
       "name": "맹독 사용자",
-      "description": "독 확률 +10%, 독 피해 +20%, 독 흡혈 +30%"
+      "description": "독 확률 +10%, 독 피해 +20%, 독 피해 흡수 +30%"
     },
     "poison_8": {
       "name": "독 지식 III",
@@ -1961,7 +2095,7 @@
     },
     "poison_13": {
       "name": "독 중첩 강화",
-      "description": "독 최대 2중첩"
+      "description": "독 지속 +1턴"
     },
     "poison_a1": {
       "name": "심연의 독",
@@ -1969,7 +2103,7 @@
     },
     "poison_a2": {
       "name": "독 정점",
-      "description": "독 중첩 +3 (최대 5중첩)"
+      "description": "독 지속 +1턴"
     },
     "poison_b1": {
       "name": "독 방어",
@@ -2005,11 +2139,11 @@
     },
     "crit_1": {
       "name": "치명타 기초",
-      "description": "ATK +15, HP +10, Crit 확률 +3%"
+      "description": "ATK +15, HP +10, 치명타 확률 +3%"
     },
     "crit_2": {
       "name": "치명타 조준 I",
-      "description": "ATK +10, HP +10, Crit 확률 +3%"
+      "description": "ATK +10, HP +10, 치명타 확률 +3%"
     },
     "crit_3": {
       "name": "공격력 증가",
@@ -2017,11 +2151,11 @@
     },
     "crit_4": {
       "name": "치명타 일격 I",
-      "description": "Crit DMG +30%"
+      "description": "치명타 피해 +30%"
     },
     "crit_5": {
       "name": "치명타 조준 II",
-      "description": "ATK +10, HP +10, Crit 확률 +3%"
+      "description": "ATK +10, HP +10, 치명타 확률 +3%"
     },
     "crit_6": {
       "name": "공격력 증가 II",
@@ -2029,15 +2163,15 @@
     },
     "crit_7": {
       "name": "치명타 일격 II",
-      "description": "Crit DMG +50%"
+      "description": "치명타 피해 +50%"
     },
     "crit_key1": {
       "name": "필살 일격",
-      "description": "Crit DMG +80%"
+      "description": "치명타 피해 +80%"
     },
     "crit_8": {
       "name": "치명타 조준 III",
-      "description": "Crit 확률 +5%"
+      "description": "치명타 확률 +5%"
     },
     "crit_9": {
       "name": "공격 증폭",
@@ -2045,11 +2179,11 @@
     },
     "crit_10": {
       "name": "치명타 일격 III",
-      "description": "Crit DMG +60%"
+      "description": "치명타 피해 +60%"
     },
     "crit_11": {
       "name": "치명타 조준 IV",
-      "description": "Crit 확률 +5%"
+      "description": "치명타 확률 +5%"
     },
     "crit_12": {
       "name": "공격력 증가 III",
@@ -2057,55 +2191,55 @@
     },
     "crit_13": {
       "name": "치명타 일격 IV",
-      "description": "Crit DMG +80%"
+      "description": "치명타 피해 +80%"
     },
     "crit_a1": {
       "name": "정밀 타격",
-      "description": "Crit 확률 +8%"
+      "description": "치명타 확률 +8%"
     },
     "crit_a2": {
       "name": "확정 치명타",
-      "description": "Crit 확률 +10%"
+      "description": "치명타 확률 +10%"
     },
     "crit_b1": {
       "name": "파괴적 일격",
-      "description": "Crit DMG +100%"
+      "description": "치명타 피해 +100%"
     },
     "crit_b2": {
       "name": "섬멸의 칼날",
-      "description": "Crit DMG +120%"
+      "description": "치명타 피해 +120%"
     },
     "crit_14": {
       "name": "치명타 조준 V",
-      "description": "Crit 확률 +5%"
+      "description": "치명타 확률 +5%"
     },
     "crit_15": {
       "name": "피의 칼날",
-      "description": "Crit 시 HP +80"
+      "description": "치명타 시 HP +80"
     },
     "crit_16": {
       "name": "치명타 일격 V",
-      "description": "Crit DMG +130%"
+      "description": "치명타 피해 +130%"
     },
     "crit_17": {
       "name": "피의 갈망",
-      "description": "Crit 시 HP +100"
+      "description": "치명타 시 HP +100"
     },
     "crit_final1": {
       "name": "치명의 칼날",
-      "description": "Crit 확률 +10%, Crit DMG +200%"
+      "description": "치명타 확률 +10%, 치명타 피해 +200%"
     },
     "crit_final2": {
       "name": "처형자",
-      "description": "Crit 시 HP +150, ATK 15% more, Crit 시 피해 흡수 +30%"
+      "description": "치명타 시 HP +150, ATK 15% more, 치명타 시 피해 흡수 +30%"
     },
     "guard_1": {
       "name": "수비의 기초",
-      "description": "DEF +5, 피해 감소 +1%"
+      "description": "DEF +5, 피해 지연 +3%"
     },
     "guard_2": {
       "name": "견고한 수비 I",
-      "description": "피해 감소 +1%"
+      "description": "피해 지연 +3%"
     },
     "guard_3": {
       "name": "방어 강화",
@@ -2117,7 +2251,7 @@
     },
     "guard_5": {
       "name": "견고한 수비 II",
-      "description": "피해 감소 +1%"
+      "description": "피해 지연 +3%"
     },
     "guard_6": {
       "name": "방어 강화 II",
@@ -2129,11 +2263,11 @@
     },
     "guard_key1": {
       "name": "철벽의 방패",
-      "description": "피해 감소 +3%"
+      "description": "피해 지연 +5%"
     },
     "guard_8": {
       "name": "견고한 수비 III",
-      "description": "피해 감소 +2%"
+      "description": "피해 지연 +4%"
     },
     "guard_iron_1": {
       "name": "견고한 자세",
@@ -2157,7 +2291,7 @@
     },
     "guard_iron_ks": {
       "name": "철벽의 수호자",
-      "description": "피해 감소 +5%, DEF 5% more"
+      "description": "피해 지연 +8%, DEF 5% more"
     },
     "guard_fort_1": {
       "name": "강인한 육체",
@@ -2181,7 +2315,7 @@
     },
     "guard_fort_ks": {
       "name": "불멸의 성벽",
-      "description": "피해 감소 +3%, HP 20% more"
+      "description": "피해 지연 +6%, HP 20% more"
     },
     "guard_regen_1": {
       "name": "회복의 기초",
@@ -2193,7 +2327,7 @@
     },
     "guard_regen_3": {
       "name": "흡수의 기술",
-      "description": "명중 시 HP +20 회복"
+      "description": "적중 시 HP +20 회복"
     },
     "guard_regen_4": {
       "name": "치유 촉진",
@@ -2201,11 +2335,11 @@
     },
     "guard_regen_5": {
       "name": "생명 흡수",
-      "description": "명중 시 HP +30 회복"
+      "description": "적중 시 HP +30 회복"
     },
     "guard_regen_ks": {
       "name": "생명의 샘",
-      "description": "피해 감소 +2%, 초당 HP +300 회복, 명중 시 HP +100 회복"
+      "description": "피해 지연 +5%, 초당 HP +300 회복, 적중 시 HP +100 회복"
     },
     "guard_retal_1": {
       "name": "반골의 자세",
@@ -2229,7 +2363,7 @@
     },
     "guard_retal_ks": {
       "name": "강철의 보복",
-      "description": "피해 감소 +2%, 피격 시 DEF의 30%를 반격 데미지"
+      "description": "피해 지연 +5%, 피격 시 DEF의 30%를 반격 피해"
     },
     "vamp_1": {
       "name": "흡혈 기초",
@@ -2488,60 +2622,60 @@
       "description": "공격 속도 20% more, ATK 10% more"
     },
     "ignite_1": {
-      "name": "점화 기초",
-      "description": "HP +20, 점화 확률 +6%, 점화 피해 +10%"
+      "name": "발화 기초",
+      "description": "HP +20, 발화 확률 +6%, 발화 피해 +10%"
     },
     "ignite_2": {
-      "name": "점화 강화 I",
-      "description": "점화 확률 +6%, 점화 피해 +10%"
+      "name": "발화 강화 I",
+      "description": "발화 확률 +6%, 발화 피해 +10%"
     },
     "ignite_3": {
       "name": "HP & 방어 I",
-      "description": "HP +25, DEF +10, 점화 확률 +6%"
+      "description": "HP +25, DEF +10, 발화 확률 +6%"
     },
     "ignite_4": {
       "name": "생명력 증폭 I",
-      "description": "DEF +10, HP +10% increased, 점화 확률 +6%"
+      "description": "DEF +10, HP +10% increased, 발화 확률 +6%"
     },
     "ignite_5": {
-      "name": "점화 강화 II",
-      "description": "점화 확률 +6%, 점화 피해 +15%"
+      "name": "발화 강화 II",
+      "description": "발화 확률 +6%, 발화 피해 +15%"
     },
     "ignite_6": {
-      "name": "점화 지속 I",
-      "description": "점화 확률 +6%, 점화 지속 +15%"
+      "name": "발화 지속 I",
+      "description": "발화 확률 +6%, 발화 지속 +15%"
     },
     "ignite_7": {
       "name": "내구력 증가",
-      "description": "DEF +20, DEF +15% increased, 점화 확률 +6%"
+      "description": "DEF +20, DEF +15% increased, 발화 확률 +6%"
     },
     "ignite_key1": {
       "name": "느린 불꽃",
-      "description": "[키스톤] 점화 확률 +6%, AS < 0.8일 때 피해 감소 +10%"
+      "description": "[키스톤] 발화 확률 +6%, 발화 5회 부여마다 발화 피해 +10% inc (최대 +200%)"
     },
     "ignite_8": {
-      "name": "점화 강화 III",
-      "description": "점화 확률 +6%, 점화 피해 +20%"
+      "name": "발화 강화 III",
+      "description": "발화 확률 +6%, 발화 피해 +20%"
     },
     "ignite_9": {
-      "name": "점화 지속 II",
-      "description": "점화 확률 +6%, 점화 지속 +20%"
+      "name": "발화 지속 II",
+      "description": "발화 확률 +6%, 발화 지속 +20%"
     },
     "ignite_10": {
       "name": "생명력 증가",
-      "description": "HP +30, HP +15% increased, 점화 확률 +6%"
+      "description": "HP +30, HP +15% increased, 발화 확률 +6%"
     },
     "ignite_11": {
       "name": "강화 육체",
-      "description": "DEF +30, DEF +20% increased, 점화 확률 +6%"
+      "description": "DEF +30, DEF +20% increased, 발화 확률 +6%"
     },
     "ignite_final1": {
       "name": "불꽃 정점",
-      "description": "점화 확률 +6%, 점화 피해 25% more, HP +10% increased"
+      "description": "발화 확률 +6%, 발화 피해 25% more, HP +10% increased"
     },
     "ignite_final2": {
       "name": "불꽃 전염",
-      "description": "[키스톤] 점화 확률 +6%, 점화 전이 - 점화된 적이 죽으면 다음 적에게 점화 전이. DEF +10% increased"
+      "description": "[키스톤] 발화 확률 +6%, 발화 전이 - 발화된 적이 죽으면 다음 적에게 발화 전이. DEF +10% increased"
     },
     "warrior_start": {
       "name": "전사의 자세",
@@ -2549,7 +2683,7 @@
     },
     "ranger_start": {
       "name": "사냥꾼의 마음가짐",
-      "description": "HP +55, ATK +9, EVA +20, EVA +6% increased"
+      "description": "HP +55, ATK +9, 회피 +20, 회피 +6% increased"
     },
     "tamer_start": {
       "name": "조련사의 유대",
@@ -2557,11 +2691,11 @@
     },
     "frostmage_start": {
       "name": "빙술의 소양",
-      "description": "HP +55, ATK +8, DEF +8, EVA +10"
+      "description": "HP +55, ATK +8, DEF +8, 회피 +10"
     },
     "elementalist_start": {
       "name": "마도의 소양",
-      "description": "HP +45, ATK +10, EVA +10"
+      "description": "HP +45, ATK +10, 회피 +10"
     },
     "cri_j0": {
       "name": "단련",
@@ -2625,23 +2759,23 @@
     },
     "poi_j0": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_j1": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_j2": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_j3": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_si": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_s0": {
       "name": "근력",
@@ -2689,23 +2823,23 @@
     },
     "frz_j0": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_j1": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_j2": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_j3": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_si": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_s0": {
       "name": "근력",
@@ -3013,7 +3147,7 @@
     },
     "cri_b2_n": {
       "name": "필중",
-      "description": "ATK +12, 치명타 확률 +5%, 치명타 피해 +25%, 명중 시 HP +35회복"
+      "description": "ATK +12, 치명타 확률 +5%, 치명타 피해 +25%, 적중 시 HP +35회복"
     },
     "cri_b2_e": {
       "name": "단련",
@@ -3029,7 +3163,7 @@
     },
     "cri_b3_n": {
       "name": "일섬",
-      "description": "ATK +24, 치명타 확률 +5%, 치명타 피해 +30%, 명중 시 HP +45회복"
+      "description": "ATK +24, 치명타 확률 +5%, 치명타 피해 +30%, 적중 시 HP +45회복"
     },
     "cri_b3_e": {
       "name": "단련",
@@ -3045,7 +3179,7 @@
     },
     "cri_b3_k": {
       "name": "처형인",
-      "description": "ATK +15% increased, ATK 14% more, 치명타 시 HP +120회복, 치명타 피해 흡수 +30%, 피해 지연 +5%, 피격 시 HP +70회복, 명중 시 HP +70회복, 블록 확률 +8%, 연속 피격 피해 감소 +15%"
+      "description": "ATK +15% increased, ATK 14% more, 치명타 시 HP +120회복, 치명타 시 피해 흡수 +30%, 피해 지연 +5%, 피격 시 HP +70회복, 적중 시 HP +70회복, 블록 확률 +8%, 연속 피격 피해 감소 +15%"
     },
     "def_b1_c": {
       "name": "연마",
@@ -3092,8 +3226,8 @@
       "description": "DEF +12, 피해 지연 +2%"
     },
     "def_b3_n": {
-      "name": "재구축 장갑",
-      "description": "피해 지연 +3%, 실드 +220, 5000ms후실드 재충전, 毎秒실드 재충전 +10%"
+      "name": "재충전 장갑",
+      "description": "피해 지연 +3%, 실드 +220, 5000ms 후 실드 재충전, 초당 실드 재충전 +10%"
     },
     "def_b3_e": {
       "name": "연마",
@@ -3109,35 +3243,35 @@
     },
     "def_b3_k": {
       "name": "반응 장갑",
-      "description": "피해 지연 +5%, 피격 시 DEF 반격 +25%, 실드 20% more, 10回攻撃마다실드 회복 +18%, 연속 피격 피해 감소 +25%, 낮은 HP 피해 감소 +20%"
+      "description": "피해 지연 +5%, 피격 시 DEF 반격 +25%, 실드 20% more, 10회 공격마다 실드 회복 +18%, 연속 피격 피해 감소 +25%, 저HP 피해 감소 +20%"
     },
     "poi_b1_c": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b1_n": {
       "name": "사냥꾼의 독",
-      "description": "독 확률 +8%, 독 피해 +16%, EVA +30, EVA +12% increased"
+      "description": "독 확률 +8%, 독 피해 +16%, 회피 +30, 회피 +12% increased"
     },
     "poi_b1_e": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b1_k": {
       "name": "맹독의 마음가짐",
-      "description": "독 확률 +10%, 독 피해 +28%, 독 피해 흡수 +12%, EVA +45, EVA +20% increased"
+      "description": "독 확률 +10%, 독 피해 +28%, 독 피해 흡수 +12%, 회피 +45, 회피 +20% increased"
     },
     "poi_b2_c": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b2_n": {
       "name": "만연",
-      "description": "독 확률 +10%, 독 중첩 +1, EVA +35, EVA +10% increased"
+      "description": "독 확률 +10%, 독 지속 +1턴, 회피 +35, 회피 +10% increased"
     },
     "poi_b2_e": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b2_g1": {
       "name": "활력",
@@ -3149,19 +3283,19 @@
     },
     "poi_b2_k": {
       "name": "환영 축적",
-      "description": "EVA +60, EVA +25% increased, EVA 12% more, 연속 회피 후 피격 시 실드 회복 +8%"
+      "description": "회피 +60, 회피 +25% increased, 회피 12% more, 연속 회피 후 피격 시 실드 회복 +8%"
     },
     "poi_b3_c": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b3_n": {
       "name": "봉독 장벽",
-      "description": "독 확률 +8%, 독 피해 흡수 +10%, EVA +40, EVA +15% increased, 실드 +10% increased, 지속 피해를 실드로 받음, 독 저항 +20%"
+      "description": "독 확률 +8%, 독 피해 흡수 +10%, 회피 +40, 회피 +15% increased, 실드 +10% increased, 지속 피해를 실드로 받음, 독 저항 +20%"
     },
     "poi_b3_e": {
       "name": "독 연마",
-      "description": "독 확률 +5%, 독 피해 +4%, EVA +12, EVA +2% increased"
+      "description": "독 확률 +5%, 독 피해 +4%, 회피 +12, 회피 +2% increased"
     },
     "poi_b3_g1": {
       "name": "견고",
@@ -3197,7 +3331,7 @@
     },
     "pet_b2_n": {
       "name": "치유의 유대",
-      "description": "초당 HP +90회복, 명중 시 HP +60회복, 펫 효과 +10%, 블록 확률 +4%"
+      "description": "초당 HP +90회복, 적중 시 HP +60회복, 펫 효과 +10%, 블록 확률 +4%"
     },
     "pet_b2_e": {
       "name": "유대",
@@ -3205,7 +3339,7 @@
     },
     "pet_b2_k": {
       "name": "불굴의 유대",
-      "description": "초당 HP 회복 +2%, 피해 지연 +5%, 명중 시 HP +80회복, 펫 효과 +25%, 블록 확률 +10%"
+      "description": "초당 HP 회복 +2%, 피해 지연 +5%, 적중 시 HP +80회복, 펫 효과 +25%, 블록 확률 +10%"
     },
     "pet_b3_c": {
       "name": "유대",
@@ -3229,51 +3363,51 @@
     },
     "pet_b3_k": {
       "name": "공생",
-      "description": "HP 25% more, 초당 HP 회복 +3%, 피해 지연 +6%, 명중 시 HP +110회복, 펫 효과 +40%, 펫 드롭률 +0.5%, 낮은 HP 피해 감소 +20%"
+      "description": "HP 25% more, 초당 HP 회복 +3%, 피해 지연 +6%, 적중 시 HP +110회복, 펫 효과 +40%, 펫 드롭률 +0.5%, 저HP 피해 감소 +20%"
     },
     "frz_b1_c": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b1_n": {
       "name": "빙술의 마음가짐",
-      "description": "DEF +16, 냉각 저항 +10%, 냉각 확률 +8%, 냉각 효과 +12%, 냉각 지속 +15%"
+      "description": "DEF +16, 칠 저항 +10%, 칠 확률 +8%, 칠 효과 +12%, 칠 지속 +15%"
     },
     "frz_b1_e": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b1_k": {
       "name": "빙람",
-      "description": "DEF +22, 피해 지연 +7%, 냉각 저항 +20%, 냉각 확률 +10%, 냉각 효과 +25%"
+      "description": "DEF +22, 피해 지연 +7%, 칠 저항 +20%, 칠 확률 +10%, 칠 효과 +25%"
     },
     "frz_b2_c": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b2_n": {
       "name": "빙결",
-      "description": "DEF +18, 빙결 저항 +10%, 냉각 효과 +18%, 빙결 확률 +3%"
+      "description": "DEF +18, 빙결 저항 +10%, 칠 효과 +18%, 빙결 확률 +3%"
     },
     "frz_b2_e": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b2_k": {
       "name": "빙결의 극의",
-      "description": "DEF +18, 빙결 저항 +20%, 냉각 지속 +25%, 빙결 확률 +4%, 빙결 지속 +30%, 냉각/빙결 대상 피해 x1.2"
+      "description": "DEF +18, 빙결 저항 +20%, 칠 지속 +25%, 빙결 확률 +4%, 빙결 지속 +30%, 칠/빙결 대상 피해 x1.2"
     },
     "frz_b3_c": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b3_n": {
       "name": "영구동토",
-      "description": "피해 지연 +7%, 빙결 저항 +15%, 연속 피격 피해 감소 +12%, 8000ms마다상태 이상 해제, 냉각 효과 +20%, 빙결 확률 +4%"
+      "description": "피해 지연 +7%, 빙결 저항 +15%, 연속 피격 피해 감소 +12%, 8000ms마다 상태 이상 해제, 칠 효과 +20%, 빙결 확률 +4%"
     },
     "frz_b3_e": {
       "name": "얼음 연마",
-      "description": "DEF +8, 냉각 저항 +2%, 냉각 효과 +7%"
+      "description": "DEF +8, 칠 저항 +2%, 칠 효과 +7%"
     },
     "frz_b3_g1": {
       "name": "견고",
@@ -3285,7 +3419,7 @@
     },
     "frz_b3_k": {
       "name": "절대영도",
-      "description": "DEF 10% more, 피해 지연 +8%, 빙결 확률 +5%, 빙결 지속 +40%, 냉각/빙결 대상 피해 x1.35"
+      "description": "DEF 10% more, 피해 지연 +8%, 빙결 확률 +5%, 빙결 지속 +40%, 칠/빙결 대상 피해 x1.35"
     },
     "ign_b1_c": {
       "name": "불 연마",
@@ -3393,15 +3527,15 @@
     },
     "sustain_0_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +30회복"
+      "description": "적중 시 HP +30회복"
     },
     "sustain_0_leech1": {
       "name": "회심 흡수",
-      "description": "치명타 피해 흡수 +10%"
+      "description": "치명타 시 피해 흡수 +10%"
     },
     "sustain_0_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_0_defer1": {
       "name": "받아넘기기",
@@ -3409,15 +3543,15 @@
     },
     "sustain_1_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_1_leech1": {
       "name": "견수 흡수",
-      "description": "생명력 흡수 +2%, 블록 확률 +2%"
+      "description": "흡수 +2%, 블록 확률 +2%"
     },
     "sustain_1_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +40회복"
+      "description": "적중 시 HP +40회복"
     },
     "sustain_1_defer1": {
       "name": "받아넘기기",
@@ -3425,7 +3559,7 @@
     },
     "sustain_2_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +30회복"
+      "description": "적중 시 HP +30회복"
     },
     "sustain_2_leech1": {
       "name": "독혈 흡수",
@@ -3433,7 +3567,7 @@
     },
     "sustain_2_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_2_defer1": {
       "name": "받아넘기기",
@@ -3441,15 +3575,15 @@
     },
     "sustain_3_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_3_leech1": {
       "name": "흡혈",
-      "description": "생명력 흡수 +2%"
+      "description": "흡수 +2%"
     },
     "sustain_3_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +45회복"
+      "description": "적중 시 HP +45회복"
     },
     "sustain_3_defer1": {
       "name": "받아넘기기",
@@ -3457,15 +3591,15 @@
     },
     "sustain_4_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +30회복"
+      "description": "적중 시 HP +30회복"
     },
     "sustain_4_leech1": {
       "name": "동상 흡수",
-      "description": "생명력 흡수 +2%, 빙결 저항 +5%"
+      "description": "흡수 +2%, 빙결 저항 +5%"
     },
     "sustain_4_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_4_defer1": {
       "name": "받아넘기기",
@@ -3473,7 +3607,7 @@
     },
     "sustain_5_hit1": {
       "name": "흡명",
-      "description": "명중 시 HP +30회복"
+      "description": "적중 시 HP +30회복"
     },
     "sustain_5_leech1": {
       "name": "화세 흡수",
@@ -3481,11 +3615,305 @@
     },
     "sustain_5_hit2": {
       "name": "흡명",
-      "description": "명중 시 HP +35회복"
+      "description": "적중 시 HP +35회복"
     },
     "sustain_5_defer1": {
       "name": "받아넘기기",
       "description": "피해 지연 +3%"
+    },
+    "ice_1": {
+      "name": "얼음 기초",
+      "description": "HP +15, 칠 확률 +3%"
+    },
+    "ice_2": {
+      "name": "냉기 지식 I",
+      "description": "칠 확률 +3%"
+    },
+    "ice_3": {
+      "name": "얼음 방벽",
+      "description": "DEF +5, 칠 효과 +10%"
+    },
+    "ice_4": {
+      "name": "냉기 지속",
+      "description": "칠 지속 +20%"
+    },
+    "ice_5": {
+      "name": "냉기 지식 II",
+      "description": "칠 확률 +5%"
+    },
+    "ice_6": {
+      "name": "빙결의 조짐",
+      "description": "빙결 확률 +2%"
+    },
+    "ice_7": {
+      "name": "HP 증가",
+      "description": "HP +20, DEF +3"
+    },
+    "ice_key1": {
+      "name": "얼어붙는 지배",
+      "description": "[키스톤] 칠 확률 +8%, 칠 효과 +20%, 빙결 확률 +2%"
+    },
+    "ice_8": {
+      "name": "심연의 냉기",
+      "description": "칠 확률 +5%, 칠 효과 +15%"
+    },
+    "ice_9": {
+      "name": "영구 동토",
+      "description": "빙결 확률 +2%, 빙결 지속 +30%"
+    },
+    "ice_10": {
+      "name": "얼음 갑옷",
+      "description": "DEF +10, 피해 지연 +5%, 칠 지속 +25%"
+    },
+    "ice_final1": {
+      "name": "절대영도",
+      "description": "칠 확률 +5%, 빙결 확률 +2%, 칠 효과 +25%"
+    },
+    "ice_final2": {
+      "name": "빙하의 종언",
+      "description": "빙결 확률 +2%, 빙결 지속 +50%, HP +15% increased"
+    },
+    "necromancer_start": {
+      "name": "사령술의 소양",
+      "description": "HP +55, ATK +8, DEF +6"
+    },
+    "min_j0": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_j1": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_j2": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_j3": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_si": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_s0": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "min_s1": {
+      "name": "활력",
+      "description": "HP +55, 블록 확률 +1%"
+    },
+    "min_s2": {
+      "name": "견고",
+      "description": "DEF +14"
+    },
+    "ring0_6_1": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "ring0_6_2": {
+      "name": "활력",
+      "description": "HP +55, 블록 확률 +1%"
+    },
+    "ring0_6_3": {
+      "name": "견고",
+      "description": "DEF +14"
+    },
+    "ring0_6_4": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "ring1_6_1": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "ring1_6_2": {
+      "name": "활력",
+      "description": "HP +55, 블록 확률 +1%"
+    },
+    "ring1_6_3": {
+      "name": "견고",
+      "description": "DEF +14"
+    },
+    "ring2_6_1": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "ring2_6_2": {
+      "name": "활력",
+      "description": "HP +55, 블록 확률 +1%"
+    },
+    "ring3_6_1": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "min_b1_c": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b1_n": {
+      "name": "뼈의 병단",
+      "description": "스켈레톤 피해 +15% increased, 스켈레톤 공격 속도 +8%"
+    },
+    "min_b1_e": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b1_k": {
+      "name": "망자의 행군",
+      "description": "스켈레톤 피해 +10% increased, 스켈레톤 공격 속도 +20%"
+    },
+    "min_b2_c": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b2_n": {
+      "name": "해골 단련",
+      "description": "스켈레톤 피해 +20% increased"
+    },
+    "min_b2_e": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b2_g1": {
+      "name": "활력",
+      "description": "HP +55, 블록 확률 +1%"
+    },
+    "min_b2_g2": {
+      "name": "견고",
+      "description": "DEF +14"
+    },
+    "min_b2_k": {
+      "name": "뼈의 대군",
+      "description": "스켈레톤 +1체, 스켈레톤 피해 -25% more"
+    },
+    "min_b3_c": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b3_n": {
+      "name": "사령의 가호",
+      "description": "HP +8% increased, 피해 지연 +5%"
+    },
+    "min_b3_e": {
+      "name": "사령술 연마",
+      "description": "HP +40, 스켈레톤 피해 +6% increased"
+    },
+    "min_b3_g1": {
+      "name": "견고",
+      "description": "DEF +14"
+    },
+    "min_b3_g2": {
+      "name": "근력",
+      "description": "ATK +12, 공격 속도 +2%"
+    },
+    "min_b3_k": {
+      "name": "명부의 왕",
+      "description": "스켈레톤 +1체, 스켈레톤 공격 속도 -20%"
+    },
+    "sustain_6_hit1": {
+      "name": "흡명",
+      "description": "적중 시 HP +45회복"
+    },
+    "sustain_6_leech1": {
+      "name": "회심 흡수",
+      "description": "치명타 시 피해 흡수 +10%"
+    },
+    "sustain_6_hit2": {
+      "name": "흡명",
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_6_defer1": {
+      "name": "받아넘기기",
+      "description": "피해 지연 +4%"
+    }
+  },
+  "passiveNodesS4": {
+    "cri_b3_k": {
+      "description": "ATK +15% increased, ATK 7% more, 치명타 시 HP +120회복, 치명타 시 피해 흡수 +30%, 피해 지연 +5%, 피격 시 HP +70회복, 적중 시 HP +70회복, 블록 확률 +8%, 연속 피격 피해 감소 +15%"
+    },
+    "def_b1_k": {
+      "description": "DEF +30, DEF +20% increased, DEF 5% more, 피해 지연 +6%, 블록 확률 +7%"
+    },
+    "def_b2_k": {
+      "description": "실드 +35% increased, 실드 6% more, 최대 HP를 실드로 변환, 지속 피해를 실드로 받음"
+    },
+    "def_b3_k": {
+      "description": "피해 지연 +5%, 피격 시 DEF 반격 +25%, 실드 6% more, 10회 공격마다 실드 회복 +18%, 연속 피격 피해 감소 +25%, 저HP 피해 감소 +20%"
+    },
+    "poi_b2_k": {
+      "description": "회피 +60, 회피 +25% increased, 회피 6% more, 연속 회피 후 피격 시 실드 회복 +8%"
+    },
+    "poi_b3_k": {
+      "description": "독 피해 7% more, 독 피해 흡수 +25%, 직접 피해 없음"
+    },
+    "pet_b1_k": {
+      "description": "HP +260, HP 5% more, 피해 지연 +5%, 펫 효과 +20%"
+    },
+    "pet_b3_k": {
+      "description": "HP 6% more, 초당 HP 회복 +3%, 피해 지연 +6%, 적중 시 HP +110회복, 펫 효과 +40%, 펫 드롭률 +0.5%, 저HP 피해 감소 +20%"
+    },
+    "frz_b3_k": {
+      "description": "DEF 6% more, 피해 지연 +8%, 빙결 확률 +5%, 빙결 지속 +40%, 칠/빙결 대상 피해 x1.35"
+    },
+    "sustain_0_hit1": {
+      "description": "적중 시 HP +45회복"
+    },
+    "sustain_0_hit2": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_0_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "sustain_1_hit1": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_1_hit2": {
+      "description": "적중 시 HP +55회복"
+    },
+    "sustain_1_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "sustain_2_hit1": {
+      "description": "적중 시 HP +45회복"
+    },
+    "sustain_2_hit2": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_2_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "sustain_3_hit1": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_3_hit2": {
+      "description": "적중 시 HP +60회복"
+    },
+    "sustain_3_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "sustain_4_hit1": {
+      "description": "적중 시 HP +45회복"
+    },
+    "sustain_4_hit2": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_4_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "sustain_5_hit1": {
+      "description": "적중 시 HP +45회복"
+    },
+    "sustain_5_hit2": {
+      "description": "적중 시 HP +50회복"
+    },
+    "sustain_5_defer1": {
+      "description": "피해 지연 +4%"
+    },
+    "ign_b3_k": {
+      "description": "발화 피해 15% more, 발화 피해 흡수 +15%, 발화 중인 적에게 받는 피해 감소 +10%, 피해 지연 +5%"
     }
   },
   "ranking": {
@@ -3498,44 +3926,86 @@
     "retry": "재시도",
     "noData": "랭킹 데이터 없음",
     "cacheInfo": "{{minutes}}분 후 갱신 가능",
-    "season": "Season {{season}}"
+    "season": "Season {{season}}",
+    "boards": {
+      "kraken": "크라켄",
+      "demon_lord": "마왕",
+      "dimensional": "차원 회랑",
+      "pvp": "PvP"
+    },
+    "ongoing": "(진행 중)",
+    "allClasses": "전체 클래스",
+    "selectClass": "클래스 선택",
+    "boardNote": {
+      "kraken": "시즌 내 처치 순 랭킹",
+      "demon_lord": "시즌 내 처치 순 랭킹",
+      "dimensional": "차원 회랑 도달 층 순 (같은 층은 같은 순위)",
+      "pvp": "PvP 확정 레이트가 높은 순"
+    },
+    "overallRank": "전체 {{rank}}위",
+    "yourRecords": "내 기록",
+    "topList": "상위 {{top}}위",
+    "updateNote": "상위 {{top}}위까지 표시. 3시간마다 갱신되므로 기록 후 반영까지 최대 3시간 걸립니다",
+    "build": {
+      "open": "패시브 트리·장비 보기",
+      "tabs": {
+        "passive": "패시브 트리",
+        "equipment": "장비·스킬"
+      },
+      "battleSkills": "전투 스킬",
+      "uberTree": "Uber 트리",
+      "loadFailed": "빌드를 불러오지 못했습니다",
+      "unlockedCount": "획득 {{count}}"
+    },
+    "pvpUpdateNote": "상위 100명까지 표시. 1시간마다 갱신되므로 대전 후 표시되기까지 최대 1시간 걸립니다"
   },
   "modDescriptions": {
     "poisonChance": "독 확률 +{{value}}%",
-    "igniteChance": "점화 확률 +{{value}}%",
-    "igniteDuration": "점화 지속 +{{value}}%",
-    "igniteTickSpeed": "점화 틱 속도 +{{value}}%",
-    "igniteDamage": "점화 피해 +{{value}}%",
-    "criticalChance": "Crit 확률 +{{value}}%",
-    "criticalDamage": "Crit DMG +{{value}}%",
+    "igniteChance": "발화 확률 +{{value}}%",
+    "igniteDuration": "발화 지속 +{{value}}%",
+    "igniteTickSpeed": "발화 틱 속도 +{{value}}%",
+    "igniteDamage": "발화 피해 +{{value}}%",
+    "criticalChance": "치명타 확률 +{{value}}%",
+    "criticalDamage": "치명타 피해 +{{value}}%",
     "damageDefer": "피해 지연 {{value}}%",
     "damageReduction": "받는 피해 -{{value}}%",
     "attackSpeed": "공격 속도 {{value}}%",
     "hpOnHit": "적중 시 HP +{{value}}",
-    "lifesteal": "흡혈 +{{value}}%",
+    "lifesteal": "흡수 +{{value}}%",
     "warlordEnrage": "전쟁군주",
     "timeAtkInc": "5초마다 ATK +{{value}}%",
     "timeDefInc": "5초마다 DEF +{{value}}%",
     "timeHpRegen": "5초마다 HP 회복 +{{value}}",
     "attackSpeedMore": "공격 속도 {{value}}% more",
-    "criticalFollowUpAttack": "크리티컬 시 추가 공격",
-    "igniteLifesteal": "발화 생명력 흡수 +{{value}}%",
+    "criticalFollowUpAttack": "치명타 시 추격",
+    "igniteLifesteal": "발화 피해 흡수 +{{value}}%",
     "hpRegenToAtk": "HP 회복량의 {{value}}%를 ATK로 변환",
     "poisonDamagePct": "독 피해 +{{value}}%",
     "poisonDamageMore": "독 피해 {{value}}% more",
     "poisonDamageReduction": "독 상태 시 받는 피해 -{{value}}%",
-    "hpOnCrit": "크리티컬 시 HP +{{value}} 회복",
+    "hpOnCrit": "치명타 시 HP +{{value}} 회복",
     "chillChance": "칠 부여 +{{value}}%",
     "chillEffect": "칠 효과 +{{value}}%",
     "chillDuration": "칠 지속시간 +{{value}}%",
-    "freezeChance": "동결 부여 +{{value}}%",
-    "freezeDuration": "동결 지속시간 +{{value}}%",
-    "igniteResist": "받는 발화 데미지 -{{value}}%",
-    "evasion": "회피 +{{value}}%",
+    "freezeChance": "빙결 부여 +{{value}}%",
+    "freezeDuration": "빙결 지속시간 +{{value}}%",
+    "igniteResist": "받는 발화 피해 -{{value}}%",
+    "evasion": "회피 +{{value}}",
     "evasionIncreased": "회피 +{{value}}%",
     "evasionMore": "회피 {{value}}% more",
     "hpOnTakenHit": "피격 시 HP +{{value}} 회복",
-    "shieldOnEvadeStreakHit": "연속 회피 후 피격 시 회피 1회마다 최대 실드의 {{value}}% 회복"
+    "shieldOnEvadeStreakHit": "연속 회피 후 피격 시 회피 1회마다 최대 실드의 {{value}}% 회복",
+    "blockRetaliate": "보복",
+    "chillStacking": "영구동토",
+    "critOverflowToCritDamage": "처형",
+    "igniteParallel": "소멸",
+    "overhealToShield": "세계수의 가호",
+    "critAilmentDamage": "고통",
+    "fireIceInc": "상극",
+    "critSkillCooldown": "비술",
+    "tempMinionBurst": "장송",
+    "keystoneCompass": "공허 ({{keystone}})",
+    "directDamageLess": "공격·스킬 피해 {{value}}% less"
   },
   "boost": {
     "dropRate": {
@@ -3572,7 +4042,7 @@
   },
   "endContentTooltip": {
     "title": "엔드콘텐츠 해금!",
-    "levelCap": "차원 러시가 해금되었습니다",
+    "levelCap": "차원 돌파가 해금되었습니다",
     "speedUnlock": "배속 기능이 해금되었습니다"
   },
   "uberTreeTooltip": {
@@ -3588,6 +4058,7 @@
     "title": "상점",
     "subtitle": "프리미엄 기능 구매",
     "purchased": "구매 완료",
+    "inviteActivated": "초대 코드로 활성화됨",
     "restore": "구매 복원",
     "noProducts": "상품 없음",
     "alreadyPurchased": "이미 구매됨",
@@ -3602,6 +4073,8 @@
     "restoreSuccessMessage": "구매가 성공적으로 복원되었습니다",
     "restoreFailed": "복원 실패",
     "restoreFailedMessage": "구매 복원에 실패했습니다",
+    "restoreEmpty": "복원할 항목 없음",
+    "restoreEmptyMessage": "복원할 수 있는 구매 내역을 찾을 수 없습니다. 구매 시 사용한 Apple ID로 로그인했는지 확인해 주세요.",
     "inventoryExpansion": {
       "name": "인벤토리 확장",
       "description": "인벤토리 아이템 한도를 {{from}}개에서 {{to}}개로 증가"
@@ -3627,8 +4100,8 @@
       "description": "최대 5개의 캐릭터 생성 가능"
     },
     "speedBoost": {
-      "name": "배속 부스트",
-      "description": "2배속-3배속 전투 속도 옵션 해금"
+      "name": "3배속 해금",
+      "description": "전투 속도를 3배속으로 설정할 수 있습니다"
     },
     "inviteCodeBanner": {
       "title": "3배속 해금",
@@ -3637,7 +4110,9 @@
     },
     "premiumBundle": {
       "name": "프리미엄 번들",
-      "description": "인벤토리 확장, 창고 확장, 하위 티어 필터, 영구 부스트, 캐릭터 슬롯을 할인된 가격으로 포함"
+      "description": "현재 프리미엄 아이템 7개(인벤토리·창고·펫 확장, 하위 티어 필터, 영구 부스트, 캐릭터 슬롯, 3배속)를 할인된 가격으로 모두 포함",
+      "futureItems": "앞으로 추가되는 프리미엄 아이템도 추가 비용 없이 자동으로 적용됩니다",
+      "badge": "추천"
     }
   },
   "news": {
@@ -3691,7 +4166,11 @@
     },
     "earned": "획득 완료",
     "notEarned": "미획득",
-    "newBadge": "새로운 뱃지를 획득했습니다!"
+    "newBadge": "새로운 뱃지를 획득했습니다!",
+    "uber_uber_demon_lord": {
+      "name": "차원의 마를 다스리는 자",
+      "description": "UberUber 마왕 격파"
+    }
   },
   "uberTree": {
     "title": "Uber 트리",
@@ -3707,11 +4186,508 @@
       "frostbite": "빙결의 길"
     }
   },
+  "uberNodes": {
+    "uber_start": {
+      "name": "각성의 기점",
+      "description": ""
+    },
+    "uber_atk_1": {
+      "name": "파괴의 씨앗",
+      "description": "ATK +5% increased"
+    },
+    "uber_atk_2": {
+      "name": "파괴의 격류",
+      "description": "ATK +8% increased"
+    },
+    "uber_atk_3": {
+      "name": "파괴의 정점",
+      "description": "ATK 10% more"
+    },
+    "uber_atk_4": {
+      "name": "강타의 각성",
+      "description": "강타: 공격 속도 -20%, 준 피해의 100%를 HP로 흡수. 공격마다 중상 중첩 부여(최대 5). 중상 1중첩당 피해 1.2배. 적 행동 4회마다 1중첩 감소."
+    },
+    "uber_def_1": {
+      "name": "불멸의 초석",
+      "description": "HP +10% increased"
+    },
+    "uber_def_2": {
+      "name": "강철의 의지",
+      "description": "DEF +10% increased, 피해 지연 +8%"
+    },
+    "uber_def_3": {
+      "name": "생명의 샘",
+      "description": "초당 HP 회복 +5, HP 5% more"
+    },
+    "uber_def_4": {
+      "name": "수호의 각성",
+      "description": "방어 전환: DEF + 최대 HP의 20%을 ATK에 추가"
+    },
+    "uber_crit_1": {
+      "name": "예리한 칼날",
+      "description": "치명타 확률 +5%"
+    },
+    "uber_crit_2": {
+      "name": "급소의 지식",
+      "description": "치명타 피해 +15%"
+    },
+    "uber_crit_3": {
+      "name": "심안",
+      "description": "치명타 확률 +3%, 공격 속도 +5%"
+    },
+    "uber_crit_4": {
+      "name": "쌍격의 각성",
+      "description": "치명타 추격: 치명타 시 ATK 100%의 추격을 가한다"
+    },
+    "uber_poison_1": {
+      "name": "맹독의 소양",
+      "description": "독 확률 +5%"
+    },
+    "uber_poison_2": {
+      "name": "잠식하는 독니",
+      "description": "독 피해 +15%"
+    },
+    "uber_poison_3": {
+      "name": "침투하는 독안개",
+      "description": "독 확률 +5%, 독 피해 +10%"
+    },
+    "uber_poison_4": {
+      "name": "맹독의 각성",
+      "description": "맹독의 본능: 1회 독 부여로 1.5중첩을 부여한다. 소수점은 누적되어 1이 되면 추가 중첩이 부여된다."
+    },
+    "uber_ignite_1": {
+      "name": "업화의 점화",
+      "description": "발화 확률 +5%"
+    },
+    "uber_ignite_2": {
+      "name": "작열하는 불꽃",
+      "description": "발화 피해 +15%"
+    },
+    "uber_ignite_3": {
+      "name": "타오르는 분노",
+      "description": "발화 확률 +5%, 발화 피해 +10%"
+    },
+    "uber_ignite_4": {
+      "name": "업화의 각성",
+      "description": "작열 가속: 발화의 지속 시간이 절반이 되고, 피해 간격도 절반이 된다."
+    },
+    "uber_ice_1": {
+      "name": "빙결의 숨결",
+      "description": "칠 확률 +5%"
+    },
+    "uber_ice_2": {
+      "name": "얼어붙는 대기",
+      "description": "칠 확률 +3%, 빙결 확률 +1%"
+    },
+    "uber_ice_3": {
+      "name": "빙정의 감옥",
+      "description": "빙결 확률 +1%, 칠 효과 +15%"
+    },
+    "uber_ice_4": {
+      "name": "빙결의 각성",
+      "description": "동상의 칼날: 칠 또는 빙결 상태의 적에게 주는 피해가 1.5배가 된다"
+    }
+  },
   "forceUpdate": {
     "updateTitle": "업데이트 필요",
     "updateMessage": "새 버전이 출시되었습니다.\n계속하려면 업데이트하세요.",
     "updateButton": "업데이트",
     "maintenanceTitle": "점검 중",
     "maintenanceMessage": "현재 점검 중입니다.\n잠시 후 다시 시도해 주세요."
+  },
+  "engrave": {
+    "title": "각인 제작",
+    "hint": "레어 장비에 원하는 MOD를 하나 새깁니다 (장비당 1개·유니크 불가)",
+    "tag": "각인",
+    "apply": "각인하기",
+    "applied": "각인했습니다!",
+    "replaceHint": "MOD가 4개 모두 찼습니다. 교체할 MOD를 선택하세요",
+    "section": {
+      "stones": "① 각인 선택",
+      "items": "② 장비 선택",
+      "preview": "③ 미리보기"
+    },
+    "empty": {
+      "stones": "각인을 가지고 있지 않습니다 (종언 이후 던전에서 드롭)",
+      "items": "이 각인을 새길 수 있는 레어 장비가 없습니다"
+    },
+    "error": {
+      "already": "이 장비는 이미 각인되었습니다",
+      "unique": "유니크 장비에는 각인할 수 없습니다",
+      "slot": "이 슬롯에는 새길 수 없습니다",
+      "generic": "각인에 실패했습니다",
+      "noStone": "각인이 부족합니다"
+    },
+    "mods": {
+      "hp_on_hit": "적중 시 회복",
+      "evasion_increased_pct": "회피율",
+      "hp_regen_to_atk_pct": "회복→ATK 변환",
+      "ignite_damage_pct": "발화 피해",
+      "atk_increased_pct": "ATK 증가",
+      "critical_damage": "치명타 피해",
+      "hp_bonus": "최대 HP",
+      "def_increased_pct": "DEF 증가",
+      "attack_speed_pct": "공격 속도",
+      "hp_regen": "HP 자동 회복",
+      "damage_reduction_pct": "피해 감소",
+      "evasion": "회피"
+    }
+  },
+  "battleSkills": {
+    "warrior_cleave": {
+      "name": "베어 가르기"
+    },
+    "warrior_warcry": {
+      "name": "함성"
+    },
+    "warrior_iron_wall": {
+      "name": "철벽"
+    },
+    "elementalist_fireball": {
+      "name": "파이어볼"
+    },
+    "elementalist_scorch": {
+      "name": "작열"
+    },
+    "elementalist_mana_surge": {
+      "name": "마력의 격류"
+    },
+    "ranger_poison_rain": {
+      "name": "독화살 비"
+    },
+    "ranger_snipe": {
+      "name": "저격"
+    },
+    "ranger_smoke": {
+      "name": "연막"
+    },
+    "frostmage_ice_lance": {
+      "name": "아이스 랜스"
+    },
+    "frostmage_ice_cage": {
+      "name": "얼음 감옥"
+    },
+    "frostmage_ice_armor": {
+      "name": "얼음 갑옷"
+    },
+    "tamer_beast_blessing": {
+      "name": "야수의 가호"
+    },
+    "tamer_wild_roar": {
+      "name": "야성의 포효"
+    },
+    "tamer_healing_touch": {
+      "name": "치유의 손길"
+    },
+    "necromancer_raise_bones": {
+      "name": "뼈 소환"
+    },
+    "necromancer_frenzy": {
+      "name": "망자의 광란"
+    },
+    "necromancer_bone_explosion": {
+      "name": "뼈 폭발"
+    },
+    "necromancer_life_drain": {
+      "name": "생명 흡수"
+    },
+    "berserker_rampage": {
+      "name": "광란의 일격"
+    },
+    "paladin_holy_shield": {
+      "name": "신성한 방패"
+    },
+    "pyromancer_inferno": {
+      "name": "인페르노"
+    },
+    "archmage_meteor": {
+      "name": "메테오"
+    },
+    "assassin_assassinate": {
+      "name": "암살"
+    },
+    "venomancer_toxic_mist": {
+      "name": "독안개"
+    },
+    "cryomancer_absolute_zero": {
+      "name": "절대영도"
+    },
+    "frost_warden_glacier_wall": {
+      "name": "빙하의 벽"
+    },
+    "beastmaster_pack_hunt": {
+      "name": "무리 사냥"
+    },
+    "druid_rejuvenation": {
+      "name": "재생의 기도"
+    },
+    "bone_lord_legion": {
+      "name": "뼈의 군세"
+    },
+    "lich_death_curse": {
+      "name": "죽음의 저주"
+    }
+  },
+  "battleSkillEffect": {
+    "damage": "ATK×{{mult}} 피해",
+    "damageHits": "ATK×{{mult}} {{hits}}연타",
+    "damagePerMinion": "임시 스켈레톤 1체당 ATK×{{mult}} 피해 (스켈레톤 소멸)",
+    "forceAilment": "{{ailment}} 확정 부여",
+    "guaranteedCrit": "확정 치명타",
+    "lifesteal": "입힌 피해의 {{value}}% 회복",
+    "buff": "{{turns}}턴 동안 {{stat}}",
+    "heal": "최대 HP의 {{value}}% 회복",
+    "shield": "최대 HP의 {{value}}% 실드",
+    "summon": "스켈레톤 {{count}}체를 {{turns}}턴 소환",
+    "cleanse": "자신의 독·칠·빙결 해제",
+    "reduceCooldowns": "다른 전투 스킬 발동을 {{turns}}턴 앞당김",
+    "timing": "{{first}}턴째 발동, 이후 {{cooldown}}턴마다",
+    "timingFree": "{{first}}턴째 발동, 이후 {{cooldown}}턴마다 (행동을 소모하지 않음)",
+    "unlock": "Lv{{level}}에 습득",
+    "stat": {
+      "atkPct": "ATK +{{value}}%",
+      "attackSpeedPct": "공격 속도 +{{value}}%",
+      "minionAttackSpeedPct": "스켈레톤 공격 속도 +{{value}}%",
+      "evasion": "회피 +{{value}}",
+      "enemyDamageTakenPct": "적의 받는 피해 +{{value}}%"
+    },
+    "ailment": {
+      "poison": "독",
+      "ignite": "발화",
+      "chill": "칠",
+      "freeze": "빙결"
+    }
+  },
+  "battleSkillScreen": {
+    "title": "전투 스킬",
+    "help": "전투 중 일정 턴마다 자동으로 발동합니다. 발동하는 턴에는 일반 공격 대신 스킬을 사용합니다. 같은 턴에 여러 개가 가능하면 위 슬롯이 우선됩니다.",
+    "slot": "슬롯 {{n}}",
+    "empty": "비어 있음",
+    "remove": "해제",
+    "locked": "미습득",
+    "turnsLeft": "{{turns}}턴 후",
+    "ready": "다음 턴",
+    "selectSlotHint": "슬롯을 선택한 뒤 아래 스킬을 탭해 장착합니다"
+  },
+  "passiveEffectText": {
+    "low_hp_damage_more_pct": "HP가 낮을수록 주는 피해 증가 (최대 {{value}}% more)",
+    "critical_chance": "치명타 확률 +{{value}}%",
+    "critical_damage": "치명타 피해 +{{value}}%",
+    "attack_speed_pct": "공격 속도 +{{value}}%",
+    "lifestealPct": "입힌 피해의 {{value}}% 흡수",
+    "block_chance": "블록 확률 +{{value}}%",
+    "hp_on_taken_hit": "피격 시 HP {{value}} 회복",
+    "retaliate_def_pct": "피격 시 DEF의 {{value}}%로 반격",
+    "hp_increased_pct": "최대 HP +{{value}}%",
+    "def_increased_pct": "DEF +{{value}}%",
+    "atk_increased_pct": "ATK +{{value}}%",
+    "ignite_chance": "발화 확률 +{{value}}%",
+    "ignite_damage_pct": "발화 피해 +{{value}}%",
+    "ignite_spread": "적 처치 시 발화가 다음 적에게 옮겨붙음",
+    "ignite_duration_pct": "발화 시간 +{{value}}%",
+    "ignite_damage_more_pct": "발화 피해 {{value}}% more",
+    "skill_damage_pct": "전투 스킬 피해 +{{value}}%",
+    "skill_cooldown_reduction": "전투 스킬 간격 -{{value}}턴",
+    "critical_lifesteal_pct": "치명타 시 피해의 {{value}}% 흡수",
+    "hp_on_crit": "치명타 시 HP {{value}} 회복",
+    "poison_duration": "독 지속 +{{value}}턴",
+    "poison_damage_pct": "독 피해 +{{value}}%",
+    "poison_lifesteal": "독 피해의 {{value}}% 흡수",
+    "poison_chance": "독 확률 +{{value}}%",
+    "poison_damage_more_pct": "독 피해 {{value}}% more",
+    "chill_freeze_damage_mult": "칠/빙결 상태 적에게 피해 x{{value}}",
+    "chill_effect_pct": "칠 효과 +{{value}}%",
+    "freeze_chance": "빙결 확률 +{{value}}%",
+    "freeze_duration_pct": "빙결 시간 +{{value}}%",
+    "shield": "실드 +{{value}}",
+    "shield_recharge_pct": "실드 재충전 초당 {{value}}%",
+    "shield_recharge_delay_ms": "피격 후 {{seconds}}초 뒤 재충전 시작",
+    "chill_resist_pct": "칠 저항 +{{value}}%",
+    "freeze_resist_pct": "빙결 저항 +{{value}}%",
+    "shield_increased_pct": "실드 +{{value}}%",
+    "pet_effect_pct": "펫 효과 +{{value}}%",
+    "pet_drop_rate_pct": "펫 획득률 +{{value}}%",
+    "hp_regen_pct": "초당 최대 HP의 {{value}}% 회복",
+    "hp_on_hit": "적중 시 HP {{value}} 회복",
+    "damage_defer_pct": "받는 피해의 {{value}}% 지연",
+    "minion_count": "스켈레톤 {{signed}}체",
+    "minion_attack_speed_pct": "스켈레톤 공격 속도 +{{value}}%",
+    "minion_damage_pct": "스켈레톤 피해 +{{value}}%",
+    "minion_damage_more_pct": "스켈레톤 피해 {{value}}% more",
+    "enemy_damage_taken_pct": "적이 받는 피해 +{{value}}% (저주)",
+    "pet_attacks": "펫도 함께 공격 (ATK는 본인의 60%)"
+  },
+  "advancedClasses": {
+    "berserker": {
+      "name": "버서커",
+      "tagline": "HP가 줄수록 강해지는 무모한 전사"
+    },
+    "paladin": {
+      "name": "팔라딘",
+      "tagline": "블록과 반격으로 버티는 성기사"
+    },
+    "pyromancer": {
+      "name": "파이로맨서",
+      "tagline": "발화를 퍼뜨리는 불꽃의 술사"
+    },
+    "archmage": {
+      "name": "아크메이지",
+      "tagline": "전투 스킬을 극한 대마도사"
+    },
+    "assassin": {
+      "name": "어쌔신",
+      "tagline": "치명타로 일격을 노리는 암살자"
+    },
+    "venomancer": {
+      "name": "베노맨서",
+      "tagline": "독을 겹겹이 쌓는 독술사"
+    },
+    "cryomancer": {
+      "name": "크라이오맨서",
+      "tagline": "얼어붙은 적을 부수는 빙술사"
+    },
+    "frost_warden": {
+      "name": "빙벽의 마도사",
+      "tagline": "얼음 실드로 몸을 지키는 수호자"
+    },
+    "beastmaster": {
+      "name": "비스트마스터",
+      "tagline": "펫과 함께 싸우는 야수 조련사"
+    },
+    "druid": {
+      "name": "드루이드",
+      "tagline": "재생의 힘으로 쓰러지지 않는 자연의 수호자"
+    },
+    "bone_lord": {
+      "name": "스켈레톤 로드",
+      "tagline": "뼈의 군세를 이끄는 사령의 장수"
+    },
+    "lich": {
+      "name": "리치",
+      "tagline": "저주로 적을 약화시키고 하수인에게 처치하게 하는 불사의 왕"
+    }
+  },
+  "advancedClassScreen": {
+    "title": "전직",
+    "help": "Lv{{level}}에 2개의 2차 직업 중 하나를 선택할 수 있습니다. 한 번 선택하면 변경할 수 없습니다.",
+    "passives": "패시브",
+    "skill": "전용 전투 스킬",
+    "choose": "{{name}}(으)로 전직",
+    "confirmTitle": "{{name}}(으)로 전직하시겠습니까?",
+    "confirmMessage": "한 번 선택하면 변경할 수 없습니다.",
+    "confirm": "전직하기",
+    "unlockAt": "Lv{{level}}",
+    "done": "{{name}}(으)로 전직했습니다!",
+    "locked": "Lv{{level}}에 전직 가능",
+    "ceremonyTitle": "전직!",
+    "ceremonyClose": "탭하여 닫기"
+  },
+  "modDetails": {
+    "blockRetaliate": "블록 시, 블록한 공격의 경감 전 피해의 {{value}}%로 반격 (적 DEF로 경감됨)",
+    "chillStacking": "칠 상태의 적에게 다시 칠을 걸면 중첩이 쌓임 (최대 {{max}}). 중첩당: 적 감속 +{{slow}}%, 칠/빙결 상태의 적에게 주는 피해 {{value}}% more. 칠이 끝나면 중첩이 사라짐",
+    "critOverflowToCritDamage": "치명타 확률 100% 초과 1%당 치명타 피해 +{{value}}% (초과 {{cap}}%까지)",
+    "igniteParallel": "발화가 덮어쓰이지 않고 최대 {{value}}중첩까지 동시에 탐 (중첩당 발화 피해 -{{reduce}}%)",
+    "overhealToShield": "최대 HP를 넘는 회복을 실드로 전환 (상한: 최대 HP의 {{value}}%, 원래 실드가 있으면 그 최대치 중 높은 쪽)",
+    "critAilmentDamage": "치명타로 건 독·발화에, 추가 치명타 피해의 {{value}}%를 배율로 적용 (기본 치명타 배율은 제외)",
+    "fireIceInc": "칠·빙결 상태의 적에게 건 발화의 피해 +{{value}}%. 발화 상태의 적에게 건 칠의 효과 +{{value}}%",
+    "critSkillCooldown": "자신의 공격이 치명타일 때 {{value}}% 확률로 전투 스킬의 다음 발동을 1턴 앞당김 (턴당 1회; 소환수·펫의 공격으로는 발동하지 않음)",
+    "tempMinionBurst": "일시 소환수가 시간이 다 되어 사라질 때 ATK의 {{value}}%로 폭발",
+    "keystoneCompass": "패시브 「{{keystone}}」와 그 주변 {{radius}}칸의 노드를 시작점과 연결되지 않아도 찍을 수 있음. 해제하면 연결되지 않은 노드는 반환됨",
+    "kingSlam": "5회 공격마다 ATK×3의 추격",
+    "royalRoar": "3회 공격마다 자신의 독·칠을 해제",
+    "followUpAttack": "공격할 때마다 ATK의 {{value}}%로 추격 (치명타와 관계없이 발동)",
+    "directDamageLess": "일반 공격·추격·전투 스킬로 직접 주는 피해 {{value}}% less. 독·발화 피해, 반격, 소환수·펫의 공격에는 적용되지 않음"
+  },
+  "pvp": {
+    "title": "PvP",
+    "ratingLabel": "레이트",
+    "record": "{{wins}}승 {{losses}}패 {{draws}}무",
+    "skip": "건너뛰기",
+    "ranking": "PvP 랭킹",
+    "resume": "이전 대전 보기",
+    "provisionalNote": "레이트는 잠정입니다. 1시간마다 판정되어 확정되고 랭킹에 실립니다",
+    "error": {
+      "updateRequired": "앱을 최신 버전으로 업데이트해 주세요",
+      "invalidBuild": "이 빌드는 대전에 사용할 수 없다고 판정되었습니다. 장비나 패시브를 바꾸면 다시 판정됩니다",
+      "dailyLimit": "오늘의 대전은 끝났습니다. 내일 다시 도전해 주세요",
+      "noOpponent": "지금 대전할 수 있는 상대가 없습니다. 잠시 후 다시 시도해 주세요",
+      "rateLimited": "잠시 후 다시 시도해 주세요",
+      "network": "연결할 수 없습니다. 네트워크를 확인해 주세요",
+      "generic": "오류가 발생했습니다"
+    },
+    "season": "Season {{season}}",
+    "provisional": "잠정",
+    "confirmedShort": "확정 {{rating}}",
+    "rank": "전체 {{rank}}위",
+    "streak": "{{count}}연승 중",
+    "todayLabel": "오늘의 도전",
+    "resetAt": "{{time}}에 회복",
+    "findOpponent": "상대 찾기",
+    "findOpponentSub": "레이트가 비슷한 상대와 자동으로 싸웁니다",
+    "searching": "상대를 찾는 중…",
+    "noTickets": "오늘의 도전은 끝났습니다",
+    "recent": "최근 대전",
+    "tapToReplay": "탭하여 리플레이",
+    "recentSub": "{{className}} Lv.{{level}} · {{seconds}}초",
+    "short": {
+      "win": "승",
+      "lose": "패",
+      "draw": "무"
+    },
+    "rules": {
+      "title": "PvP 규칙",
+      "win": "상대의 HP를 먼저 0으로 만든 쪽이 승리",
+      "suddenDeath": "{{start}}초가 지나면 서든데스. 서로 주는 피해가 1초마다 {{pct}}%씩 늘어납니다",
+      "timeout": "{{limit}}초 안에 승부가 나지 않으면, 남은 HP 비율이 높은 쪽이 승리",
+      "draw": "서로의 HP가 동시에 0이 되면 무승부"
+    },
+    "suddenDeath": "서든데스　피해 +{{pct}}%",
+    "replay": "리플레이",
+    "replayDelta": "당시 레이트 변동",
+    "log": {
+      "attack": "{{name}}의 공격! {{target}}에게 {{damage}} 피해!",
+      "critical": "{{name}}의 치명타! {{target}}에게 {{damage}} 피해!",
+      "minionAttack": "{{name}}의 스켈레톤 공격! {{target}}에게 {{damage}} 피해!",
+      "minionCritical": "{{name}}의 스켈레톤 치명타! {{target}}에게 {{damage}} 피해!",
+      "minionBurst": "{{name}}의 스켈레톤이 폭발! {{target}}에게 {{damage}} 피해!",
+      "petAttack": "{{pet}}의 공격! {{target}}에게 {{damage}} 피해!",
+      "petCritical": "{{pet}}의 치명타! {{target}}에게 {{damage}} 피해!",
+      "skillHit": "【{{skill}}】 {{target}}에게 {{damage}} 피해!",
+      "evaded": "{{target}}이(가) {{name}}의 공격을 회피!",
+      "blocked": "{{target}}이(가) {{name}}의 공격을 블록!",
+      "skillCast": "{{name}}의 【{{skill}}】 발동!",
+      "poison": "{{target}}이(가) 독에 걸렸다!",
+      "ignite": "{{target}}이(가) 발화했다!",
+      "chill": "{{target}}이(가) 칠 상태!",
+      "freeze": "{{target}}이(가) 빙결 상태!",
+      "suddenDeath": "서든데스! 서로 주는 피해가 계속 늘어난다",
+      "defeated": "{{name}}이(가) 쓰러졌다!",
+      "timeout": "시간 종료! 남은 HP 비율로 결착"
+    },
+    "resultLine": {
+      "win": "{{name}}에게 승리! ({{seconds}}초)",
+      "lose": "{{name}}에게 패배 ({{seconds}}초)",
+      "draw": "{{name}}와(과) 동시에 쓰러졌다 ({{seconds}}초)",
+      "timeout": "시간 종료・남은 HP 비율로 결착"
+    },
+    "stats": {
+      "dealt": "준 피해",
+      "taken": "받은 피해",
+      "maxHit": "최대 일격",
+      "skills": "스킬 발동",
+      "skillsValue": "{{count}}회"
+    },
+    "streakWin": "{{count}}연승!",
+    "lossHint": "상대: {{className}} · 받은 상태 이상: {{ailments}}",
+    "lossHintPlain": "상대: {{className}}",
+    "ailment": {
+      "poison": "독",
+      "ignite": "발화",
+      "chill": "칠",
+      "freeze": "빙결"
+    },
+    "oneMore": "한 판 더",
+    "oneMoreSub": "남은 {{remaining}} / {{limit}}",
+    "toLobby": "로비로"
   }
 }

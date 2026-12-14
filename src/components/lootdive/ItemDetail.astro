@@ -2,10 +2,13 @@
 import GameLayout from '../../layouts/GameLayout.astro'
 import { dungeonName, itemName, monsterName, slotName } from '../../data/lootdive/i18n'
 import { getModDescription } from '../../data/lootdive/modDescription'
+import { itemIconPath } from '../../data/lootdive/itemIcon'
 import {
   getDungeonSources,
   getMonsterSources,
   isCommonDrop,
+  isEndContentUnique,
+  END_CONTENT_UNIQUE_INFO,
 } from '../../data/lootdive/dropIndex'
 import { t, localeHref, type Lang } from '../../i18n/site'
 
@@ -27,12 +30,10 @@ const { lang, item } = Astro.props
 const gameSlug = 'lootdive'
 const base = `/${gameSlug}`
 
-const iconSlug =
-  item.slot === 'weapon' && item.weaponType === 'staff' ? 'staff' : item.slot
 
 const monsterSources = getMonsterSources(item.id)
 const dungeonSources = getDungeonSources(item.id).sort(
-  (a, b) => b.dropRate - a.dropRate
+  (a, b) => (b.dropRate ?? 0) - (a.dropRate ?? 0)
 )
 const itemIsCommon = isCommonDrop(item.id)
 const hasSources =
@@ -57,7 +58,7 @@ const description = hasSources
   </a>
 
   <div class="mt-4 flex items-start gap-6">
-    <img src={`/${gameSlug}/images/items/${iconSlug}.png`} alt={name} class="w-24 h-24 md:w-32 md:h-32 object-contain" />
+    <img src={itemIconPath(item, gameSlug)} alt={name} class="w-24 h-24 md:w-32 md:h-32 object-contain" />
     <div class="flex-1 min-w-0">
       <h1 class="text-2xl md:text-3xl font-semibold mb-2">{name}</h1>
       <p class="text-xs text-[var(--color-text-muted)] mb-4">
@@ -123,12 +124,20 @@ const description = hasSources
                       <span class="ml-2 text-[10px] text-[var(--color-text-muted)]">{t(lang, 'items.dungeonExclusive')}</span>
                     )}
                   </span>
-                  <span class="text-xs text-[var(--color-text-muted)]">{s.dropRate}%</span>
+                  {s.dropRate !== null && (
+                    <span class="text-xs text-[var(--color-text-muted)]">{s.dropRate}%</span>
+                  )}
                 </a>
               </li>
             ))}
           </ul>
         </div>
+      )}
+
+      {isEndContentUnique(item.id) && (
+        <p class="text-xs text-[var(--color-text-muted)] mb-2">
+          {t(lang, 'items.endContentUniqueNote', END_CONTENT_UNIQUE_INFO)}
+        </p>
       )}
 
       {itemIsCommon && (

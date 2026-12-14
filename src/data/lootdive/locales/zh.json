@@ -17,7 +17,8 @@
     "none": "无",
     "unequipped": "空",
     "items": "件物品",
-    "ticket": "入场券"
+    "ticket": "入场券",
+    "all": "全部"
   },
   "characterSelect": {
     "title": "LootDive",
@@ -28,7 +29,8 @@
     "slotLimitTitle": "角色位已满",
     "slotLimitMessage": "角色位已满 ({{current}}/{{max}})",
     "deleteConfirmTitle": "删除角色",
-    "deleteConfirmMessage": "确定删除「{{name}}」？\n此操作无法撤销。"
+    "deleteConfirmMessage": "确定删除「{{name}}」？\n此操作无法撤销。",
+    "continueAs": "以 {{name}} 继续冒险"
   },
   "characterCreate": {
     "nameLabel": "角色名称",
@@ -39,17 +41,19 @@
       "elementalist": "元素师",
       "ranger": "游侠",
       "frostmage": "霜冻法师",
-      "tamer": "驯兽师"
+      "tamer": "驯兽师",
+      "necromancer": "死灵法师"
     },
     "classAbility": "职业能力",
     "ability": {
-      "igniteChance": "点燃几率 {{value}}%",
+      "igniteChance": "燃烧几率 {{value}}%",
       "criticalChance": "暴击率 {{value}}%",
       "attackSpeedPct": "攻击速度 +{{value}}%",
-      "poisonChance": "中毒几率 {{value}}%",
-      "chillChance": "冰缓概率 {{value}}%",
+      "poisonChance": "毒几率 {{value}}%",
+      "chillChance": "冰缓几率 {{value}}%",
       "petDropRatePct": "宠物掉落率 +{{value}}%",
-      "petEffectMultiplier": "宠物效果 ×{{value}}"
+      "petEffectMultiplier": "宠物效果 ×{{value}}",
+      "minionCount": "{{value}} 只骷髅代为攻击（本人不攻击）"
     },
     "initialStats": "初始属性"
   },
@@ -63,9 +67,18 @@
       "encyclopedia": "图鉴",
       "shop": "商店",
       "uberTree": "Uber",
-      "pets": "宠物"
+      "pets": "宠物",
+      "craft": "刻印",
+      "battleSkills": "战斗技能",
+      "advancedClass": "转职",
+      "passive": "被动",
+      "more": "更多",
+      "battleSkillsCard": "战斗技能"
     },
-    "renameCharacter": "重命名角色"
+    "renameCharacter": "重命名角色",
+    "changeCharacter": "切换角色",
+    "adventureStart": "出发冒险",
+    "pvpLeft": "剩余{{count}}次"
   },
   "pets": {
     "pet_slime": {
@@ -78,7 +91,7 @@
     },
     "pet_killer_bee": {
       "name": "Lil' Bee",
-      "buff": "中毒几率 +15%"
+      "buff": "毒几率 +15%"
     },
     "pet_gargoyle": {
       "name": "Gargoyle Chick",
@@ -86,11 +99,11 @@
     },
     "pet_goblin_shaman": {
       "name": "Little Shaman",
-      "buff": "点燃几率 +15%"
+      "buff": "燃烧几率 +15%"
     },
     "pet_ice_witch": {
       "name": "Tiny Witch",
-      "buff": "冻结几率 +5%"
+      "buff": "冰冻几率 +5%"
     },
     "pet_goblin_king": {
       "name": "Petit King",
@@ -101,14 +114,14 @@
     "atkIncreasedPct": "ATK +{{value}}%",
     "defIncreasedPct": "DEF +{{value}}%",
     "attackSpeedPct": "攻击速度 +{{value}}%",
-    "poisonChance": "中毒几率 +{{value}}%",
-    "igniteChance": "点燃几率 +{{value}}%",
-    "freezeChance": "冻结几率 +{{value}}%",
+    "poisonChance": "毒几率 +{{value}}%",
+    "igniteChance": "燃烧几率 +{{value}}%",
+    "freezeChance": "冰冻几率 +{{value}}%",
     "hpRegen": "每秒回血 +{{value}}",
     "maxHp": "最大HP +{{value}}",
-    "freezeChanceCapPct": "冻结几率上限 +{{value}}%",
-    "critChancePct": "暴击几率 +{{value}}%",
-    "lifestealPct": "生命偷取 +{{value}}%",
+    "freezeChanceCapPct": "冰冻几率上限 +{{value}}%",
+    "critChancePct": "暴击率 +{{value}}%",
+    "lifestealPct": "吸血 +{{value}}%",
     "separator": ", ",
     "multiplierSuffix": "（×{{value}}）"
   },
@@ -142,7 +155,15 @@
     "selectStartFloor": "选择起始楼层",
     "startFloorLabel": "起始楼层 {{floor}}",
     "startButton": "开始",
-    "cancelButton": "取消"
+    "cancelButton": "取消",
+    "lastCleared": "最近通关",
+    "best": "最高 {{floor}}F",
+    "tabNormal": "普通",
+    "tabRush": "异次元突袭",
+    "tabUber": "Boss",
+    "tabCorridor": "回廊",
+    "shortTitle": "地下城",
+    "lockedUber": "击败异次元突袭的Boss后解锁"
   },
   "encyclopedia": {
     "title": "图鉴",
@@ -212,7 +233,10 @@
     "totalItems": "总物品数（{{count}}）",
     "noItems": "无物品",
     "pets": "获得宠物",
-    "returnButton": "返回主页"
+    "returnButton": "返回主页",
+    "again": "再来一次",
+    "toHome": "返回主页",
+    "viewItems": "查看物品"
   },
   "inventory": {
     "title": "背包",
@@ -265,6 +289,14 @@
       "spanish": "Español",
       "french": "Français",
       "german": "Deutsch",
+      "chineseTraditional": "繁體中文",
+      "portuguese": "Português (Brasil)",
+      "russian": "Русский",
+      "indonesian": "Bahasa Indonesia",
+      "thai": "ไทย",
+      "vietnamese": "Tiếng Việt",
+      "italian": "Italiano",
+      "turkish": "Türkçe",
       "current": "当前: {{language}}"
     },
     "sound": {
@@ -345,23 +377,23 @@
   "status": {
     "title": "状态",
     "tapForDetails": "点击查看详情",
-    "critRate": "Crit 率",
-    "critDamage": "Crit DMG",
+    "critRate": "暴击率",
+    "critDamage": "暴击伤害",
     "poisonChance": "毒",
     "poisonDamage": "毒伤害",
-    "poisonDamageMore": "毒伤害加成",
-    "poisonMaxStacks": "毒层数",
+    "poisonDamageMore": "毒伤害more",
+    "poisonDuration": "毒持续",
     "poisonDamageReduction": "中毒减伤",
     "poisonLifesteal": "毒吸血",
     "noDirectDamage": "无直接伤害",
     "hpRegen": "HP 回复",
     "hpOnHit": "命中回 HP",
-    "hpOnCrit": "Crit 回 HP",
+    "hpOnCrit": "暴击回 HP",
     "hpOnTakenHit": "受击回 HP",
     "maxShield": "最大护盾",
     "shieldBase": "护盾",
-    "shieldIncreased": "护盾Inc",
-    "shieldMore": "护盾More",
+    "shieldIncreased": "护盾inc",
+    "shieldMore": "护盾more",
     "shieldOn10Attacks": "10击护盾",
     "shieldRecharge": "护盾重构",
     "shieldRechargeDelay": "护盾延迟",
@@ -372,31 +404,35 @@
     "repeatHitDamageReduction": "连击减伤",
     "lowHpDamageReduction": "低HP减伤",
     "chillResist": "冰缓抗性",
-    "freezeResist": "冻结抗性",
+    "freezeResist": "冰冻抗性",
     "poisonResist": "毒抗性",
     "autoCleanse": "自动净化",
     "retaliateDef": "DEF反击",
     "damageDefer": "伤害延迟",
     "damageReduction": "减伤",
     "attackSpeed": "攻击速度",
-    "attackSpeedMore": "攻速加成",
+    "attackSpeedMore": "攻速more",
     "finalAttackSpeed": "最终攻速",
-    "igniteChance": "点燃几率",
-    "igniteDamage": "点燃伤害",
-    "igniteDamageMore": "点燃加成",
-    "igniteDuration": "点燃持续",
-    "igniteTickSpeed": "点燃速度",
-    "igniteLifesteal": "点燃吸血",
-    "chillChance": "冰缓概率",
+    "igniteChance": "燃烧几率",
+    "igniteDamage": "燃烧伤害",
+    "igniteDamageMore": "燃烧more",
+    "igniteDuration": "燃烧持续",
+    "igniteTickSpeed": "燃烧速度",
+    "igniteLifesteal": "燃烧吸血",
+    "chillChance": "冰缓几率",
     "chillEffect": "冰缓效果",
-    "freezeChance": "冻结概率",
+    "freezeChance": "冰冻几率",
     "chillDuration": "冰缓持续",
-    "freezeDuration": "冻结持续",
+    "freezeDuration": "冰冻持续",
     "perSecond": "/秒",
     "on": "开",
     "off": "关",
     "max": "MAX",
-    "evasion": "闪避"
+    "evasion": "闪避",
+    "minionCount": "召唤数",
+    "minionAtk": "召唤ATK",
+    "minionAttackSpeed": "召唤攻速",
+    "petAtk": "宠物 ATK"
   },
   "equipment": {
     "title": "装备",
@@ -418,8 +454,8 @@
     "hp_regen": "回复",
     "hp_regen_pct": "HP 回复",
     "poison_chance": "毒",
-    "critical_chance": "Crit",
-    "critical_damage": "Crit DMG",
+    "critical_chance": "暴击",
+    "critical_damage": "暴击伤害",
     "atk_increased_pct": "ATK",
     "def_increased_pct": "DEF",
     "hp_increased_pct": "HP",
@@ -432,12 +468,12 @@
     "atk_more_pct": "ATK more",
     "def_more_pct": "DEF more",
     "hp_more_pct": "HP more",
-    "everyTurnHpRegen": "每回合 +{{value}} HP",
-    "everyTurnHpRegenPct": "每回合 +{{value}}% HP",
-    "ignite_chance": "点燃",
-    "ignite_duration_pct": "点燃持续",
-    "ignite_tick_speed_pct": "点燃速度",
-    "ignite_damage_pct": "点燃 DMG",
+    "everyTurnHpRegen": "每秒 +{{value}} HP",
+    "everyTurnHpRegenPct": "每秒 +{{value}}% HP",
+    "ignite_chance": "燃烧",
+    "ignite_duration_pct": "燃烧持续",
+    "ignite_tick_speed_pct": "燃烧速度",
+    "ignite_damage_pct": "燃烧伤害",
     "hp_regen_to_atk_pct": "回复转换",
     "time_atk_inc_pct": "ATK/5秒",
     "time_def_inc_pct": "DEF/5秒",
@@ -455,37 +491,37 @@
     "warlord_enrage": "战神之怒",
     "chill_chance": "冰缓",
     "chill_effect_pct": "冰缓效果",
-    "chill_duration_pct": "冰缓时间",
-    "freeze_chance": "冻结",
-    "freeze_duration_pct": "冻结时间",
-    "ignite_resist_pct": "发火耐性",
+    "chill_duration_pct": "冰缓持续",
+    "freeze_chance": "冰冻",
+    "freeze_duration_pct": "冰冻持续",
+    "ignite_resist_pct": "燃烧抗性",
     "evasion_increased_pct": "闪避",
     "evasion_more_pct": "闪避 more",
-    "evasion": "EVA",
+    "evasion": "闪避",
     "hp_on_taken_hit": "受击HP",
-    "ignite_lifesteal": "燃烧吸收",
+    "ignite_lifesteal": "燃烧吸血",
     "shield_on_evade_streak_hit_pct": "闪避护盾",
     "atk": "ATK",
     "def": "DEF",
     "hp": "HP",
     "auto_cleanse_interval_ms": "自动净化",
     "block_chance": "格挡",
-    "chill_freeze_damage_mult": "寒冷/冻结伤害",
-    "chill_resist_pct": "寒冷抗性",
-    "critical_lifesteal_pct": "暴击吸收",
-    "freeze_resist_pct": "冻结抗性",
+    "chill_freeze_damage_mult": "冰缓/冰冻伤害",
+    "chill_resist_pct": "冰缓抗性",
+    "critical_lifesteal_pct": "暴击吸血",
+    "freeze_resist_pct": "冰冻抗性",
     "hp_to_shield": "HP转护盾",
     "ignite_damage_more_pct": "燃烧more",
     "ignite_damage_reduction": "燃烧减伤",
     "ignite_spread": "燃烧扩散",
     "ignite_stacking_damage": "燃烧叠加",
-    "lifestealPct": "生命偷取",
+    "lifestealPct": "吸血",
     "low_hp_damage_reduction_pct": "低HP减伤",
     "no_direct_damage": "无直接伤害",
     "pet_drop_rate_pct": "宠物掉落",
     "pet_effect_pct": "宠物效果",
-    "poison_lifesteal": "毒吸收",
-    "poison_max_stacks": "毒层数",
+    "poison_lifesteal": "毒吸血",
+    "poison_duration": "毒持续",
     "poison_resist_pct": "毒抗性",
     "repeat_hit_damage_reduction_pct": "连续受击减伤",
     "retaliate_def_pct": "DEF反击",
@@ -495,7 +531,18 @@
     "shield_more_pct": "护盾more",
     "shield_on_10_attacks_pct": "10击护盾",
     "shield_recharge_delay_ms": "护盾延迟",
-    "shield_recharge_pct": "护盾重构"
+    "shield_recharge_pct": "护盾重构",
+    "block_retaliate_pct": "报复",
+    "chill_stacking": "永冻",
+    "crit_overflow_to_crit_damage": "处刑",
+    "ignite_parallel": "烬灭",
+    "overheal_to_shield": "世界树的加护",
+    "crit_ailment_damage_pct": "折磨",
+    "fire_ice_inc_pct": "相克",
+    "crit_skill_cooldown_pct": "秘术",
+    "temp_minion_burst_pct": "葬送",
+    "keystone_compass": "虚空",
+    "direct_damage_less_pct": "直接伤害less"
   },
   "dungeon": {
     "floors": "{{count}} 层",
@@ -577,28 +624,28 @@
       "description": "世界尽头的最终疆域。终极存在等待着。"
     },
     "dimensional_rush_1": {
-      "name": "次元突袭 I",
-      "description": "次元迷宫。在50层击败哥布林王。"
+      "name": "异次元突袭 I",
+      "description": "异次元迷宫。在50层击败哥布林王。"
     },
     "dimensional_rush_2": {
-      "name": "次元突袭 II",
-      "description": "次元迷宫。在70层击败山贼首领。"
+      "name": "异次元突袭 II",
+      "description": "异次元迷宫。在70层击败山贼首领。"
     },
     "dimensional_rush_3": {
-      "name": "次元突袭 III",
-      "description": "次元迷宫。在90层击败吸血鬼。"
+      "name": "异次元突袭 III",
+      "description": "异次元迷宫。在90层击败吸血鬼。"
     },
     "dimensional_rush_4": {
-      "name": "次元突袭 IV",
-      "description": "次元迷宫。在110层击败海妖。"
+      "name": "异次元突袭 IV",
+      "description": "异次元迷宫。在110层击败海妖。"
     },
     "dimensional_rush_5": {
-      "name": "次元突袭 V",
-      "description": "次元迷宫。在120层击败魔王。"
+      "name": "异次元突袭 V",
+      "description": "异次元迷宫。在120层击败魔王。"
     },
     "dimensional_rush_6": {
-      "name": "次元突袭 VI",
-      "description": "最终次元层。在200层击败真正的最终Boss。"
+      "name": "异次元突袭 VI",
+      "description": "异次元迷宫·最终层。在200层击败真·最终Boss。"
     },
     "dimensional_corridor": {
       "name": "次元回廊",
@@ -610,7 +657,7 @@
     },
     "uber_uber_goblin_king": {
       "name": "UberUber 哥布林王",
-      "description": "究极觉醒的哥布林王。"
+      "description": "究极觉醒的哥布林王。仅打败所有Uber Boss者方可挑战。"
     },
     "uber_uber_bandit_leader": {
       "name": "UberUber 山贼首领",
@@ -622,7 +669,7 @@
     },
     "uber_bandit_leader": {
       "name": "Uber 山贼首领",
-      "description": "被次元力量强化的山贼首领。"
+      "description": "被异次元力量强化的山贼首领。"
     },
     "uber_vampire": {
       "name": "Uber 吸血鬼",
@@ -630,15 +677,19 @@
     },
     "uber_kraken": {
       "name": "Uber 海妖",
-      "description": "统治次元之海的巨大生物。"
+      "description": "统治异次元之海的巨大生物。"
     },
     "uber_demon_lord": {
       "name": "Uber 魔王",
-      "description": "被次元力量复活的魔王。"
+      "description": "被异次元力量复活的魔王。"
     },
     "uber_true_final_boss": {
       "name": "Uber 真·最终Boss",
       "description": "带来真正终结的存在。"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 魔王",
+      "description": "只在击退所有Uber与UberUber Boss者面前显现的超越次元的魔王。拥有惊人的再生力，半吊子的火力无法伤其分毫。"
     }
   },
   "items": {
@@ -1430,6 +1481,39 @@
     },
     "final_land_evasion_accessory": {
       "name": "终焉护符"
+    },
+    "uber_uber_demon_sigil": {
+      "name": "UberUber 业炎魔印"
+    },
+    "retaliation_bulwark": {
+      "name": "报复大盾"
+    },
+    "frost_sigil": {
+      "name": "霜之刻印"
+    },
+    "execution_blade": {
+      "name": "处刑之刃"
+    },
+    "annihilation_staff": {
+      "name": "烬灭之杖"
+    },
+    "world_tree_branch": {
+      "name": "世界树之枝"
+    },
+    "torment_fang": {
+      "name": "折磨之牙"
+    },
+    "duality_gauntlet": {
+      "name": "二元护手"
+    },
+    "arcane_step": {
+      "name": "秘法之步"
+    },
+    "funeral_shroud": {
+      "name": "送葬裹尸布"
+    },
+    "void_compass": {
+      "name": "虚空罗盘"
     }
   },
   "monsters": {
@@ -1735,6 +1819,12 @@
     },
     "uber_true_final_boss": {
       "name": "Uber 真·最终Boss"
+    },
+    "uber_uber_demon_lord": {
+      "name": "UberUber 魔王"
+    },
+    "kelpy": {
+      "name": "凯尔派"
     }
   },
   "skills": {
@@ -1769,11 +1859,11 @@
     "goblin_king": {
       "name": "哥布林怒吼",
       "shield": "虫群之盾",
-      "shieldDesc": "2回合内减伤20%，Crit和毒几率-50%",
-      "shieldDescUberUber": "减伤20%，Crit和毒几率-50%（战斗开始时永久生效）",
+      "shieldDesc": "2回合内减伤20%，暴击率和毒几率-50%",
+      "shieldDescUberUber": "减伤20%，暴击率和毒几率-50%（战斗开始时永久生效）",
       "warlord": "部落军阀",
-      "warlordDesc": "攻速+30%，命中回复500 HP（HP低于50%时触发）",
-      "warlordDescUberUber": "攻速+30%，命中回复500 HP（战斗开始时永久生效）",
+      "warlordDesc": "攻击速度+30%，命中回复500 HP（HP低于50%时触发）",
+      "warlordDescUberUber": "攻击速度+30%，命中回复500 HP（战斗开始时永久生效）",
       "kingsSlam": "国王重击",
       "kingsSlamDesc": "每10次攻击释放ATK×3的毁灭性一击",
       "kingsRoar": "国王咆哮",
@@ -1782,8 +1872,8 @@
     "bandit_leader": {
       "name": "捕兽夹",
       "bearTrap": "捕兽夹",
-      "bearTrapDesc": "玩家攻速-30%持续2回合",
-      "bearTrapDescUberUber": "玩家攻速-30%（战斗开始时永久生效）",
+      "bearTrapDesc": "玩家攻击速度-30%持续2回合",
+      "bearTrapDescUberUber": "玩家攻击速度-30%（战斗开始时永久生效）",
       "nightAmbush": "夜袭",
       "nightAmbushDesc": "下次攻击伤害+40%",
       "shadowBind": "暗影束缚",
@@ -1808,15 +1898,15 @@
       "tsunami": "海啸",
       "tsunamiDesc": "下次攻击+50%伤害，玩家1回合内受伤+30%",
       "deepEmbrace": "深渊拥抱",
-      "deepEmbraceDesc": "攻速-20%，治疗-30%持续3回合（HP低于50%时触发）",
+      "deepEmbraceDesc": "攻击速度-20%，治疗-30%持续3回合（HP低于50%时触发）",
       "abyssalEbb": "深渊退潮",
-      "abyssalEbbDesc": "攻速-15%持续2回合",
+      "abyssalEbbDesc": "攻击速度-15%持续2回合",
       "tentacleFlurry": "触手乱打",
-      "tentacleFlurryDesc": "每第10次攻击变为10连击",
+      "tentacleFlurryDesc": "每第10次攻击追加9次追击（共10连击，每次追击造成普通攻击1/3的伤害）",
       "frostAura": "深渊冰霜光环",
-      "frostAuraDesc": "攻击时对玩家施加寒冷和冻结",
+      "frostAuraDesc": "攻击时有10%几率使玩家冰冻，20%几率使玩家冰缓",
       "freezeResist": "深渊护甲",
-      "freezeResistDesc": "70%概率抵抗冻结尝试",
+      "freezeResistDesc": "70%几率抵抗冰冻尝试",
       "igniteResist": "潮湿余烬",
       "igniteResistDesc": "燃烧伤害减少三分之一"
     },
@@ -1827,7 +1917,9 @@
       "blackFlame": "黑焰印记",
       "blackFlameDesc": "永久获得+10%减伤（HP低于50%时触发）",
       "crown": "毁灭之冠",
-      "crownDesc": "启用命中回复HP（HP低于50%时触发）"
+      "crownDesc": "启用命中回复HP（HP低于50%时触发）",
+      "infernalWrath": "灭亡之刻",
+      "infernalWrathDesc": "经过一定时间后，魔王的攻击将随时间无止境地激化。若不能迅速击倒，再强的强者也终将被毁灭"
     },
     "true_final_boss": {
       "name": "终结",
@@ -1867,29 +1959,36 @@
     "warlordEnrage": "【战神之怒】发动！攻击速度+20%，命中回复HP+300",
     "chillApplied": "{{enemy}}被冰缓了！攻击速度降低！",
     "chillExpired": "{{enemy}}的冰缓状态解除了",
-    "freezeApplied": "{{enemy}}被冻结了！无法行动！",
-    "freezeExpired": "{{enemy}}的冻结状态解除了",
+    "freezeApplied": "{{enemy}}被冰冻了！无法行动！",
+    "freezeExpired": "{{enemy}}的冰冻状态解除了",
     "reflectedDamage": "{{enemy}} 的印记反弹了！你受到 {{damage}} 点伤害！",
     "deferredDamage": "延迟伤害 {{damage}}!",
     "retaliateDamage": "反击！对{{enemy}}造成{{damage}}点伤害！",
     "enemyHealRegen": "{{enemy}} 回复了 {{amount}} HP！",
-    "enemyHealOnHit": "{{enemy}} 吸取了 {{amount}} HP！",
-    "igniteApplied": "对 {{enemy}} 施加了点燃！（{{damage}} 伤害 × {{duration}}秒）",
-    "igniteSpread": "点燃传播到 {{enemy}}！（{{damage}} 伤害 × {{duration}}秒）",
-    "igniteDamage": "点燃伤害！{{enemy}} 受到 {{damage}} 点伤害！{{remaining}}{{ended}}",
+    "enemyHealOnHit": "{{enemy}} 通过吸血回复了 {{amount}} HP！",
+    "igniteApplied": "对 {{enemy}} 施加了燃烧！（{{damage}} 伤害 × {{duration}}秒）",
+    "igniteSpread": "燃烧传播到 {{enemy}}！（{{damage}} 伤害 × {{duration}}秒）",
+    "igniteDamage": "燃烧伤害！{{enemy}} 受到 {{damage}} 点伤害！{{remaining}}{{ended}}",
     "igniteRemaining": "（剩余{{seconds}}秒）",
-    "igniteEnded": "（点燃结束）",
+    "igniteEnded": "（燃烧结束）",
     "hpRegen": "HP回复！恢复了 {{amount}} HP！",
     "kingSlamHit": "【国王重击】爆发！对{{enemy}}造成{{damage}}伤害！",
     "twinBladeHit": "【双击之刃】追击！对{{enemy}}造成{{damage}}伤害！",
     "royalRoar": "【王者咆哮】发动！解除中毒与冰缓状态！",
     "evaded": "闪避了{{enemy}}的攻击！",
     "blocked": "格挡！你挡住了{{enemy}}的攻击！",
-    "chillAppliedPlayer": "玩家陷入寒冷状态！攻击速度下降！",
-    "freezeAppliedPlayer": "玩家被冻结！无法行动！"
+    "chillAppliedPlayer": "玩家陷入冰缓状态！攻击速度下降！",
+    "freezeAppliedPlayer": "玩家被冰冻！无法行动！",
+    "engraveDrop": "获得了{{name}}的刻印！",
+    "minionAttack": "骷髅{{label}}攻击！{{enemy}} 受到 {{damage}} 点伤害！",
+    "minionCriticalHit": "骷髅{{label}}暴击！{{enemy}} 受到 {{damage}} 点伤害！",
+    "skillCast": "【{{skill}}】发动！",
+    "skillHit": "【{{skill}}】{{enemy}} 受到 {{damage}} 点伤害！",
+    "petAttack": "{{pet}}攻击！{{enemy}} 受到 {{damage}} 点伤害！",
+    "petCriticalHit": "{{pet}}暴击！{{enemy}} 受到 {{damage}} 点伤害！"
   },
   "passiveTree": {
-    "title": "被动技能树",
+    "title": "被动树",
     "skillPoints": "SP：{{count}}",
     "zoomHint": "捏合缩放 / 双击重置",
     "unlocked": "已解锁",
@@ -1900,7 +1999,42 @@
     "respecButton": "洗点（消耗：{{count}}）",
     "noRespecToken": "没有洗点道具",
     "cannotRespec": "其他节点依赖此节点",
-    "startHere": "起点"
+    "startHere": "起点",
+    "a11y": {
+      "sectionAvailable": "可学习的节点",
+      "sectionUnlocked": "已学习的节点",
+      "sectionLocked": "未解锁的节点",
+      "sectionCount": "{{count}} 个",
+      "statusUnlocked": "已学习",
+      "statusAvailable": "可学习",
+      "statusLocked": "未学习",
+      "requirement": "前置节点：{{names}}",
+      "requirementOr": " 或 ",
+      "unlockHint": "双击以学习",
+      "refundHint": "双击以重置",
+      "announceUnlocked": "已学习 {{name}}。剩余点数 {{points}}",
+      "announceRefunded": "已重置 {{name}}。剩余点数 {{points}}",
+      "showLocked": "显示未解锁的节点（{{count}} 个）",
+      "hideLocked": "隐藏未解锁的节点",
+      "summary": "SP {{points}}。已学习 {{unlocked}} 个。可学习 {{available}} 个",
+      "uberSummary": "Uber 点数 {{points}}。已解锁 {{unlocked}} 个。可解锁 {{available}} 个",
+      "uberPoints": "Uber 点数 {{count}}",
+      "switchToList": "切换到列表视图",
+      "switchToMap": "切换到树状视图",
+      "distance": "还差 {{count}} 个节点",
+      "nodeNameWithArea": "{{name}}（{{area}}）",
+      "areaWithIndex": "{{area}}{{index}}",
+      "compass": {
+        "n": "北",
+        "ne": "东北",
+        "e": "东",
+        "se": "东南",
+        "s": "南",
+        "sw": "西南",
+        "w": "西",
+        "nw": "西北"
+      }
+    }
   },
   "passiveNodes": {
     "start": {
@@ -1960,8 +2094,8 @@
       "description": "毒伤害 +20%"
     },
     "poison_13": {
-      "name": "毒叠加强化",
-      "description": "毒可叠加至2层"
+      "name": "毒层数强化",
+      "description": "毒持续 +1 回合"
     },
     "poison_a1": {
       "name": "深渊之毒",
@@ -1969,7 +2103,7 @@
     },
     "poison_a2": {
       "name": "毒之极致",
-      "description": "毒层数 +3（最多5层）"
+      "description": "毒持续 +1 回合"
     },
     "poison_b1": {
       "name": "毒之守护",
@@ -2005,11 +2139,11 @@
     },
     "crit_1": {
       "name": "暴击基础",
-      "description": "ATK +15，HP +10，Crit 几率 +3%"
+      "description": "ATK +15，HP +10，暴击率 +3%"
     },
     "crit_2": {
       "name": "暴击瞄准 I",
-      "description": "ATK +10，HP +10，Crit 几率 +3%"
+      "description": "ATK +10，HP +10，暴击率 +3%"
     },
     "crit_3": {
       "name": "攻击提升",
@@ -2017,11 +2151,11 @@
     },
     "crit_4": {
       "name": "致命一击 I",
-      "description": "Crit DMG +30%"
+      "description": "暴击伤害 +30%"
     },
     "crit_5": {
       "name": "暴击瞄准 II",
-      "description": "ATK +10，HP +10，Crit 几率 +3%"
+      "description": "ATK +10，HP +10，暴击率 +3%"
     },
     "crit_6": {
       "name": "攻击提升 II",
@@ -2029,15 +2163,15 @@
     },
     "crit_7": {
       "name": "致命一击 II",
-      "description": "Crit DMG +50%"
+      "description": "暴击伤害 +50%"
     },
     "crit_key1": {
       "name": "致死打击",
-      "description": "Crit DMG +80%"
+      "description": "暴击伤害 +80%"
     },
     "crit_8": {
       "name": "暴击瞄准 III",
-      "description": "Crit 几率 +5%"
+      "description": "暴击率 +5%"
     },
     "crit_9": {
       "name": "攻击强化",
@@ -2045,11 +2179,11 @@
     },
     "crit_10": {
       "name": "致命一击 III",
-      "description": "Crit DMG +60%"
+      "description": "暴击伤害 +60%"
     },
     "crit_11": {
       "name": "暴击瞄准 IV",
-      "description": "Crit 几率 +5%"
+      "description": "暴击率 +5%"
     },
     "crit_12": {
       "name": "攻击提升 III",
@@ -2057,55 +2191,55 @@
     },
     "crit_13": {
       "name": "致命一击 IV",
-      "description": "Crit DMG +80%"
+      "description": "暴击伤害 +80%"
     },
     "crit_a1": {
       "name": "精准打击",
-      "description": "Crit 几率 +8%"
+      "description": "暴击率 +8%"
     },
     "crit_a2": {
       "name": "必中暴击",
-      "description": "Crit 几率 +10%"
+      "description": "暴击率 +10%"
     },
     "crit_b1": {
       "name": "毁灭一击",
-      "description": "Crit DMG +100%"
+      "description": "暴击伤害 +100%"
     },
     "crit_b2": {
       "name": "歼灭之刃",
-      "description": "Crit DMG +120%"
+      "description": "暴击伤害 +120%"
     },
     "crit_14": {
       "name": "暴击瞄准 V",
-      "description": "Crit 几率 +5%"
+      "description": "暴击率 +5%"
     },
     "crit_15": {
       "name": "血刃",
-      "description": "Crit 回 HP +80"
+      "description": "暴击时HP +80回复"
     },
     "crit_16": {
       "name": "致命一击 V",
-      "description": "Crit DMG +130%"
+      "description": "暴击伤害 +130%"
     },
     "crit_17": {
       "name": "嗜血",
-      "description": "Crit 回 HP +100"
+      "description": "暴击时HP +100回复"
     },
     "crit_final1": {
       "name": "致命之刃",
-      "description": "Crit 几率 +10%，Crit DMG +200%"
+      "description": "暴击率 +10%，暴击伤害 +200%"
     },
     "crit_final2": {
       "name": "处刑者",
-      "description": "Crit 回 HP +150，ATK 15% more，Crit 时伤害吸收 +30%"
+      "description": "暴击时HP +150回复，ATK 15% more，暴击吸血 +30%"
     },
     "guard_1": {
       "name": "防御入门",
-      "description": "DEF +5, 伤害减免 +1%"
+      "description": "DEF +5, 伤害延迟 +3%"
     },
     "guard_2": {
       "name": "坚守 I",
-      "description": "伤害减免 +1%"
+      "description": "伤害延迟 +3%"
     },
     "guard_3": {
       "name": "防御强化",
@@ -2117,7 +2251,7 @@
     },
     "guard_5": {
       "name": "坚守 II",
-      "description": "伤害减免 +1%"
+      "description": "伤害延迟 +3%"
     },
     "guard_6": {
       "name": "防御强化 II",
@@ -2129,11 +2263,11 @@
     },
     "guard_key1": {
       "name": "铁壁之盾",
-      "description": "伤害减免 +3%"
+      "description": "伤害延迟 +5%"
     },
     "guard_8": {
       "name": "坚守 III",
-      "description": "伤害减免 +2%"
+      "description": "伤害延迟 +4%"
     },
     "guard_iron_1": {
       "name": "坚固架势",
@@ -2157,7 +2291,7 @@
     },
     "guard_iron_ks": {
       "name": "铁壁守护者",
-      "description": "伤害减免 +5%, DEF 5% more"
+      "description": "伤害延迟 +8%, DEF 5% more"
     },
     "guard_fort_1": {
       "name": "强韧之躯",
@@ -2181,7 +2315,7 @@
     },
     "guard_fort_ks": {
       "name": "不灭城墙",
-      "description": "伤害减免 +3%, HP 20% more"
+      "description": "伤害延迟 +6%, HP 20% more"
     },
     "guard_regen_1": {
       "name": "回复入门",
@@ -2205,7 +2339,7 @@
     },
     "guard_regen_ks": {
       "name": "生命之泉",
-      "description": "伤害减免 +2%, 每秒HP +300回复, 命中时HP +100回复"
+      "description": "伤害延迟 +5%, 每秒HP +300回复, 命中时HP +100回复"
     },
     "guard_retal_1": {
       "name": "反骨架势",
@@ -2229,7 +2363,7 @@
     },
     "guard_retal_ks": {
       "name": "钢铁报复",
-      "description": "伤害减免 +2%, 受击时DEF的30%作为反击伤害"
+      "description": "伤害延迟 +5%, 受击时DEF的30%作为反击伤害"
     },
     "vamp_1": {
       "name": "吸血基础",
@@ -2425,11 +2559,11 @@
     },
     "speed_1": {
       "name": "速度基础",
-      "description": "ATK +3，攻速 +5%"
+      "description": "ATK +3，攻击速度 +5%"
     },
     "speed_2": {
       "name": "敏捷 I",
-      "description": "攻速 +5%"
+      "description": "攻击速度 +5%"
     },
     "speed_3": {
       "name": "快速打击",
@@ -2437,11 +2571,11 @@
     },
     "speed_4": {
       "name": "灵活身法",
-      "description": "攻速 +5%"
+      "description": "攻击速度 +5%"
     },
     "speed_5": {
       "name": "敏捷 II",
-      "description": "攻速 +5%"
+      "description": "攻击速度 +5%"
     },
     "speed_6": {
       "name": "攻击提升",
@@ -2449,27 +2583,27 @@
     },
     "speed_7": {
       "name": "敏捷 III",
-      "description": "攻速 +8%"
+      "description": "攻击速度 +8%"
     },
     "speed_key1": {
       "name": "疾风",
-      "description": "攻速 +15%"
+      "description": "攻击速度 +15%"
     },
     "speed_8": {
       "name": "敏捷 IV",
-      "description": "攻速 +8%"
+      "description": "攻击速度 +8%"
     },
     "speed_9": {
       "name": "连续打击",
-      "description": "ATK +10，攻速 +5%"
+      "description": "ATK +10，攻击速度 +5%"
     },
     "speed_10": {
       "name": "瞬息打击",
-      "description": "攻速 +10%"
+      "description": "攻击速度 +10%"
     },
     "speed_11": {
       "name": "敏捷 V",
-      "description": "攻速 +10%"
+      "description": "攻击速度 +10%"
     },
     "speed_12": {
       "name": "攻击强化",
@@ -2477,71 +2611,71 @@
     },
     "speed_13": {
       "name": "加速",
-      "description": "攻速 +12%"
+      "description": "攻击速度 +12%"
     },
     "speed_final1": {
       "name": "闪电之速",
-      "description": "攻速 15% more"
+      "description": "攻击速度 15% more"
     },
     "speed_final2": {
       "name": "神速",
-      "description": "攻速 20% more，ATK 10% more"
+      "description": "攻击速度 20% more，ATK 10% more"
     },
     "ignite_1": {
-      "name": "点燃基础",
-      "description": "HP +20，点燃几率 +6%，点燃伤害 +10%"
+      "name": "燃烧基础",
+      "description": "HP +20，燃烧几率 +6%，燃烧伤害 +10%"
     },
     "ignite_2": {
-      "name": "点燃提升 I",
-      "description": "点燃几率 +6%，点燃伤害 +10%"
+      "name": "燃烧提升 I",
+      "description": "燃烧几率 +6%，燃烧伤害 +10%"
     },
     "ignite_3": {
       "name": "HP与防御 I",
-      "description": "HP +25，DEF +10，点燃几率 +6%"
+      "description": "HP +25，DEF +10，燃烧几率 +6%"
     },
     "ignite_4": {
       "name": "生命强化 I",
-      "description": "DEF +10，HP +10% increased，点燃几率 +6%"
+      "description": "DEF +10，HP +10% increased，燃烧几率 +6%"
     },
     "ignite_5": {
-      "name": "点燃提升 II",
-      "description": "点燃几率 +6%，点燃伤害 +15%"
+      "name": "燃烧提升 II",
+      "description": "燃烧几率 +6%，燃烧伤害 +15%"
     },
     "ignite_6": {
-      "name": "点燃持续 I",
-      "description": "点燃几率 +6%，点燃持续 +15%"
+      "name": "燃烧持续 I",
+      "description": "燃烧几率 +6%，燃烧持续 +15%"
     },
     "ignite_7": {
       "name": "耐久提升",
-      "description": "DEF +20，DEF +15% increased，点燃几率 +6%"
+      "description": "DEF +20，DEF +15% increased，燃烧几率 +6%"
     },
     "ignite_key1": {
       "name": "缓燃【核心】",
-      "description": "点燃几率 +6%，攻速<0.8时减伤 +10%"
+      "description": "燃烧几率 +6%，每施加5次燃烧，燃烧伤害 +10% inc（最多+200%）"
     },
     "ignite_8": {
-      "name": "点燃提升 III",
-      "description": "点燃几率 +6%，点燃伤害 +20%"
+      "name": "燃烧提升 III",
+      "description": "燃烧几率 +6%，燃烧伤害 +20%"
     },
     "ignite_9": {
-      "name": "点燃持续 II",
-      "description": "点燃几率 +6%，点燃持续 +20%"
+      "name": "燃烧持续 II",
+      "description": "燃烧几率 +6%，燃烧持续 +20%"
     },
     "ignite_10": {
       "name": "生命提升",
-      "description": "HP +30，HP +15% increased，点燃几率 +6%"
+      "description": "HP +30，HP +15% increased，燃烧几率 +6%"
     },
     "ignite_11": {
       "name": "强化体魄",
-      "description": "DEF +30，DEF +20% increased，点燃几率 +6%"
+      "description": "DEF +30，DEF +20% increased，燃烧几率 +6%"
     },
     "ignite_final1": {
       "name": "烈焰巅峰",
-      "description": "点燃几率 +6%，点燃伤害 25% more，HP +10% increased"
+      "description": "燃烧几率 +6%，燃烧伤害 25% more，HP +10% increased"
     },
     "ignite_final2": {
       "name": "燎原之火【核心】",
-      "description": "点燃几率 +6%，点燃传播 - 点燃的敌人死亡时，点燃转移给下个敌人。DEF +10% increased"
+      "description": "燃烧几率 +6%，燃烧传播 - 燃烧的敌人死亡时，燃烧转移给下个敌人。DEF +10% increased"
     },
     "warrior_start": {
       "name": "战士架势",
@@ -2549,7 +2683,7 @@
     },
     "ranger_start": {
       "name": "猎人心得",
-      "description": "HP +55, ATK +9, EVA +20, EVA +6% increased"
+      "description": "HP +55, ATK +9, 闪避 +20, 闪避 +6% increased"
     },
     "tamer_start": {
       "name": "驯兽师羁绊",
@@ -2557,11 +2691,11 @@
     },
     "frostmage_start": {
       "name": "冰术素养",
-      "description": "HP +55, ATK +8, DEF +8, EVA +10"
+      "description": "HP +55, ATK +8, DEF +8, 闪避 +10"
     },
     "elementalist_start": {
       "name": "魔导素养",
-      "description": "HP +45, ATK +10, EVA +10"
+      "description": "HP +45, ATK +10, 闪避 +10"
     },
     "cri_j0": {
       "name": "锻炼",
@@ -2625,23 +2759,23 @@
     },
     "poi_j0": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_j1": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_j2": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_j3": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_si": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_s0": {
       "name": "筋力",
@@ -2689,23 +2823,23 @@
     },
     "frz_j0": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_j1": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_j2": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_j3": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_si": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_s0": {
       "name": "筋力",
@@ -2721,23 +2855,23 @@
     },
     "ign_j0": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_j1": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_j2": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_j3": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_si": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_s0": {
       "name": "筋力",
@@ -3013,7 +3147,7 @@
     },
     "cri_b2_n": {
       "name": "必中",
-      "description": "ATK +12, 暴击率 +5%, 暴击伤害 +25%, 命期间时HP +35回复"
+      "description": "ATK +12, 暴击率 +5%, 暴击伤害 +25%, 命中时HP +35回复"
     },
     "cri_b2_e": {
       "name": "锻炼",
@@ -3029,7 +3163,7 @@
     },
     "cri_b3_n": {
       "name": "一闪",
-      "description": "ATK +24, 暴击率 +5%, 暴击伤害 +30%, 命期间时HP +45回复"
+      "description": "ATK +24, 暴击率 +5%, 暴击伤害 +30%, 命中时HP +45回复"
     },
     "cri_b3_e": {
       "name": "锻炼",
@@ -3045,7 +3179,7 @@
     },
     "cri_b3_k": {
       "name": "处刑人",
-      "description": "ATK +15% increased, ATK 14% more, 暴击时HP +120回复, 暴击伤害吸收 +30%, 伤害延迟 +5%, 受击时HP +70回复, 命期间时HP +70回复, 格挡率 +8%, 连续受击减伤 +15%"
+      "description": "ATK +15% increased, ATK 14% more, 暴击时HP +120回复, 暴击吸血 +30%, 伤害延迟 +5%, 受击时HP +70回复, 命中时HP +70回复, 格挡率 +8%, 连续受击减伤 +15%"
     },
     "def_b1_c": {
       "name": "磨炼",
@@ -3113,31 +3247,31 @@
     },
     "poi_b1_c": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b1_n": {
       "name": "猎人之毒",
-      "description": "期间毒概率 +8%, 毒伤害 +16%, EVA +30, EVA +12% increased"
+      "description": "毒几率 +8%, 毒伤害 +16%, 闪避 +30, 闪避 +12% increased"
     },
     "poi_b1_e": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b1_k": {
       "name": "猛毒心得",
-      "description": "期间毒概率 +10%, 毒伤害 +28%, 毒伤害吸收 +12%, EVA +45, EVA +20% increased"
+      "description": "毒几率 +10%, 毒伤害 +28%, 毒吸血 +12%, 闪避 +45, 闪避 +20% increased"
     },
     "poi_b2_c": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b2_n": {
       "name": "蔓延",
-      "description": "期间毒概率 +10%, 毒层数 +1, EVA +35, EVA +10% increased"
+      "description": "毒几率 +10%, 毒持续 +1 回合, 闪避 +35, 闪避 +10% increased"
     },
     "poi_b2_e": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b2_g1": {
       "name": "活力",
@@ -3149,19 +3283,19 @@
     },
     "poi_b2_k": {
       "name": "幻影积蓄",
-      "description": "EVA +60, EVA +25% increased, EVA 12% more, 连续闪避后受击回复护盾 +8%"
+      "description": "闪避 +60, 闪避 +25% increased, 闪避 12% more, 连续闪避后受击回复护盾 +8%"
     },
     "poi_b3_c": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b3_n": {
       "name": "封毒屏障",
-      "description": "期间毒概率 +8%, 毒伤害吸收 +10%, EVA +40, EVA +15% increased, 护盾 +10% increased, 持续伤害由护盾承受, 毒抗性 +20%"
+      "description": "毒几率 +8%, 毒吸血 +10%, 闪避 +40, 闪避 +15% increased, 护盾 +10% increased, 持续伤害由护盾承受, 毒抗性 +20%"
     },
     "poi_b3_e": {
       "name": "毒之研习",
-      "description": "期间毒概率 +5%, 毒伤害 +4%, EVA +12, EVA +2% increased"
+      "description": "毒几率 +5%, 毒伤害 +4%, 闪避 +12, 闪避 +2% increased"
     },
     "poi_b3_g1": {
       "name": "顽强",
@@ -3173,7 +3307,7 @@
     },
     "poi_b3_k": {
       "name": "纯粹之毒",
-      "description": "毒伤害 65% more, 毒伤害吸收 +25%, 无直接伤害"
+      "description": "毒伤害 65% more, 毒吸血 +25%, 无直接伤害"
     },
     "pet_b1_c": {
       "name": "羁绊",
@@ -3197,7 +3331,7 @@
     },
     "pet_b2_n": {
       "name": "治愈羁绊",
-      "description": "每秒HP +90回复, 命期间时HP +60回复, 宠物效果 +10%, 格挡率 +4%"
+      "description": "每秒HP +90回复, 命中时HP +60回复, 宠物效果 +10%, 格挡率 +4%"
     },
     "pet_b2_e": {
       "name": "羁绊",
@@ -3205,7 +3339,7 @@
     },
     "pet_b2_k": {
       "name": "不屈羁绊",
-      "description": "每秒HP回复 +2%, 伤害延迟 +5%, 命期间时HP +80回复, 宠物效果 +25%, 格挡率 +10%"
+      "description": "每秒HP回复 +2%, 伤害延迟 +5%, 命中时HP +80回复, 宠物效果 +25%, 格挡率 +10%"
     },
     "pet_b3_c": {
       "name": "羁绊",
@@ -3229,51 +3363,51 @@
     },
     "pet_b3_k": {
       "name": "共生",
-      "description": "HP 25% more, 每秒HP回复 +3%, 伤害延迟 +6%, 命期间时HP +110回复, 宠物效果 +40%, 宠物掉落率 +0.5%, 低HP时减伤 +20%"
+      "description": "HP 25% more, 每秒HP回复 +3%, 伤害延迟 +6%, 命中时HP +110回复, 宠物效果 +40%, 宠物掉落率 +0.5%, 低HP时减伤 +20%"
     },
     "frz_b1_c": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b1_n": {
       "name": "冰术心得",
-      "description": "DEF +16, 寒冷抗性 +10%, 寒冷概率 +8%, 寒冷效果 +12%, 寒冷持续 +15%"
+      "description": "DEF +16, 冰缓抗性 +10%, 冰缓几率 +8%, 冰缓效果 +12%, 冰缓持续 +15%"
     },
     "frz_b1_e": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b1_k": {
       "name": "冰岚",
-      "description": "DEF +22, 伤害延迟 +7%, 寒冷抗性 +20%, 寒冷概率 +10%, 寒冷效果 +25%"
+      "description": "DEF +22, 伤害延迟 +7%, 冰缓抗性 +20%, 冰缓几率 +10%, 冰缓效果 +25%"
     },
     "frz_b2_c": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b2_n": {
       "name": "冰结",
-      "description": "DEF +18, 冻结抗性 +10%, 寒冷效果 +18%, 冻结概率 +3%"
+      "description": "DEF +18, 冰冻抗性 +10%, 冰缓效果 +18%, 冰冻几率 +3%"
     },
     "frz_b2_e": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b2_k": {
       "name": "冻结极意",
-      "description": "DEF +18, 冻结抗性 +20%, 寒冷持续 +25%, 冻结概率 +4%, 冻结持续 +30%, 对寒冷/冻结目标伤害 x1.2"
+      "description": "DEF +18, 冰冻抗性 +20%, 冰缓持续 +25%, 冰冻几率 +4%, 冰冻持续 +30%, 对冰缓/冰冻目标伤害 x1.2"
     },
     "frz_b3_c": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b3_n": {
       "name": "永久冻土",
-      "description": "伤害延迟 +7%, 冻结抗性 +15%, 连续受击减伤 +12%, 8000ms每解除异常状态, 寒冷效果 +20%, 冻结概率 +4%"
+      "description": "伤害延迟 +7%, 冰冻抗性 +15%, 连续受击减伤 +12%, 8000ms每解除异常状态, 冰缓效果 +20%, 冰冻几率 +4%"
     },
     "frz_b3_e": {
       "name": "冰之研习",
-      "description": "DEF +8, 寒冷抗性 +2%, 寒冷效果 +7%"
+      "description": "DEF +8, 冰缓抗性 +2%, 冰缓效果 +7%"
     },
     "frz_b3_g1": {
       "name": "顽强",
@@ -3285,51 +3419,51 @@
     },
     "frz_b3_k": {
       "name": "绝对零度",
-      "description": "DEF 10% more, 伤害延迟 +8%, 冻结概率 +5%, 冻结持续 +40%, 对寒冷/冻结目标伤害 x1.35"
+      "description": "DEF 10% more, 伤害延迟 +8%, 冰冻几率 +5%, 冰冻持续 +40%, 对冰缓/冰冻目标伤害 x1.35"
     },
     "ign_b1_c": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b1_n": {
       "name": "火术心得",
-      "description": "燃烧概率 +8%, 燃烧伤害 +18%, 燃烧伤害吸收 +5%"
+      "description": "燃烧几率 +8%, 燃烧伤害 +18%, 燃烧吸血 +5%"
     },
     "ign_b1_e": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b1_k": {
       "name": "业火心得",
-      "description": "燃烧概率 +10%, 燃烧伤害 +30%, 燃烧伤害吸收 +15%, 来自燃烧敌人的伤害降低 +6%"
+      "description": "燃烧几率 +10%, 燃烧伤害 +30%, 燃烧吸血 +15%, 对燃烧中的敌人减伤 +6%"
     },
     "ign_b2_c": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b2_n": {
       "name": "业火",
-      "description": "燃烧概率 +10%, 燃烧伤害 +24%, 燃烧持续 +15%, 来自燃烧敌人的伤害降低 +5%"
+      "description": "燃烧几率 +10%, 燃烧伤害 +24%, 燃烧持续 +15%, 对燃烧中的敌人减伤 +5%"
     },
     "ign_b2_e": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b2_k": {
       "name": "劫火",
-      "description": "燃烧伤害 +35%, 燃烧伤害 12% more, 燃烧持续 +25%, 燃烧伤害吸收 +10%, 来自燃烧敌人的伤害降低 +8%"
+      "description": "燃烧伤害 +35%, 燃烧伤害 12% more, 燃烧持续 +25%, 燃烧吸血 +10%, 对燃烧中的敌人减伤 +8%"
     },
     "ign_b3_c": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b3_n": {
       "name": "业火支配",
-      "description": "燃烧概率 +12%, 燃烧伤害 +28%, 燃烧伤害吸收 +16%, 来自燃烧敌人的伤害降低 +8%"
+      "description": "燃烧几率 +12%, 燃烧伤害 +28%, 燃烧吸血 +16%, 对燃烧中的敌人减伤 +8%"
     },
     "ign_b3_e": {
       "name": "火之研习",
-      "description": "燃烧概率 +2%, 燃烧伤害 +10%"
+      "description": "燃烧几率 +2%, 燃烧伤害 +10%"
     },
     "ign_b3_g1": {
       "name": "顽强",
@@ -3341,7 +3475,7 @@
     },
     "ign_b3_k": {
       "name": "业炎天",
-      "description": "燃烧伤害 40% more, 燃烧伤害吸收 +15%, 来自燃烧敌人的伤害降低 +10%, 伤害延迟 +5%"
+      "description": "燃烧伤害 40% more, 燃烧吸血 +15%, 对燃烧中的敌人减伤 +10%, 伤害延迟 +5%"
     },
     "stat_def_inc_flat1": {
       "name": "重装",
@@ -3393,15 +3527,15 @@
     },
     "sustain_0_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +30回复"
+      "description": "命中时HP +30回复"
     },
     "sustain_0_leech1": {
-      "name": "会心吸收",
-      "description": "暴击伤害吸收 +10%"
+      "name": "暴击吸血",
+      "description": "暴击吸血 +10%"
     },
     "sustain_0_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_0_defer1": {
       "name": "招架",
@@ -3409,15 +3543,15 @@
     },
     "sustain_1_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_1_leech1": {
       "name": "坚守吸收",
-      "description": "生命偷取 +2%, 格挡率 +2%"
+      "description": "吸血 +2%, 格挡率 +2%"
     },
     "sustain_1_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +40回复"
+      "description": "命中时HP +40回复"
     },
     "sustain_1_defer1": {
       "name": "招架",
@@ -3425,15 +3559,15 @@
     },
     "sustain_2_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +30回复"
+      "description": "命中时HP +30回复"
     },
     "sustain_2_leech1": {
       "name": "毒血吸收",
-      "description": "毒伤害吸收 +8%"
+      "description": "毒吸血 +8%"
     },
     "sustain_2_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_2_defer1": {
       "name": "招架",
@@ -3441,15 +3575,15 @@
     },
     "sustain_3_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_3_leech1": {
       "name": "吸血",
-      "description": "生命偷取 +2%"
+      "description": "吸血 +2%"
     },
     "sustain_3_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +45回复"
+      "description": "命中时HP +45回复"
     },
     "sustain_3_defer1": {
       "name": "招架",
@@ -3457,15 +3591,15 @@
     },
     "sustain_4_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +30回复"
+      "description": "命中时HP +30回复"
     },
     "sustain_4_leech1": {
       "name": "冻伤吸收",
-      "description": "生命偷取 +2%, 冻结抗性 +5%"
+      "description": "吸血 +2%, 冰冻抗性 +5%"
     },
     "sustain_4_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_4_defer1": {
       "name": "招架",
@@ -3473,19 +3607,313 @@
     },
     "sustain_5_hit1": {
       "name": "吸命",
-      "description": "命期间时HP +30回复"
+      "description": "命中时HP +30回复"
     },
     "sustain_5_leech1": {
       "name": "火势吸收",
-      "description": "燃烧伤害吸收 +8%"
+      "description": "燃烧吸血 +8%"
     },
     "sustain_5_hit2": {
       "name": "吸命",
-      "description": "命期间时HP +35回复"
+      "description": "命中时HP +35回复"
     },
     "sustain_5_defer1": {
       "name": "招架",
       "description": "伤害延迟 +3%"
+    },
+    "ice_1": {
+      "name": "冰之基础",
+      "description": "HP +15, 冰缓几率 +3%"
+    },
+    "ice_2": {
+      "name": "寒气知识 I",
+      "description": "冰缓几率 +3%"
+    },
+    "ice_3": {
+      "name": "冰之壁垒",
+      "description": "DEF +5, 冰缓效果 +10%"
+    },
+    "ice_4": {
+      "name": "寒气持续",
+      "description": "冰缓持续 +20%"
+    },
+    "ice_5": {
+      "name": "寒气知识 II",
+      "description": "冰缓几率 +5%"
+    },
+    "ice_6": {
+      "name": "冻结之兆",
+      "description": "冰冻几率 +2%"
+    },
+    "ice_7": {
+      "name": "HP提升",
+      "description": "HP +20, DEF +3"
+    },
+    "ice_key1": {
+      "name": "冰封支配【核心】",
+      "description": "冰缓几率 +8%, 冰缓效果 +20%, 冰冻几率 +2%"
+    },
+    "ice_8": {
+      "name": "深渊寒气",
+      "description": "冰缓几率 +5%, 冰缓效果 +15%"
+    },
+    "ice_9": {
+      "name": "永久冻土",
+      "description": "冰冻几率 +2%, 冰冻持续 +30%"
+    },
+    "ice_10": {
+      "name": "冰之铠甲",
+      "description": "DEF +10, 伤害延迟 +5%, 冰缓持续 +25%"
+    },
+    "ice_final1": {
+      "name": "绝对零度",
+      "description": "冰缓几率 +5%, 冰冻几率 +2%, 冰缓效果 +25%"
+    },
+    "ice_final2": {
+      "name": "冰河终焉",
+      "description": "冰冻几率 +2%, 冰冻持续 +50%, HP +15% increased"
+    },
+    "necromancer_start": {
+      "name": "死灵术素养",
+      "description": "HP +55, ATK +8, DEF +6"
+    },
+    "min_j0": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_j1": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_j2": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_j3": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_si": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_s0": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "min_s1": {
+      "name": "活力",
+      "description": "HP +55, 格挡率 +1%"
+    },
+    "min_s2": {
+      "name": "顽强",
+      "description": "DEF +14"
+    },
+    "ring0_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "ring0_6_2": {
+      "name": "活力",
+      "description": "HP +55, 格挡率 +1%"
+    },
+    "ring0_6_3": {
+      "name": "顽强",
+      "description": "DEF +14"
+    },
+    "ring0_6_4": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "ring1_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "ring1_6_2": {
+      "name": "活力",
+      "description": "HP +55, 格挡率 +1%"
+    },
+    "ring1_6_3": {
+      "name": "顽强",
+      "description": "DEF +14"
+    },
+    "ring2_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "ring2_6_2": {
+      "name": "活力",
+      "description": "HP +55, 格挡率 +1%"
+    },
+    "ring3_6_1": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "min_b1_c": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b1_n": {
+      "name": "白骨兵团",
+      "description": "骷髅伤害 +15% increased, 骷髅攻击速度 +8%"
+    },
+    "min_b1_e": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b1_k": {
+      "name": "亡者行军",
+      "description": "骷髅伤害 +10% increased, 骷髅攻击速度 +20%"
+    },
+    "min_b2_c": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b2_n": {
+      "name": "骸骨锻炼",
+      "description": "骷髅伤害 +20% increased"
+    },
+    "min_b2_e": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b2_g1": {
+      "name": "活力",
+      "description": "HP +55, 格挡率 +1%"
+    },
+    "min_b2_g2": {
+      "name": "顽强",
+      "description": "DEF +14"
+    },
+    "min_b2_k": {
+      "name": "白骨大军",
+      "description": "骷髅 +1, 骷髅伤害 -25% more"
+    },
+    "min_b3_c": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b3_n": {
+      "name": "死灵庇护",
+      "description": "HP +8% increased, 伤害延迟 +5%"
+    },
+    "min_b3_e": {
+      "name": "死灵术钻研",
+      "description": "HP +40, 骷髅伤害 +6% increased"
+    },
+    "min_b3_g1": {
+      "name": "顽强",
+      "description": "DEF +14"
+    },
+    "min_b3_g2": {
+      "name": "筋力",
+      "description": "ATK +12, 攻击速度 +2%"
+    },
+    "min_b3_k": {
+      "name": "冥府之王",
+      "description": "骷髅 +1, 骷髅攻击速度 -20%"
+    },
+    "sustain_6_hit1": {
+      "name": "吸命",
+      "description": "命中时HP +45回复"
+    },
+    "sustain_6_leech1": {
+      "name": "暴击吸血",
+      "description": "暴击吸血 +10%"
+    },
+    "sustain_6_hit2": {
+      "name": "吸命",
+      "description": "命中时HP +50回复"
+    },
+    "sustain_6_defer1": {
+      "name": "招架",
+      "description": "伤害延迟 +4%"
+    }
+  },
+  "passiveNodesS4": {
+    "cri_b3_k": {
+      "description": "ATK +15% increased, ATK 7% more, 暴击时HP +120回复, 暴击吸血 +30%, 伤害延迟 +5%, 受击时HP +70回复, 命中时HP +70回复, 格挡率 +8%, 连续受击减伤 +15%"
+    },
+    "def_b1_k": {
+      "description": "DEF +30, DEF +20% increased, DEF 5% more, 伤害延迟 +6%, 格挡率 +7%"
+    },
+    "def_b2_k": {
+      "description": "护盾 +35% increased, 护盾 6% more, 将最大HP转换为护盾, 持续伤害由护盾承受"
+    },
+    "def_b3_k": {
+      "description": "伤害延迟 +5%, 受击时DEF反击 +25%, 护盾 6% more, 10回攻撃每护盾回复 +18%, 连续受击减伤 +25%, 低HP时减伤 +20%"
+    },
+    "poi_b2_k": {
+      "description": "闪避 +60, 闪避 +25% increased, 闪避 6% more, 连续闪避后受击回复护盾 +8%"
+    },
+    "poi_b3_k": {
+      "description": "毒伤害 7% more, 毒吸血 +25%, 无直接伤害"
+    },
+    "pet_b1_k": {
+      "description": "HP +260, HP 5% more, 伤害延迟 +5%, 宠物效果 +20%"
+    },
+    "pet_b3_k": {
+      "description": "HP 6% more, 每秒HP回复 +3%, 伤害延迟 +6%, 命中时HP +110回复, 宠物效果 +40%, 宠物掉落率 +0.5%, 低HP时减伤 +20%"
+    },
+    "frz_b3_k": {
+      "description": "DEF 6% more, 伤害延迟 +8%, 冰冻几率 +5%, 冰冻持续 +40%, 对冰缓/冰冻目标伤害 x1.35"
+    },
+    "sustain_0_hit1": {
+      "description": "命中时HP +45回复"
+    },
+    "sustain_0_hit2": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_0_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "sustain_1_hit1": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_1_hit2": {
+      "description": "命中时HP +55回复"
+    },
+    "sustain_1_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "sustain_2_hit1": {
+      "description": "命中时HP +45回复"
+    },
+    "sustain_2_hit2": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_2_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "sustain_3_hit1": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_3_hit2": {
+      "description": "命中时HP +60回复"
+    },
+    "sustain_3_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "sustain_4_hit1": {
+      "description": "命中时HP +45回复"
+    },
+    "sustain_4_hit2": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_4_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "sustain_5_hit1": {
+      "description": "命中时HP +45回复"
+    },
+    "sustain_5_hit2": {
+      "description": "命中时HP +50回复"
+    },
+    "sustain_5_defer1": {
+      "description": "伤害延迟 +4%"
+    },
+    "ign_b3_k": {
+      "description": "燃烧伤害 15% more, 燃烧吸血 +15%, 对燃烧中的敌人减伤 +10%, 伤害延迟 +5%"
     }
   },
   "ranking": {
@@ -3498,44 +3926,86 @@
     "retry": "重试",
     "noData": "暂无排行数据",
     "cacheInfo": "{{minutes}}分钟后可刷新",
-    "season": "Season {{season}}"
+    "season": "Season {{season}}",
+    "boards": {
+      "kraken": "海妖",
+      "demon_lord": "魔王",
+      "dimensional": "次元回廊",
+      "pvp": "PvP"
+    },
+    "ongoing": "（进行中）",
+    "allClasses": "全部职业",
+    "selectClass": "选择职业",
+    "boardNote": {
+      "kraken": "赛季内击败顺序排行榜",
+      "demon_lord": "赛季内击败顺序排行榜",
+      "dimensional": "按次元回廊到达层数排序（同层同名次）",
+      "pvp": "按 PvP 确定积分从高到低"
+    },
+    "overallRank": "总第{{rank}}名",
+    "yourRecords": "你的记录",
+    "topList": "前{{top}}名",
+    "updateNote": "显示前{{top}}名。每3小时更新一次，新记录最多需要3小时才会显示",
+    "build": {
+      "open": "查看被动树和装备",
+      "tabs": {
+        "passive": "被动树",
+        "equipment": "装备与技能"
+      },
+      "battleSkills": "战斗技能",
+      "uberTree": "Uber树",
+      "loadFailed": "无法读取该配装",
+      "unlockedCount": "已点亮 {{count}}"
+    },
+    "pvpUpdateNote": "显示前100名。每小时更新，对战后最多需要1小时才会显示"
   },
   "modDescriptions": {
     "poisonChance": "毒几率 +{{value}}%",
-    "igniteChance": "点燃几率 +{{value}}%",
-    "igniteDuration": "点燃持续 +{{value}}%",
-    "igniteTickSpeed": "点燃速度 +{{value}}%",
-    "igniteDamage": "点燃伤害 +{{value}}%",
-    "criticalChance": "Crit 几率 +{{value}}%",
-    "criticalDamage": "Crit DMG +{{value}}%",
+    "igniteChance": "燃烧几率 +{{value}}%",
+    "igniteDuration": "燃烧持续 +{{value}}%",
+    "igniteTickSpeed": "燃烧速度 +{{value}}%",
+    "igniteDamage": "燃烧伤害 +{{value}}%",
+    "criticalChance": "暴击率 +{{value}}%",
+    "criticalDamage": "暴击伤害 +{{value}}%",
     "damageDefer": "伤害延迟 {{value}}%",
     "damageReduction": "受伤 -{{value}}%",
-    "attackSpeed": "攻速 {{value}}%",
+    "attackSpeed": "攻击速度 {{value}}%",
     "hpOnHit": "命中回 HP +{{value}}",
     "lifesteal": "吸血 +{{value}}%",
     "warlordEnrage": "战神之怒",
     "timeAtkInc": "每5秒ATK +{{value}}%",
     "timeDefInc": "每5秒DEF +{{value}}%",
     "timeHpRegen": "每5秒HP回复 +{{value}}",
-    "attackSpeedMore": "攻速 {{value}}% more",
+    "attackSpeedMore": "攻击速度 {{value}}% more",
     "criticalFollowUpAttack": "暴击时追击",
-    "igniteLifesteal": "点燃生命偷取 +{{value}}%",
+    "igniteLifesteal": "燃烧吸血 +{{value}}%",
     "hpRegenToAtk": "将{{value}}%生命回复转化为ATK",
     "poisonDamagePct": "毒伤害 +{{value}}%",
     "poisonDamageMore": "毒伤害 {{value}}% more",
     "poisonDamageReduction": "中毒时受伤 -{{value}}%",
     "hpOnCrit": "暴击时HP +{{value}}回复",
-    "chillChance": "冰缓概率 +{{value}}%",
+    "chillChance": "冰缓几率 +{{value}}%",
     "chillEffect": "冰缓效果 +{{value}}%",
     "chillDuration": "冰缓持续 +{{value}}%",
-    "freezeChance": "冻结概率 +{{value}}%",
-    "freezeDuration": "冻结持续 +{{value}}%",
-    "igniteResist": "受到发火伤害 -{{value}}%",
-    "evasion": "闪避+{{value}}%",
+    "freezeChance": "冰冻几率 +{{value}}%",
+    "freezeDuration": "冰冻持续 +{{value}}%",
+    "igniteResist": "受到燃烧伤害 -{{value}}%",
+    "evasion": "闪避+{{value}}",
     "evasionIncreased": "闪避+{{value}}%",
     "evasionMore": "闪避{{value}}% more",
     "hpOnTakenHit": "受击时HP +{{value}}回复",
-    "shieldOnEvadeStreakHit": "连续闪避后受击时，每次闪避回复最大护盾的{{value}}%"
+    "shieldOnEvadeStreakHit": "连续闪避后受击时，每次闪避回复最大护盾的{{value}}%",
+    "blockRetaliate": "报复",
+    "chillStacking": "永冻",
+    "critOverflowToCritDamage": "处刑",
+    "igniteParallel": "烬灭",
+    "overhealToShield": "世界树的加护",
+    "critAilmentDamage": "折磨",
+    "fireIceInc": "相克",
+    "critSkillCooldown": "秘术",
+    "tempMinionBurst": "葬送",
+    "keystoneCompass": "虚空（{{keystone}}）",
+    "directDamageLess": "攻击与技能伤害 {{value}}% less"
   },
   "boost": {
     "dropRate": {
@@ -3572,7 +4042,7 @@
   },
   "endContentTooltip": {
     "title": "终局内容解锁！",
-    "levelCap": "异次元冲刺已解锁",
+    "levelCap": "异次元突袭已解锁",
     "speedUnlock": "倍速功能已解锁"
   },
   "uberTreeTooltip": {
@@ -3588,6 +4058,7 @@
     "title": "商店",
     "subtitle": "购买高级功能",
     "purchased": "已购买",
+    "inviteActivated": "已通过邀请码激活",
     "restore": "恢复购买",
     "noProducts": "没有可用商品",
     "alreadyPurchased": "已购买",
@@ -3602,6 +4073,8 @@
     "restoreSuccessMessage": "购买恢复成功",
     "restoreFailed": "恢复失败",
     "restoreFailedMessage": "购买恢复失败",
+    "restoreEmpty": "无可恢复的购买",
+    "restoreEmptyMessage": "未找到可恢复的购买记录。请确认您已使用购买时的 Apple ID 登录。",
     "inventoryExpansion": {
       "name": "背包扩展",
       "description": "将背包物品上限从{{from}}增加到{{to}}"
@@ -3627,8 +4100,8 @@
       "description": "允许创建最多5个角色"
     },
     "speedBoost": {
-      "name": "速度提升",
-      "description": "解锁2倍-3倍战斗速度选项"
+      "name": "解锁3倍速",
+      "description": "可将战斗速度设为3倍速"
     },
     "inviteCodeBanner": {
       "title": "解锁3倍速",
@@ -3637,7 +4110,9 @@
     },
     "premiumBundle": {
       "name": "高级礼包",
-      "description": "以优惠价格包含背包扩展、仓库扩展、低阶过滤、永久提升和角色位扩展"
+      "description": "以优惠价格包含现有全部7项付费内容（背包扩展、仓库扩展、宠物栏扩展、低阶过滤、永久提升、角色位扩展、3倍速）",
+      "futureItems": "今后新增的付费内容也将自动免费适用",
+      "badge": "推荐"
     }
   },
   "news": {
@@ -3655,7 +4130,7 @@
     },
     "uber_bandit_leader": {
       "name": "暗影征服者",
-      "description": "击败Uber盗贼头目"
+      "description": "击败Uber山贼首领"
     },
     "uber_vampire": {
       "name": "日光猎人",
@@ -3691,10 +4166,14 @@
     },
     "earned": "已获得",
     "notEarned": "未获得",
-    "newBadge": "获得了新徽章！"
+    "newBadge": "获得了新徽章！",
+    "uber_uber_demon_lord": {
+      "name": "统御次元之魔者",
+      "description": "击败UberUber魔王"
+    }
   },
   "uberTree": {
-    "title": "Uber天赋树",
+    "title": "Uber被动树",
     "unlocked": "已解锁",
     "locked": "前置节点未解锁",
     "unlock": "解锁",
@@ -3707,11 +4186,508 @@
       "frostbite": "冰封之路"
     }
   },
+  "uberNodes": {
+    "uber_start": {
+      "name": "觉醒起点",
+      "description": ""
+    },
+    "uber_atk_1": {
+      "name": "破坏之芽",
+      "description": "ATK +5% increased"
+    },
+    "uber_atk_2": {
+      "name": "破坏洪流",
+      "description": "ATK +8% increased"
+    },
+    "uber_atk_3": {
+      "name": "破坏之巅",
+      "description": "ATK 10% more"
+    },
+    "uber_atk_4": {
+      "name": "重击觉醒",
+      "description": "重击：攻击速度 -20%，以造成伤害的 100% 吸血。每次攻击附加重伤层数（上限5）。每层重伤使伤害 ×1.2。敌人行动4次减少1层。"
+    },
+    "uber_def_1": {
+      "name": "不灭之基",
+      "description": "HP +10% increased"
+    },
+    "uber_def_2": {
+      "name": "钢铁意志",
+      "description": "DEF +10% increased，伤害延迟 +8%"
+    },
+    "uber_def_3": {
+      "name": "生命之泉",
+      "description": "每秒HP回复 +5，HP 5% more"
+    },
+    "uber_def_4": {
+      "name": "守护觉醒",
+      "description": "防御转换：将 DEF + 最大HP的20%追加到 ATK"
+    },
+    "uber_crit_1": {
+      "name": "锐利之刃",
+      "description": "暴击率 +5%"
+    },
+    "uber_crit_2": {
+      "name": "要害知识",
+      "description": "暴击伤害 +15%"
+    },
+    "uber_crit_3": {
+      "name": "心眼",
+      "description": "暴击率 +3%，攻击速度 +5%"
+    },
+    "uber_crit_4": {
+      "name": "双击觉醒",
+      "description": "暴击追击：暴击时发动 ATK 100% 的追击"
+    },
+    "uber_poison_1": {
+      "name": "剧毒素养",
+      "description": "毒几率 +5%"
+    },
+    "uber_poison_2": {
+      "name": "侵蚀毒牙",
+      "description": "毒伤害 +15%"
+    },
+    "uber_poison_3": {
+      "name": "渗透毒雾",
+      "description": "毒几率 +5%，毒伤害 +10%"
+    },
+    "uber_poison_4": {
+      "name": "剧毒觉醒",
+      "description": "剧毒本能：单次施毒附加1.5层。小数部分会累积，达到1时额外附加1层。"
+    },
+    "uber_ignite_1": {
+      "name": "业火点燃",
+      "description": "燃烧几率 +5%"
+    },
+    "uber_ignite_2": {
+      "name": "灼热之炎",
+      "description": "燃烧伤害 +15%"
+    },
+    "uber_ignite_3": {
+      "name": "燃烧之怒",
+      "description": "燃烧几率 +5%，燃烧伤害 +10%"
+    },
+    "uber_ignite_4": {
+      "name": "业火觉醒",
+      "description": "灼热加速：燃烧的持续时间减半，伤害间隔也减半。"
+    },
+    "uber_ice_1": {
+      "name": "冰封气息",
+      "description": "冰缓几率 +5%"
+    },
+    "uber_ice_2": {
+      "name": "冻结大气",
+      "description": "冰缓几率 +3%，冰冻几率 +1%"
+    },
+    "uber_ice_3": {
+      "name": "冰晶牢狱",
+      "description": "冰冻几率 +1%，冰缓效果 +15%"
+    },
+    "uber_ice_4": {
+      "name": "冰封觉醒",
+      "description": "冻伤之刃：对冰缓或冰冻状态的敌人造成的伤害变为1.5倍"
+    }
+  },
   "forceUpdate": {
     "updateTitle": "需要更新",
     "updateMessage": "新版本已发布。\n请更新应用以继续使用。",
     "updateButton": "更新",
     "maintenanceTitle": "维护中",
     "maintenanceMessage": "应用正在维护中。\n请稍后再试。"
+  },
+  "engrave": {
+    "title": "刻印制作",
+    "hint": "在稀有装备上刻入一个指定MOD（每件装备1个·独特装备不可）",
+    "tag": "刻印",
+    "apply": "刻印",
+    "applied": "刻印成功！",
+    "replaceHint": "MOD已满4个。请选择要替换的MOD",
+    "section": {
+      "stones": "① 选择刻印",
+      "items": "② 选择装备",
+      "preview": "③ 预览"
+    },
+    "empty": {
+      "stones": "没有刻印（在终焉之后的地下城掉落）",
+      "items": "没有可刻印的稀有装备"
+    },
+    "error": {
+      "already": "该装备已被刻印",
+      "unique": "独特装备无法刻印",
+      "slot": "该部位无法刻入",
+      "generic": "刻印失败",
+      "noStone": "刻印不足"
+    },
+    "mods": {
+      "hp_on_hit": "命中回复",
+      "evasion_increased_pct": "闪避率",
+      "hp_regen_to_atk_pct": "回复转ATK",
+      "ignite_damage_pct": "燃烧伤害",
+      "atk_increased_pct": "ATK提升",
+      "critical_damage": "暴击伤害",
+      "hp_bonus": "最大HP",
+      "def_increased_pct": "DEF提升",
+      "attack_speed_pct": "攻击速度",
+      "hp_regen": "HP自动回复",
+      "damage_reduction_pct": "减伤",
+      "evasion": "闪避"
+    }
+  },
+  "battleSkills": {
+    "warrior_cleave": {
+      "name": "横扫"
+    },
+    "warrior_warcry": {
+      "name": "战吼"
+    },
+    "warrior_iron_wall": {
+      "name": "铁壁"
+    },
+    "elementalist_fireball": {
+      "name": "火球术"
+    },
+    "elementalist_scorch": {
+      "name": "灼烧"
+    },
+    "elementalist_mana_surge": {
+      "name": "魔力奔流"
+    },
+    "ranger_poison_rain": {
+      "name": "毒箭雨"
+    },
+    "ranger_snipe": {
+      "name": "狙击"
+    },
+    "ranger_smoke": {
+      "name": "烟幕"
+    },
+    "frostmage_ice_lance": {
+      "name": "冰枪"
+    },
+    "frostmage_ice_cage": {
+      "name": "冰牢"
+    },
+    "frostmage_ice_armor": {
+      "name": "冰甲"
+    },
+    "tamer_beast_blessing": {
+      "name": "兽之庇护"
+    },
+    "tamer_wild_roar": {
+      "name": "野性咆哮"
+    },
+    "tamer_healing_touch": {
+      "name": "治愈之触"
+    },
+    "necromancer_raise_bones": {
+      "name": "召唤白骨"
+    },
+    "necromancer_frenzy": {
+      "name": "亡者狂乱"
+    },
+    "necromancer_bone_explosion": {
+      "name": "白骨爆裂"
+    },
+    "necromancer_life_drain": {
+      "name": "生命吸取"
+    },
+    "berserker_rampage": {
+      "name": "狂乱一击"
+    },
+    "paladin_holy_shield": {
+      "name": "神圣之盾"
+    },
+    "pyromancer_inferno": {
+      "name": "炼狱"
+    },
+    "archmage_meteor": {
+      "name": "陨石术"
+    },
+    "assassin_assassinate": {
+      "name": "暗杀"
+    },
+    "venomancer_toxic_mist": {
+      "name": "毒雾"
+    },
+    "cryomancer_absolute_zero": {
+      "name": "绝对零度"
+    },
+    "frost_warden_glacier_wall": {
+      "name": "冰川之壁"
+    },
+    "beastmaster_pack_hunt": {
+      "name": "群猎"
+    },
+    "druid_rejuvenation": {
+      "name": "复苏祈祷"
+    },
+    "bone_lord_legion": {
+      "name": "白骨军团"
+    },
+    "lich_death_curse": {
+      "name": "死亡诅咒"
+    }
+  },
+  "battleSkillEffect": {
+    "damage": "造成 ATK×{{mult}} 伤害",
+    "damageHits": "ATK×{{mult}} 的 {{hits}} 连击",
+    "damagePerMinion": "每个临时骷髅造成 ATK×{{mult}} 伤害（骷髅消失）",
+    "forceAilment": "必定附加{{ailment}}",
+    "guaranteedCrit": "必定暴击",
+    "lifesteal": "回复造成伤害的 {{value}}%",
+    "buff": "{{turns}} 回合内 {{stat}}",
+    "heal": "回复最大 HP 的 {{value}}%",
+    "shield": "获得最大 HP {{value}}% 的护盾",
+    "summon": "召唤 {{count}} 个骷髅，持续 {{turns}} 回合",
+    "cleanse": "解除自身的中毒、冰缓、冰冻",
+    "reduceCooldowns": "其他战斗技能提前 {{turns}} 回合发动",
+    "timing": "第 {{first}} 回合发动，之后每 {{cooldown}} 回合",
+    "timingFree": "第 {{first}} 回合发动，之后每 {{cooldown}} 回合（不消耗行动）",
+    "unlock": "Lv{{level}} 习得",
+    "stat": {
+      "atkPct": "ATK +{{value}}%",
+      "attackSpeedPct": "攻击速度 +{{value}}%",
+      "minionAttackSpeedPct": "骷髅攻击速度 +{{value}}%",
+      "evasion": "闪避 +{{value}}",
+      "enemyDamageTakenPct": "敌人受到伤害 +{{value}}%"
+    },
+    "ailment": {
+      "poison": "中毒",
+      "ignite": "燃烧",
+      "chill": "冰缓",
+      "freeze": "冰冻"
+    }
+  },
+  "battleSkillScreen": {
+    "title": "战斗技能",
+    "help": "战斗中每隔一定回合自动发动。发动的回合会用技能代替普通攻击。同一回合有多个可发动时，上方的栏位优先。",
+    "slot": "栏位 {{n}}",
+    "empty": "空",
+    "remove": "卸下",
+    "locked": "未习得",
+    "turnsLeft": "还有 {{turns}} 回合",
+    "ready": "下一回合",
+    "selectSlotHint": "先选择栏位，再点击下方技能进行装备"
+  },
+  "passiveEffectText": {
+    "low_hp_damage_more_pct": "HP越低伤害越高（最多 {{value}}% more）",
+    "critical_chance": "暴击率 +{{value}}%",
+    "critical_damage": "暴击伤害 +{{value}}%",
+    "attack_speed_pct": "攻击速度 +{{value}}%",
+    "lifestealPct": "以造成伤害的 {{value}}% 吸血",
+    "block_chance": "格挡率 +{{value}}%",
+    "hp_on_taken_hit": "受击时回复 {{value}} HP",
+    "retaliate_def_pct": "受击时以 DEF 的 {{value}}% 反击",
+    "hp_increased_pct": "最大 HP +{{value}}%",
+    "def_increased_pct": "DEF +{{value}}%",
+    "atk_increased_pct": "ATK +{{value}}%",
+    "ignite_chance": "燃烧几率 +{{value}}%",
+    "ignite_damage_pct": "燃烧伤害 +{{value}}%",
+    "ignite_spread": "击败敌人时燃烧蔓延到下一个敌人",
+    "ignite_duration_pct": "燃烧持续 +{{value}}%",
+    "ignite_damage_more_pct": "燃烧伤害 {{value}}% more",
+    "skill_damage_pct": "战斗技能伤害 +{{value}}%",
+    "skill_cooldown_reduction": "战斗技能间隔 -{{value}} 回合",
+    "critical_lifesteal_pct": "暴击时以伤害的 {{value}}% 吸血",
+    "hp_on_crit": "暴击时回复 {{value}} HP",
+    "poison_duration": "毒持续 +{{value}} 回合",
+    "poison_damage_pct": "毒伤害 +{{value}}%",
+    "poison_lifesteal": "以毒伤害的 {{value}}% 吸血",
+    "poison_chance": "毒几率 +{{value}}%",
+    "poison_damage_more_pct": "毒伤害 {{value}}% more",
+    "chill_freeze_damage_mult": "对冰缓/冰冻敌人伤害 x{{value}}",
+    "chill_effect_pct": "冰缓效果 +{{value}}%",
+    "freeze_chance": "冰冻几率 +{{value}}%",
+    "freeze_duration_pct": "冰冻持续 +{{value}}%",
+    "shield": "护盾 +{{value}}",
+    "shield_recharge_pct": "护盾重构 每秒{{value}}%",
+    "shield_recharge_delay_ms": "受击 {{seconds}} 秒后开始重构",
+    "chill_resist_pct": "冰缓抗性 +{{value}}%",
+    "freeze_resist_pct": "冰冻抗性 +{{value}}%",
+    "shield_increased_pct": "护盾 +{{value}}%",
+    "pet_effect_pct": "宠物效果 +{{value}}%",
+    "pet_drop_rate_pct": "宠物掉落率 +{{value}}%",
+    "hp_regen_pct": "每秒回复最大 HP 的 {{value}}%",
+    "hp_on_hit": "命中时回复 {{value}} HP",
+    "damage_defer_pct": "延迟受到伤害的 {{value}}%",
+    "minion_count": "骷髅 {{signed}}",
+    "minion_attack_speed_pct": "骷髅攻击速度 +{{value}}%",
+    "minion_damage_pct": "骷髅伤害 +{{value}}%",
+    "minion_damage_more_pct": "骷髅伤害 {{value}}% more",
+    "enemy_damage_taken_pct": "敌人受到伤害 +{{value}}%（诅咒）",
+    "pet_attacks": "宠物也会一起攻击（ATK 为本人的 60%）"
+  },
+  "advancedClasses": {
+    "berserker": {
+      "name": "狂战士",
+      "tagline": "HP越低越强的舍身战士"
+    },
+    "paladin": {
+      "name": "圣骑士",
+      "tagline": "以格挡与反击坚守的圣骑士"
+    },
+    "pyromancer": {
+      "name": "炎术师",
+      "tagline": "让燃烧蔓延的火焰使者"
+    },
+    "archmage": {
+      "name": "大魔导师",
+      "tagline": "精通战斗技能的大魔导师"
+    },
+    "assassin": {
+      "name": "刺客",
+      "tagline": "以暴击一击致命的刺客"
+    },
+    "venomancer": {
+      "name": "毒术师",
+      "tagline": "层层叠加中毒的毒术师"
+    },
+    "cryomancer": {
+      "name": "冰术师",
+      "tagline": "粉碎冰冻敌人的冰术师"
+    },
+    "frost_warden": {
+      "name": "冰壁魔导士",
+      "tagline": "以冰之护盾守护自身的守护者"
+    },
+    "beastmaster": {
+      "name": "兽王",
+      "tagline": "与宠物并肩作战的驯兽师"
+    },
+    "druid": {
+      "name": "德鲁伊",
+      "tagline": "以再生之力屹立不倒的自然守护者"
+    },
+    "bone_lord": {
+      "name": "骷髅领主",
+      "tagline": "率领白骨大军的死灵将领"
+    },
+    "lich": {
+      "name": "巫妖",
+      "tagline": "以诅咒削弱敌人、让仆从将其讨伐的不死之王"
+    }
+  },
+  "advancedClassScreen": {
+    "title": "转职",
+    "help": "Lv{{level}} 时可从两个二转职业中选择一个。选择后无法更改。",
+    "passives": "被动",
+    "skill": "专属战斗技能",
+    "choose": "转职为{{name}}",
+    "confirmTitle": "要转职为{{name}}吗？",
+    "confirmMessage": "选择后无法更改。",
+    "confirm": "转职",
+    "unlockAt": "Lv{{level}}",
+    "done": "已转职为{{name}}！",
+    "locked": "Lv{{level}} 可转职",
+    "ceremonyTitle": "转职！",
+    "ceremonyClose": "点击关闭"
+  },
+  "modDetails": {
+    "blockRetaliate": "格挡时，以被格挡攻击减伤前伤害的{{value}}%反击（受敌人DEF减免）",
+    "chillStacking": "对已处于冰缓的敌人再次施加冰缓时叠加1层（最多{{max}}层）。每层：敌人减速+{{slow}}%，对冰缓/冰冻敌人的伤害{{value}}% more。冰缓结束时层数消失",
+    "critOverflowToCritDamage": "暴击率超过100%的部分，每1%使暴击伤害+{{value}}%（最多计算超出{{cap}}%）",
+    "igniteParallel": "燃烧不再覆盖，最多{{value}}层同时燃烧（每层燃烧伤害-{{reduce}}%）",
+    "overhealToShield": "超过最大HP的治疗转化为护盾（上限为最大HP的{{value}}%；若原本有护盾，取其最大值中较高者）",
+    "critAilmentDamage": "暴击施加的中毒和燃烧，获得等于额外暴击伤害{{value}}%的倍率（不含基础暴击倍率）",
+    "fireIceInc": "对冰缓或冰冻的敌人施加的燃烧伤害+{{value}}%。对燃烧中的敌人施加的冰缓效果+{{value}}%",
+    "critSkillCooldown": "自身攻击暴击时，有{{value}}%几率使战斗技能的下次发动提前1回合（每回合最多1次；召唤物和宠物的攻击不会触发）",
+    "tempMinionBurst": "临时召唤物到时消失时，以ATK的{{value}}%爆炸",
+    "keystoneCompass": "可以在不与起点相连的情况下点亮被动树中的「{{keystone}}」及其周围{{radius}}格内的节点。卸下时，未连接的节点会被返还",
+    "kingSlam": "每攻击5次，追加一次ATK×3的追击",
+    "royalRoar": "每攻击3次，解除自身的中毒和冰缓",
+    "followUpAttack": "每次攻击都追加一次ATK {{value}}%的追击（与暴击无关）",
+    "directDamageLess": "普通攻击、追击和战斗技能直接造成的伤害 {{value}}% less。不影响中毒、燃烧、反击以及召唤物和宠物的攻击"
+  },
+  "pvp": {
+    "title": "PvP",
+    "ratingLabel": "积分",
+    "record": "{{wins}}胜{{losses}}负{{draws}}平",
+    "skip": "跳过",
+    "ranking": "PvP 排行榜",
+    "resume": "查看上一场对战",
+    "provisionalNote": "积分为暂定值。每小时判定后确定，并显示在排行榜上",
+    "error": {
+      "updateRequired": "请将应用更新到最新版本",
+      "invalidBuild": "此配置被判定为无法用于对战。更改装备或被动后会重新判定",
+      "dailyLimit": "今天的对战已结束。请明天再来",
+      "noOpponent": "当前没有可对战的对手。请稍后再试",
+      "rateLimited": "请稍后再试",
+      "network": "无法连接。请检查网络",
+      "generic": "发生错误"
+    },
+    "season": "Season {{season}}",
+    "provisional": "暂定",
+    "confirmedShort": "确定 {{rating}}",
+    "rank": "总排名 第{{rank}}名",
+    "streak": "{{count}}连胜中",
+    "todayLabel": "今日挑战",
+    "resetAt": "{{time}} 恢复",
+    "findOpponent": "寻找对手",
+    "findOpponentSub": "自动与积分相近的对手战斗",
+    "searching": "正在寻找对手…",
+    "noTickets": "今日挑战已用完",
+    "recent": "最近的对战",
+    "tapToReplay": "点击回放",
+    "recentSub": "{{className}} Lv.{{level}} · {{seconds}}秒",
+    "short": {
+      "win": "胜",
+      "lose": "负",
+      "draw": "平"
+    },
+    "rules": {
+      "title": "PvP 规则",
+      "win": "先将对手的HP降到0的一方获胜",
+      "suddenDeath": "超过{{start}}秒后进入突然死亡，双方造成的伤害每秒增加{{pct}}%",
+      "timeout": "{{limit}}秒内未分胜负时，剩余HP比例较高的一方获胜",
+      "draw": "双方HP同时归0则为平局"
+    },
+    "suddenDeath": "突然死亡　伤害 +{{pct}}%",
+    "replay": "回放",
+    "replayDelta": "当时的积分变化",
+    "log": {
+      "attack": "{{name}}攻击！{{target}} 受到 {{damage}} 点伤害！",
+      "critical": "{{name}}暴击！{{target}} 受到 {{damage}} 点伤害！",
+      "minionAttack": "{{name}}的骷髅攻击！{{target}} 受到 {{damage}} 点伤害！",
+      "minionCritical": "{{name}}的骷髅暴击！{{target}} 受到 {{damage}} 点伤害！",
+      "minionBurst": "{{name}}的骷髅爆炸！{{target}} 受到 {{damage}} 点伤害！",
+      "petAttack": "{{pet}}攻击！{{target}} 受到 {{damage}} 点伤害！",
+      "petCritical": "{{pet}}暴击！{{target}} 受到 {{damage}} 点伤害！",
+      "skillHit": "【{{skill}}】{{target}} 受到 {{damage}} 点伤害！",
+      "evaded": "{{target}}闪避了{{name}}的攻击！",
+      "blocked": "{{target}}格挡了{{name}}的攻击！",
+      "skillCast": "{{name}}发动【{{skill}}】！",
+      "poison": "{{target}}中毒了！",
+      "ignite": "{{target}}被燃烧了！",
+      "chill": "{{target}}被冰缓了！",
+      "freeze": "{{target}}被冰冻了！",
+      "suddenDeath": "突然死亡！双方造成的伤害不断增加",
+      "defeated": "{{name}}倒下了！",
+      "timeout": "时间到！按剩余HP比例决胜"
+    },
+    "resultLine": {
+      "win": "战胜了 {{name}}！（{{seconds}}秒）",
+      "lose": "败给了 {{name}}（{{seconds}}秒）",
+      "draw": "与 {{name}} 同归于尽（{{seconds}}秒）",
+      "timeout": "时间到・按剩余HP比例决胜"
+    },
+    "stats": {
+      "dealt": "造成伤害",
+      "taken": "受到伤害",
+      "maxHit": "最大一击",
+      "skills": "技能发动",
+      "skillsValue": "{{count}}次"
+    },
+    "streakWin": "{{count}}连胜！",
+    "lossHint": "对手：{{className}} · 受到的异常状态：{{ailments}}",
+    "lossHintPlain": "对手：{{className}}",
+    "ailment": {
+      "poison": "毒",
+      "ignite": "燃烧",
+      "chill": "冰缓",
+      "freeze": "冰冻"
+    },
+    "oneMore": "再战一场",
+    "oneMoreSub": "剩余 {{remaining}} / {{limit}}",
+    "toLobby": "返回大厅"
   }
 }

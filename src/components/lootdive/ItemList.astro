@@ -2,6 +2,7 @@
 import GameLayout from '../../layouts/GameLayout.astro'
 import itemsData from '../../data/lootdive/game/items.json'
 import { itemName, slotName } from '../../data/lootdive/i18n'
+import { itemIconPath, isUniqueItem } from '../../data/lootdive/itemIcon'
 import { t, localeHref, type Lang } from '../../i18n/site'
 
 interface Props {
@@ -15,6 +16,7 @@ type Item = {
   weaponType?: string
   atk?: number
   def?: number
+  evasion?: number
   fixedMods?: { type: string; value: number }[]
 }
 
@@ -27,18 +29,27 @@ const rawItems = Object.entries(itemsData.items as Record<string, unknown>)
   .filter(([key, v]) => !key.startsWith('_') && v && typeof v === 'object')
   .map(([, v]) => v as Item)
 
-const bySlot: Record<string, Item[]> = {}
-for (const it of rawItems) {
-  if (!bySlot[it.slot]) bySlot[it.slot] = []
-  bySlot[it.slot].push(it)
-}
-// Sort by localized name for the current lang, using ja as secondary collation
+// Sort by localized name for the current lang
 const collator = new Intl.Collator(lang === 'zh' ? 'zh-Hans' : lang)
-for (const s of Object.keys(bySlot)) {
-  bySlot[s].sort((a, b) => collator.compare(itemName(a.id, lang), itemName(b.id, lang)))
+
+function groupBySlot(items: Item[]) {
+  const bySlot: Record<string, Item[]> = {}
+  for (const it of items) {
+    if (!bySlot[it.slot]) bySlot[it.slot] = []
+    bySlot[it.slot].push(it)
+  }
+  for (const s of Object.keys(bySlot)) {
+    bySlot[s].sort((a, b) => collator.compare(itemName(a.id, lang), itemName(b.id, lang)))
+  }
+  return slotOrder.filter((s) => bySlot[s]?.length).map((slot) => ({ slot, items: bySlot[slot] }))
 }
 
-const slots = slotOrder.filter((s) => bySlot[s]?.length)
+const uniqueItems = rawItems.filter((it) => isUniqueItem(it))
+const normalItems = rawItems.filter((it) => !isUniqueItem(it))
+const groups = [
+  { key: 'unique', heading: t(lang, 'items.uniqueHeading'), count: uniqueItems.length, slots: groupBySlot(uniqueItems) },
+  { key: 'normal', heading: t(lang, 'items.normalHeading'), count: normalItems.length, slots: groupBySlot(normalItems) },
+].filter((g) => g.count > 0)
 const total = rawItems.length
 ---
 <GameLayout
@@ -52,51 +63,59 @@ const total = rawItems.length
   <h1 class="text-2xl md:text-3xl font-semibold mb-2">{t(lang, 'items.listHeading')}</h1>
   <p class="text-sm text-[var(--color-text-muted)] mb-6">{t(lang, 'items.listTotal', { count: total })}</p>
 
-  <nav class="flex flex-wrap gap-2 mb-8">
-    {slots.map((s) => (
-      <a
-        href={`#slot-${s}`}
-        class="px-3 py-1 text-xs rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border-light)]"
-      >
-        {slotName(s, lang)} ({bySlot[s].length})
-      </a>
+  <nav class="mb-8 space-y-3">
+    {groups.map((g) => (
+      <div class="flex flex-wrap items-center gap-2">
+        <a href={`#${g.key}`} class="text-sm font-semibold mr-1 hover:underline">{g.heading} ({g.count})</a>
+        {g.slots.map(({ slot, items }) => (
+          <a
+            href={`#${g.key}-${slot}`}
+            class="px-3 py-1 text-xs rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border-light)]"
+          >
+            {slotName(slot, lang)} ({items.length})
+          </a>
+        ))}
+      </div>
     ))}
   </nav>
 
-  {slots.map((slot) => (
-    <section id={`slot-${slot}`} class="mb-10 scroll-mt-20">
-      <h2 class="text-lg font-semibold mb-3 flex items-center gap-2">
-        <img src={`/${gameSlug}/images/items/${slot}.png`} alt="" class="w-5 h-5 object-contain" />
-        {slotName(slot, lang)}
-        <span class="text-xs font-normal text-[var(--color-text-muted)]">({bySlot[slot].length})</span>
+  {groups.map((g) => (
+    <section id={g.key} class="mb-12 scroll-mt-20">
+      <h2 class={`text-xl font-semibold mb-4 pb-2 border-b border-[var(--color-border)] ${g.key === 'unique' ? 'text-[#9370DB]' : ''}`}>
+        {g.heading}
+        <span class="ml-2 text-xs font-normal text-[var(--color-text-muted)]">({g.count})</span>
       </h2>
-      <ul class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
-        {bySlot[slot].map((it) => (
-          <li>
-            <a
-              href={localeHref(lang, base, `/items/${it.id}/`)}
-              class="flex items-center gap-3 p-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border-light)] hover:bg-[var(--color-gradient-start)] transition-colors"
-            >
-              <img
-                src={`/${gameSlug}/images/items/${slot === 'weapon' && it.weaponType === 'staff' ? 'staff' : slot}.png`}
-                alt=""
-                class="w-8 h-8 object-contain shrink-0"
-              />
-              <div class="min-w-0 flex-1">
-                <p class="text-sm truncate">{itemName(it.id, lang)}</p>
-                <p class="text-[11px] text-[var(--color-text-muted)]">
-                  {it.atk ? `ATK ${it.atk}` : ''}
-                  {it.atk && it.def ? ' / ' : ''}
-                  {it.def ? `DEF ${it.def}` : ''}
-                  {(it.atk || it.def) && it.evasion ? ' / ' : ''}
-                  {it.evasion ? `EVA ${it.evasion}` : ''}
-                  {it.fixedMods?.length ? ' / MOD' : ''}
-                </p>
-              </div>
-            </a>
-          </li>
-        ))}
-      </ul>
+      {g.slots.map(({ slot, items }) => (
+        <section id={`${g.key}-${slot}`} class="mb-8 scroll-mt-20">
+          <h3 class="text-base font-semibold mb-3 flex items-center gap-2">
+            <img src={`/${gameSlug}/images/items/${slot}.png`} alt="" class="w-5 h-5 object-contain" />
+            {slotName(slot, lang)}
+            <span class="text-xs font-normal text-[var(--color-text-muted)]">({items.length})</span>
+          </h3>
+          <ul class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
+            {items.map((it) => (
+              <li>
+                <a
+                  href={localeHref(lang, base, `/items/${it.id}/`)}
+                  class="flex items-center gap-3 p-3 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] hover:border-[var(--color-border-light)] hover:bg-[var(--color-gradient-start)] transition-colors"
+                >
+                  <img src={itemIconPath(it, gameSlug)} alt="" class="w-8 h-8 object-contain shrink-0" />
+                  <div class="min-w-0 flex-1">
+                    <p class={`text-sm truncate ${g.key === 'unique' ? 'text-[#9370DB]' : ''}`}>{itemName(it.id, lang)}</p>
+                    <p class="text-[11px] text-[var(--color-text-muted)]">
+                      {it.atk ? `ATK ${it.atk}` : ''}
+                      {it.atk && it.def ? ' / ' : ''}
+                      {it.def ? `DEF ${it.def}` : ''}
+                      {(it.atk || it.def) && it.evasion ? ' / ' : ''}
+                      {it.evasion ? `EVA ${it.evasion}` : ''}
+                    </p>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
     </section>
   ))}
 </GameLayout>

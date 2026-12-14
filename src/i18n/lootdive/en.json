@@ -70,7 +70,10 @@
     "monsterSourcesHeading": "Monster Drops",
     "dungeonSourcesHeading": "Dungeon Drops",
     "dungeonExclusive": "exclusive",
-    "commonDropNote": "※ Common drop across all dungeons"
+    "commonDropNote": "※ Common drop across all dungeons",
+    "endContentUniqueNote": "※ Enemies may drop one of {{count}} new uniques. Comes with random mods on top of its fixed mods",
+    "uniqueHeading": "Uniques",
+    "normalHeading": "Normal Items"
   },
   "dungeons": {
     "listTitle": "Dungeons | Loot Dive Wiki",
@@ -152,7 +155,10 @@
     "evasion_more_pct": "Evasion {{value}}% more",
     "shield_on_evade_streak_hit_pct": "Recover {{value}}% of max shield per evade when hit after an evade streak",
     "hp_on_taken_hit": "HP +{{value}} when hit",
-    "ignite_resist_pct": "Ignite damage taken -{{value}}%"
+    "ignite_resist_pct": "Ignite damage taken -{{value}}%",
+    "keystoneCompassRandom": "random",
+    "keystoneCompassTargets": "(one of these, rolled on drop: {{list}})",
+    "keystoneCompassChosen": "rolled Keystone"
   },
   "bossTips": {
     "uber_uber_goblin_king": [
@@ -173,6 +179,12 @@
       "Its ignite resistance cuts the ignite damage it takes to 2/3. Ignite-focused builds lose power here, so physical, poison, and crit builds work better",
       "Tentacle Flurry unleashes a 10-hit barrage every 10 attacks for heavy damage. Survive it with shield, evasion, damage-defer, and healing",
       "Its deep-sea armor resists 70% of freeze attempts. Chilling it to slow its attack speed is more reliable than relying on freeze"
+    ],
+    "uber_uber_demon_lord": [
+      "After 50 seconds, the Demon Lord's attacks grow stronger every second. Raw damage to finish it fast comes first",
+      "Its poison hits hard. Use healing and shield to avoid being worn down",
+      "Death Hand lowers your healing. Lean on damage reduction and shield rather than healing alone",
+      "It resists 50% of freeze attempts. Chill is more reliable for slowing it down"
     ]
   },
   "langSwitcher": {

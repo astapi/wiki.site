@@ -77,7 +77,7 @@
     {
       "id": "uber_def_4",
       "name": "護りの覚醒",
-      "description": "防御転換: DEF + 最大HPの半分をATKに追加",
+      "description": "防御転換: DEF + 最大HPの20%をATKに追加",
       "effect": { "def_hp_to_atk": true },
       "requiredNodes": ["uber_def_3"],
       "position": { "x": 1.5, "y": -4 },
